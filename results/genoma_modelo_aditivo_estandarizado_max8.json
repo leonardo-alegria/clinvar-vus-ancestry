@@ -1,0 +1,500 @@
+{
+  "nota": "La OR no es colapsable: al condicionar por un predictor fuerte (el gen) la OR condicional se aleja de 1 aunque\n    no haya confusión. Para comparar modelos, cada ajuste por pares se traduce a riesgos estandarizados en los envíos\n    del grupo: % de VUS observado (p1) frente al esperado con el coeficiente de grupo a cero (p0, es decir, con la\n    tasa de NFE de su estrato y su gen). Se dan p1 - p0 (puntos porcentuales) y la OR marginal odds(p1)/odds(p0),\n    en los envíos que usa cada modelo y sobre todos los envíos del grupo (base común a todos los modelos: las filas\n    descartadas, de niveles todos VUS o todos B/LB, tienen probabilidad ajustada igual a su desenlace, así que aportan\n    0 a la diferencia y su desenlace observado a p1 y p0).\n    Sin IC (estimaciones puntuales, para interpretar). Salida: results/genoma_modelo_aditivo_estandarizado_max8.json",
+  "datos": {
+    "envios_VUS_o_BLB_en_la_banda": 320157,
+    "sin_recuento_de_homocigotos_o_alelos": 0,
+    "envios_analizados": 320157,
+    "genes": 13246,
+    "laboratorios": 542,
+    "estratos_lab_x_cons_x_subbanda": 2876,
+    "envios_por_grupo": {
+      "afr": 131928,
+      "nfe": 58661,
+      "sas": 54042,
+      "eas": 51498,
+      "amr": 24028
+    }
+  },
+  "por_pares": {
+    "P1_estratos": {
+      "AMR": {
+        "envios_del_grupo_usados": 20614,
+        "VUS_observado_%": 31.90550111574658,
+        "VUS_ajustado_%": 31.90550111574672,
+        "VUS_esperado_con_tasa_NFE_%": 31.085986356854306,
+        "diferencia_pp": 0.8195147588924145,
+        "OR_marginal": 1.0387150744760987,
+        "OR_condicional": 1.070600903531116,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 27.821979472290316,
+          "diferencia_pp": 0.7030746312555458,
+          "OR_marginal": 1.0353557102942614
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 113280,
+        "VUS_observado_%": 26.426553672316384,
+        "VUS_ajustado_%": 26.42655367231673,
+        "VUS_esperado_con_tasa_NFE_%": 22.7217723432511,
+        "diferencia_pp": 3.704781329065626,
+        "OR_marginal": 1.221615062816069,
+        "OR_condicional": 1.4850906778931388,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 20.10052734099998,
+          "diferencia_pp": 3.1811111284682116,
+          "OR_marginal": 1.2062870999833872
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 47378,
+        "VUS_observado_%": 31.60116509772468,
+        "VUS_ajustado_%": 31.601165097724664,
+        "VUS_esperado_con_tasa_NFE_%": 25.449084167858228,
+        "diferencia_pp": 6.152080929866438,
+        "OR_marginal": 1.3534281828501795,
+        "OR_condicional": 1.6900483235136918,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 24.603415855077632,
+          "diferencia_pp": 5.659895341473692,
+          "OR_marginal": 1.3298767223239878
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 45002,
+        "VUS_observado_%": 27.22767876983245,
+        "VUS_ajustado_%": 27.227678769832558,
+        "VUS_esperado_con_tasa_NFE_%": 25.520852514297097,
+        "diferencia_pp": 1.7068262555354596,
+        "OR_marginal": 1.0919026235110514,
+        "OR_condicional": 1.1746522963656143,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 22.28062256852806,
+          "diferencia_pp": 1.4213129630954946,
+          "OR_marginal": 1.083608200141687
+        }
+      }
+    },
+    "P2_estratos_mas_gen": {
+      "AMR": {
+        "envios_del_grupo_usados": 16419,
+        "VUS_observado_%": 32.371033558682015,
+        "VUS_ajustado_%": 32.37103355868201,
+        "VUS_esperado_con_tasa_NFE_%": 30.063902055486608,
+        "diferencia_pp": 2.307131503195403,
+        "OR_marginal": 1.1134734479326844,
+        "OR_condicional": 1.2755717955943537,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 26.94852704549004,
+          "diferencia_pp": 1.576527058055821,
+          "OR_marginal": 1.0818488461157032
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 99103,
+        "VUS_observado_%": 25.572384287054884,
+        "VUS_ajustado_%": 25.572384287054877,
+        "VUS_esperado_con_tasa_NFE_%": 21.450172047131883,
+        "diferencia_pp": 4.1222122399229955,
+        "OR_marginal": 1.2582054840083459,
+        "OR_condicional": 1.7309478141403818,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 20.185073679483594,
+          "diferencia_pp": 3.0965647899846016,
+          "OR_marginal": 1.1999634003186186
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 40539,
+        "VUS_observado_%": 31.182318261427266,
+        "VUS_ajustado_%": 31.182318261427273,
+        "VUS_esperado_con_tasa_NFE_%": 23.51482458101593,
+        "diferencia_pp": 7.6674936804113445,
+        "OR_marginal": 1.4738180979040145,
+        "OR_condicional": 2.1881336342171354,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 24.227493760724776,
+          "diferencia_pp": 6.035817435826546,
+          "OR_marginal": 1.357245101300954
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 37645,
+        "VUS_observado_%": 27.201487581352108,
+        "VUS_ajustado_%": 27.201487581352307,
+        "VUS_esperado_con_tasa_NFE_%": 24.132362316178547,
+        "diferencia_pp": 3.069125265173761,
+        "OR_marginal": 1.1746997455212547,
+        "OR_condicional": 1.4323002951093662,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 21.56402019526542,
+          "diferencia_pp": 2.1379153363581316,
+          "OR_marginal": 1.1299413133337024
+        }
+      }
+    },
+    "P3_aditivo_lab_mas_consxsb_mas_gen": {
+      "AMR": {
+        "envios_del_grupo_usados": 19075,
+        "VUS_observado_%": 29.352555701179554,
+        "VUS_ajustado_%": 29.352555701179554,
+        "VUS_esperado_con_tasa_NFE_%": 27.174054005423454,
+        "diferencia_pp": 2.1785016957561023,
+        "OR_marginal": 1.1134767822583456,
+        "OR_condicional": 1.2716448286129844,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 26.795616786809234,
+          "diferencia_pp": 1.7294373167366262,
+          "OR_marginal": 1.0902998922767015
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 115122,
+        "VUS_observado_%": 22.625562446795573,
+        "VUS_ajustado_%": 22.62556244679721,
+        "VUS_esperado_con_tasa_NFE_%": 18.856371962282925,
+        "diferencia_pp": 3.769190484514287,
+        "OR_marginal": 1.2583404694540838,
+        "OR_condicional": 1.696240390951097,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 19.992596363484218,
+          "diferencia_pp": 3.2890421059839747,
+          "OR_marginal": 1.2144375893094288
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 43955,
+        "VUS_observado_%": 29.521101126151745,
+        "VUS_ajustado_%": 29.521101126151738,
+        "VUS_esperado_con_tasa_NFE_%": 22.31280093028766,
+        "diferencia_pp": 7.208300195864078,
+        "OR_marginal": 1.4583736710942947,
+        "OR_condicional": 2.113696961500786,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 24.110823039550944,
+          "diferencia_pp": 6.15248815700038,
+          "OR_marginal": 1.3659126537330797
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 44894,
+        "VUS_observado_%": 23.686906936338932,
+        "VUS_ajustado_%": 23.686906936338797,
+        "VUS_esperado_con_tasa_NFE_%": 21.00085635602589,
+        "diferencia_pp": 2.6860505803129096,
+        "OR_marginal": 1.1676015866486935,
+        "OR_condicional": 1.40862676398047,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 21.47056817378025,
+          "diferencia_pp": 2.231367357843303,
+          "OR_marginal": 1.1362115758621976
+        }
+      }
+    },
+    "P4_estratos_x_homocigotos": {
+      "AMR": {
+        "envios_del_grupo_usados": 18103,
+        "VUS_observado_%": 35.220681654974314,
+        "VUS_ajustado_%": 35.22068165497537,
+        "VUS_esperado_con_tasa_NFE_%": 37.804624781752,
+        "diferencia_pp": -2.583943126776628,
+        "OR_marginal": 0.8944880511284572,
+        "OR_condicional": 0.8239466221780901,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 30.47182963309627,
+          "diferencia_pp": -1.9467755295504097,
+          "OR_marginal": 0.9106152331204709
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 103939,
+        "VUS_observado_%": 28.384918076948978,
+        "VUS_ajustado_%": 28.384918077023315,
+        "VUS_esperado_con_tasa_NFE_%": 27.4543845235041,
+        "diferencia_pp": 0.9305335535192139,
+        "OR_marginal": 1.0473277472009106,
+        "OR_condicional": 1.0959298225710108,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 22.548520958255764,
+          "diferencia_pp": 0.7331175112124305,
+          "OR_marginal": 1.0423795376109684
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 43128,
+        "VUS_observado_%": 33.81561862363198,
+        "VUS_ajustado_%": 33.81561862363224,
+        "VUS_esperado_con_tasa_NFE_%": 34.09893230060731,
+        "diferencia_pp": -0.28331367697507215,
+        "OR_marginal": 0.9874463144496912,
+        "OR_condicional": 0.9792038183414509,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 30.500577736234046,
+          "diferencia_pp": -0.23726653968272338,
+          "OR_marginal": 0.9888450633518592
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 41547,
+        "VUS_observado_%": 28.863696536452693,
+        "VUS_ajustado_%": 28.863696536452572,
+        "VUS_esperado_con_tasa_NFE_%": 28.69682984740663,
+        "diferencia_pp": 0.16686668904594137,
+        "OR_marginal": 1.0081741844334196,
+        "OR_condicional": 1.014705115067943,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 23.573649932833877,
+          "diferencia_pp": 0.12828559878967638,
+          "OR_marginal": 1.0071324306029983
+        }
+      }
+    },
+    "P5_estratos_x_homocigotos_mas_gen": {
+      "AMR": {
+        "envios_del_grupo_usados": 14178,
+        "VUS_observado_%": 35.57624488644379,
+        "VUS_ajustado_%": 35.57624488644481,
+        "VUS_esperado_con_tasa_NFE_%": 37.44776088167845,
+        "diferencia_pp": -1.8715159952336358,
+        "OR_marginal": 0.9224250234467081,
+        "OR_condicional": 0.8363807535462199,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 29.629363816398467,
+          "diferencia_pp": -1.104309712852608,
+          "OR_marginal": 0.9478547528719684
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 90433,
+        "VUS_observado_%": 27.16817975738945,
+        "VUS_ajustado_%": 27.168179757389453,
+        "VUS_esperado_con_tasa_NFE_%": 26.57740125894728,
+        "diferencia_pp": 0.5907784984421738,
+        "OR_marginal": 1.0305204549553852,
+        "OR_condicional": 1.0744701075615817,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 22.876676126753825,
+          "diferencia_pp": 0.4049623427143684,
+          "OR_marginal": 1.0230739739188608
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 36511,
+        "VUS_observado_%": 33.00101339322396,
+        "VUS_ajustado_%": 33.001013393223566,
+        "VUS_esperado_con_tasa_NFE_%": 32.33279958627369,
+        "diferencia_pp": 0.66821380694988,
+        "OR_marginal": 1.0308463584398024,
+        "OR_condicional": 1.06086811223478,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 29.789561646946545,
+          "diferencia_pp": 0.47374954960477944,
+          "OR_marginal": 1.0228046480921906
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 34511,
+        "VUS_observado_%": 28.53003390223407,
+        "VUS_ajustado_%": 28.530033902234074,
+        "VUS_esperado_con_tasa_NFE_%": 27.203108103423247,
+        "diferencia_pp": 1.3269257988108296,
+        "OR_marginal": 1.068250295252799,
+        "OR_condicional": 1.155732474129585,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 22.85456614775988,
+          "diferencia_pp": 0.847369383863672,
+          "OR_marginal": 1.0485944047005442
+        }
+      }
+    },
+    "P6_estratos_x_numero_de_envios": {
+      "AMR": {
+        "envios_del_grupo_usados": 18399,
+        "VUS_observado_%": 34.45295939996739,
+        "VUS_ajustado_%": 34.45295939996739,
+        "VUS_esperado_con_tasa_NFE_%": 36.00434310323554,
+        "diferencia_pp": -1.55138370326815,
+        "OR_marginal": 0.9342627934758385,
+        "OR_condicional": 0.8784839653425368,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 29.712997700866932,
+          "diferencia_pp": -1.1879435973210728,
+          "OR_marginal": 0.9440634706529468
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 101432,
+        "VUS_observado_%": 28.800575755185744,
+        "VUS_ajustado_%": 28.800575755185736,
+        "VUS_esperado_con_tasa_NFE_%": 27.332178101842842,
+        "diferencia_pp": 1.4683976533428955,
+        "OR_marginal": 1.0754558573518898,
+        "OR_condicional": 1.1696715870540029,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 22.15267031430874,
+          "diferencia_pp": 1.1289681551594544,
+          "OR_marginal": 1.066428781870188
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 41745,
+        "VUS_observado_%": 34.61252844652054,
+        "VUS_ajustado_%": 34.612528446520514,
+        "VUS_esperado_con_tasa_NFE_%": 31.47717013392668,
+        "diferencia_pp": 3.1353583125938336,
+        "OR_marginal": 1.1523340379558675,
+        "OR_condicional": 1.2925012697606981,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 27.72174583946504,
+          "diferencia_pp": 2.541565357086284,
+          "OR_marginal": 1.1314677959586579
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 39345,
+        "VUS_observado_%": 30.273224043715846,
+        "VUS_ajustado_%": 30.273224043716347,
+        "VUS_esperado_con_tasa_NFE_%": 30.657890704201744,
+        "diferencia_pp": -0.3846666604853999,
+        "OR_marginal": 0.9820053795466474,
+        "OR_condicional": 0.9656091312072815,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 23.981990114296252,
+          "diferencia_pp": -0.2800545826727008,
+          "OR_marginal": 0.9846946261164237
+        }
+      }
+    },
+    "P7_estratos_x_numero_de_envios_mas_gen": {
+      "AMR": {
+        "envios_del_grupo_usados": 14065,
+        "VUS_observado_%": 34.6676146462851,
+        "VUS_ajustado_%": 34.6676146462851,
+        "VUS_esperado_con_tasa_NFE_%": 32.65902841088168,
+        "diferencia_pp": 2.008586235403426,
+        "OR_marginal": 1.0941366429380321,
+        "OR_condicional": 1.2247307472267628,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 24028,
+          "VUS_observado_%": 28.52505410354586,
+          "VUS_esperado_con_tasa_NFE_%": 27.349310579284612,
+          "diferencia_pp": 1.1757435242612468,
+          "OR_marginal": 1.0601467793041914
+        }
+      },
+      "AFR": {
+        "envios_del_grupo_usados": 88380,
+        "VUS_observado_%": 27.319529305272688,
+        "VUS_ajustado_%": 27.319529305272734,
+        "VUS_esperado_con_tasa_NFE_%": 23.214251010580693,
+        "diferencia_pp": 4.105278294692038,
+        "OR_marginal": 1.2433157352823416,
+        "OR_condicional": 1.692542341828604,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 131928,
+          "VUS_observado_%": 23.281638469468195,
+          "VUS_esperado_con_tasa_NFE_%": 20.531467954604917,
+          "diferencia_pp": 2.7501705148632762,
+          "OR_marginal": 1.1745984166444454
+        }
+      },
+      "EAS": {
+        "envios_del_grupo_usados": 35169,
+        "VUS_observado_%": 33.15988512610538,
+        "VUS_ajustado_%": 33.15988512610537,
+        "VUS_esperado_con_tasa_NFE_%": 28.271244302566394,
+        "diferencia_pp": 4.888640823538975,
+        "OR_marginal": 1.2587057127755887,
+        "OR_condicional": 1.578479127443181,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 51498,
+          "VUS_observado_%": 30.263311196551324,
+          "VUS_esperado_con_tasa_NFE_%": 26.924761949531202,
+          "diferencia_pp": 3.338549247020123,
+          "OR_marginal": 1.1778052548886262
+        }
+      },
+      "SAS": {
+        "envios_del_grupo_usados": 32595,
+        "VUS_observado_%": 29.160914250651942,
+        "VUS_ajustado_%": 29.16091425065182,
+        "VUS_esperado_con_tasa_NFE_%": 25.810160302761137,
+        "diferencia_pp": 3.3507539478906834,
+        "OR_marginal": 1.1832647288017624,
+        "OR_condicional": 1.4507194526922995,
+        "sobre_todos_los_envios_del_grupo": {
+          "envios": 54042,
+          "VUS_observado_%": 23.70193553162355,
+          "VUS_esperado_con_tasa_NFE_%": 21.68095509175277,
+          "diferencia_pp": 2.0209804398707814,
+          "OR_marginal": 1.1221715768898235
+        }
+      }
+    }
+  },
+  "composicion_por_gen": {
+    "nota": "Tasa de VUS del gen calculada en los envíos de los otros grupos; media por envío de cada grupo (puntos porcentuales).",
+    "bruta_%": {
+      "AFR": 25.60760989515703,
+      "AMR": 23.510834402959382,
+      "EAS": 22.763443191821185,
+      "NFE": 23.912627065699077,
+      "SAS": 23.380571815232273
+    },
+    "centrada_en_el_estrato_pp": {
+      "AFR": 1.0891166108032928,
+      "AMR": -1.1992715824698712,
+      "EAS": -1.8831704806730194,
+      "NFE": 0.7218595904201421,
+      "SAS": -1.07985576929257
+    },
+    "fraccion_NFE_entre_envios_sin_homocigotos": 0.03059032025344249
+  }
+}

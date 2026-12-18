@@ -1,0 +1,17 @@
+﻿figure,panel,row,series,OR,CI95_lower,CI95_upper,source
+1,,AMR,Previous definition: maximum among 5 groups,1.2,1.12,1.29,results/genoma_definiciones.json
+1,,AFR,Previous definition: maximum among 5 groups,1.95,1.83,2.07,results/genoma_definiciones.json
+1,,EAS,Previous definition: maximum among 5 groups,2.12,2.01,2.25,results/genoma_definiciones.json
+1,,SAS,Previous definition: maximum among 5 groups,1.37,1.3,1.46,results/genoma_definiciones.json
+1,,AMR,Corrected definition: maximum among 8 groups (main),1.07,0.99,1.15,results/genoma_envios_laboratorio_max8.json
+1,,AFR,Corrected definition: maximum among 8 groups (main),1.47,1.38,1.57,results/genoma_envios_laboratorio_max8.json
+1,,EAS,Corrected definition: maximum among 8 groups (main),1.67,1.57,1.78,results/genoma_envios_laboratorio_max8.json
+1,,SAS,Corrected definition: maximum among 8 groups (main),1.17,1.09,1.24,results/genoma_envios_laboratorio_max8.json
+1,,AMR,"Corrected and strict: also AF < 0.1% in FIN, ASJ and MID",0.94,0.86,1.02,results/genoma_definiciones.json
+1,,AFR,"Corrected and strict: also AF < 0.1% in FIN, ASJ and MID",1.25,1.16,1.34,results/genoma_definiciones.json
+1,,EAS,"Corrected and strict: also AF < 0.1% in FIN, ASJ and MID",1.3,1.2,1.4,results/genoma_definiciones.json
+1,,SAS,"Corrected and strict: also AF < 0.1% in FIN, ASJ and MID",1.04,0.96,1.11,results/genoma_definiciones.json
+1,,AMR,"Corrected, with FAF95 instead of the observed AF",0.87,0.79,0.95,results/genoma_definiciones.json
+1,,AFR,"Corrected, with FAF95 instead of the observed AF",1.18,1.12,1.26,results/genoma_definiciones.json
+1,,EAS,"Corrected, with FAF95 instead of the observed AF",1.5,1.41,1.6,results/genoma_definiciones.json
+1,,SAS,"Corrected, with FAF95 instead of the observed AF",1.02,0.94,1.08,results/genoma_definiciones.json

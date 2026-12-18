@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-02",
+  "fuente_local": "MyVariant.info (hg38): gnomad_exome = v2.1.1 exomas; gnomad_genome = v3.1 genomas",
+  "fuente_de_contraste": "API oficial de gnomAD: conjuntos gnomad_r2_1 (exomas) y gnomad_r3 (genomas)",
+  "semilla": 20261204,
+  "variantes_en_la_muestra": 200,
+  "recuentos": {
+    "sin coordenada GRCh37 en la tabla de gnomAD": 1,
+    "v2e: ausente en las dos fuentes": 5,
+    "v2e: con filtros distintos de PASS": 0,
+    "v2e: recuentos comparados": 5265,
+    "v2e: variantes comparadas": 195,
+    "v3g: con filtros distintos de PASS": 0,
+    "v3g: recuentos comparados": 6600,
+    "v3g: variantes comparadas": 200
+  },
+  "ejemplos_de_diferencias": []
+}

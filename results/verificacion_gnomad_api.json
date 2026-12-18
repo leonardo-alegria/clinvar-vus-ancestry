@@ -1,0 +1,61 @@
+{
+  "fecha": "2026-12-01",
+  "fuente": "API pública de gnomAD (GraphQL), conjunto gnomad_r4, exomas",
+  "semilla": 20261201,
+  "variantes_en_la_muestra": 400,
+  "por_estrato": {
+    "fuera_de_banda": 100,
+    "banda_nfe": 60,
+    "banda_afr": 60,
+    "banda_amr": 60,
+    "banda_eas": 60,
+    "banda_sas": 60
+  },
+  "sin_datos_de_exoma_en_la_API": 0,
+  "con_filtro_distinto_de_PASS_en_la_API": 0,
+  "comparaciones": {
+    "AC": 400,
+    "AN": 400,
+    "homocigotos": 400,
+    "AC_grupo": 3200,
+    "AN_grupo": 3200,
+    "homocigotos_grupo": 3200,
+    "FAF95_max": 400,
+    "grupo_AF_max": 400,
+    "AF_max": 400,
+    "definicion_corregida": 400
+  },
+  "diferencias": {
+    "AC": 0,
+    "AN": 0,
+    "homocigotos": 0,
+    "AC_grupo": 0,
+    "AN_grupo": 0,
+    "homocigotos_grupo": 0,
+    "FAF95_max": 3,
+    "grupo_AF_max": 0,
+    "AF_max": 89,
+    "definicion_corregida": 0
+  },
+  "ejemplos_de_diferencias": [
+    {
+      "variante": "18-49363144-G-A",
+      "campo": "FAF95_max",
+      "local": 0.339196,
+      "api": 0.33919621999999977
+    },
+    {
+      "variante": "7-75979356-G-T",
+      "campo": "FAF95_max",
+      "local": 0.366883,
+      "api": 0.36688253
+    },
+    {
+      "variante": "1-94008896-T-G",
+      "campo": "FAF95_max",
+      "local": 0.243937,
+      "api": 0.24393712
+    }
+  ],
+  "errores_de_la_API": []
+}

@@ -1,0 +1,1456 @@
+{
+  "verificacion_revision.json": {
+    "cifras": 562,
+    "distintas": [],
+    "sin_pareja": [],
+    "empates": 42,
+    "empates_que_cambian_con_redondeo_hacia_arriba": [
+      {
+        "ruta": "/A_ajuste/sin_ajustar/AMR[0]",
+        "guardado": 1.505,
+        "completo": 1.50487,
+        "con_2_decimales": 1.5,
+        "en_lugar_de": 1.51
+      },
+      {
+        "ruta": "/A_ajuste/sin_ajustar/SAS[2]",
+        "guardado": 1.205,
+        "completo": 1.204733,
+        "con_2_decimales": 1.2,
+        "en_lugar_de": 1.21
+      },
+      {
+        "ruta": "/A_ajuste/laboratorio/AFR[0]",
+        "guardado": 0.995,
+        "completo": 0.994666,
+        "con_2_decimales": 0.99,
+        "en_lugar_de": 1.0
+      },
+      {
+        "ruta": "/A_ajuste/laboratorio/SAS[2]",
+        "guardado": 1.115,
+        "completo": 1.114914,
+        "con_2_decimales": 1.11,
+        "en_lugar_de": 1.12
+      },
+      {
+        "ruta": "/A_ajuste/consecuencia/AFR[0]",
+        "guardado": 1.305,
+        "completo": 1.304961,
+        "con_2_decimales": 1.3,
+        "en_lugar_de": 1.31
+      },
+      {
+        "ruta": "/A_ajuste/sub-banda/AMR[0]",
+        "guardado": 1.115,
+        "completo": 1.114926,
+        "con_2_decimales": 1.11,
+        "en_lugar_de": 1.12
+      },
+      {
+        "ruta": "/A_ajuste/consecuencia_x_sub-banda/SAS[2]",
+        "guardado": 1.195,
+        "completo": 1.194616,
+        "con_2_decimales": 1.19,
+        "en_lugar_de": 1.2
+      },
+      {
+        "ruta": "/A_ajuste/laboratorio_x_sub-banda/SAS[2]",
+        "guardado": 1.135,
+        "completo": 1.134911,
+        "con_2_decimales": 1.13,
+        "en_lugar_de": 1.14
+      },
+      {
+        "ruta": "/A_ajuste/laboratorio_x_consecuencia_x_sub-banda/AFR[2]",
+        "guardado": 1.525,
+        "completo": 1.5245,
+        "con_2_decimales": 1.52,
+        "en_lugar_de": 1.53
+      },
+      {
+        "ruta": "/A_ajuste/reparto_por_sub-banda_%/afr/-9",
+        "guardado": 26.5,
+        "completo": 26.494755,
+        "con_0_decimales": 26.0,
+        "en_lugar_de": 27.0
+      },
+      {
+        "ruta": "/A_ajuste/reparto_por_consecuencia_%/eas/missense",
+        "guardado": 54.5,
+        "completo": 54.466193,
+        "con_0_decimales": 54.0,
+        "en_lugar_de": 55.0
+      },
+      {
+        "ruta": "/A_ajuste/reparto_por_consecuencia_%/nfe/UTR",
+        "guardado": 1.5,
+        "completo": 1.483098,
+        "con_0_decimales": 1.0,
+        "en_lugar_de": 2.0
+      },
+      {
+        "ruta": "/B_AN_minimo/todos_los_envios/AFR[2]",
+        "guardado": 1.525,
+        "completo": 1.5245,
+        "con_2_decimales": 1.52,
+        "en_lugar_de": 1.53
+      },
+      {
+        "ruta": "/B_AN_minimo/AN_>=80%_del_maximo_en_los_5_grupos/EAS[0]",
+        "guardado": 1.655,
+        "completo": 1.65455,
+        "con_2_decimales": 1.65,
+        "en_lugar_de": 1.66
+      },
+      {
+        "ruta": "/C_por_periodo/2020-2023/laboratorio_x_consecuencia_x_sub-banda/AMR[2]",
+        "guardado": 1.185,
+        "completo": 1.184896,
+        "con_2_decimales": 1.18,
+        "en_lugar_de": 1.19
+      },
+      {
+        "ruta": "/C_por_periodo/2020-2023/laboratorio_x_consecuencia_x_sub-banda/AFR[1]",
+        "guardado": 1.245,
+        "completo": 1.244835,
+        "con_2_decimales": 1.24,
+        "en_lugar_de": 1.25
+      },
+      {
+        "ruta": "/C_por_periodo/2020-2023/laboratorio_x_consecuencia_x_sub-banda/AFR[2]",
+        "guardado": 1.445,
+        "completo": 1.444962,
+        "con_2_decimales": 1.44,
+        "en_lugar_de": 1.45
+      },
+      {
+        "ruta": "/C_por_periodo/2020-2023/mas_homocigotos_observados_v4/AMR[1]",
+        "guardado": 0.725,
+        "completo": 0.724573,
+        "con_2_decimales": 0.72,
+        "en_lugar_de": 0.73
+      },
+      {
+        "ruta": "/D_propio_grupo/ausente_en_NFE_frente_a_presente/AMR/OR_VUS_ausente_vs_presente[1]",
+        "guardado": 1.035,
+        "completo": 1.034707,
+        "con_2_decimales": 1.03,
+        "en_lugar_de": 1.04
+      },
+      {
+        "ruta": "/D_propio_grupo/ausente_en_NFE_frente_a_presente/AMR/OR_VUS_ausente_vs_presente[2]",
+        "guardado": 1.255,
+        "completo": 1.254946,
+        "con_2_decimales": 1.25,
+        "en_lugar_de": 1.26
+      },
+      {
+        "ruta": "/D_propio_grupo/ausente_en_NFE_frente_a_presente/SAS/OR_VUS_ausente_vs_presente_a_igual_homocigotos_propios[1]",
+        "guardado": 1.025,
+        "completo": 1.024792,
+        "con_2_decimales": 1.02,
+        "en_lugar_de": 1.03
+      },
+      {
+        "ruta": "/E_clases_por_variante_%/eas/P_LP",
+        "guardado": 0.5,
+        "completo": 0.453616,
+        "con_0_decimales": 0.0,
+        "en_lugar_de": 1.0
+      },
+      {
+        "ruta": "/E_clases_por_variante_%/nfe/conflictiva",
+        "guardado": 19.5,
+        "completo": 19.488839,
+        "con_0_decimales": 19.0,
+        "en_lugar_de": 20.0
+      }
+    ]
+  },
+  "verificacion_emparejamiento.json": {
+    "cifras": 1056,
+    "distintas": [],
+    "sin_pareja": [],
+    "empates": 74,
+    "empates_que_cambian_con_redondeo_hacia_arriba": [
+      {
+        "ruta": "/AMR/emparejamiento_exacto/sub-banda habitual (4 tramos por década)/IC95_por_genes_de_las_tasas_emparejadas[0]",
+        "guardado": 0.965,
+        "completo": 0.964642,
+        "con_2_decimales": 0.96,
+        "en_lugar_de": 0.97
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF máxima en 16 tramos por década/DEM_despues/sin homocigotos",
+        "guardado": 1.005,
+        "completo": 1.004785,
+        "con_2_decimales": 1.0,
+        "en_lugar_de": 1.01
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF máxima en 16 tramos por década/DEM_despues/log10 de la AF global",
+        "guardado": -2.275,
+        "completo": -2.274546,
+        "con_2_decimales": -2.27,
+        "en_lugar_de": -2.28
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF fina + alelos en cuartos de década/DEM_despues/log(1 + homocigotos)",
+        "guardado": -0.185,
+        "completo": -0.184702,
+        "con_2_decimales": -0.18,
+        "en_lugar_de": -0.19
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF fina + alelos en cuartos de década/DEM_despues/log10 del número de alelos",
+        "guardado": -0.15,
+        "completo": -0.149744,
+        "con_1_decimales": -0.1,
+        "en_lugar_de": -0.2
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF fina + alelos en cuartos de década/DEM_despues/año de evaluación",
+        "guardado": 0.015,
+        "completo": 0.014681,
+        "con_2_decimales": 0.01,
+        "en_lugar_de": 0.02
+      },
+      {
+        "ruta": "/AMR/emparejamiento_exacto/AF fina + homocigotos + alelos/DEM_despues/log10 del número de alelos",
+        "guardado": -0.135,
+        "completo": -0.13492,
+        "con_2_decimales": -0.13,
+        "en_lugar_de": -0.14
+      },
+      {
+        "ruta": "/AMR/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/DEM_despues/log(1 + homocigotos)",
+        "guardado": -1.085,
+        "completo": -1.08464,
+        "con_2_decimales": -1.08,
+        "en_lugar_de": -1.09
+      },
+      {
+        "ruta": "/AMR/ponderacion_de_solapamiento/+ número de alelos/IC95_por_genes[0]",
+        "guardado": 0.705,
+        "completo": 0.704962,
+        "con_2_decimales": 0.7,
+        "en_lugar_de": 0.71
+      },
+      {
+        "ruta": "/AFR/DEM_antes/log10 de la AF máxima",
+        "guardado": 0.185,
+        "completo": 0.184751,
+        "con_2_decimales": 0.18,
+        "en_lugar_de": 0.19
+      },
+      {
+        "ruta": "/AFR/DEM_antes/log(1 + homocigotos)",
+        "guardado": -1.845,
+        "completo": -1.844866,
+        "con_2_decimales": -1.84,
+        "en_lugar_de": -1.85
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/sub-banda habitual (4 tramos por década)/IC95_analitico[1]",
+        "guardado": 1.525,
+        "completo": 1.5245,
+        "con_2_decimales": 1.52,
+        "en_lugar_de": 1.53
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/sub-banda habitual (4 tramos por década)/DEM_despues/sin homocigotos",
+        "guardado": 1.355,
+        "completo": 1.354613,
+        "con_2_decimales": 1.35,
+        "en_lugar_de": 1.36
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/AF máxima en 16 tramos por década/soporte_comun_%_de_los_envios_NFE",
+        "guardado": 96.5,
+        "completo": 96.498525,
+        "con_0_decimales": 96.0,
+        "en_lugar_de": 97.0
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/sub-banda + homocigotos en 4 tramos (fila del informe)/DEM_despues/log10 del número de alelos",
+        "guardado": -4.235,
+        "completo": -4.234696,
+        "con_2_decimales": -4.23,
+        "en_lugar_de": -4.24
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/AF fina + homocigotos en 12 clases/soporte_comun_%_de_los_envios_del_grupo",
+        "guardado": 41.5,
+        "completo": 41.452156,
+        "con_0_decimales": 41.0,
+        "en_lugar_de": 42.0
+      },
+      {
+        "ruta": "/AFR/emparejamiento_exacto/AF fina + alelos en cuartos de década/%VUS_grupo_emparejado",
+        "guardado": 11.5,
+        "completo": 11.458333,
+        "con_0_decimales": 11.0,
+        "en_lugar_de": 12.0
+      },
+      {
+        "ruta": "/AFR/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/IC95_por_genes[0]",
+        "guardado": 1.225,
+        "completo": 1.224634,
+        "con_2_decimales": 1.22,
+        "en_lugar_de": 1.23
+      },
+      {
+        "ruta": "/AFR/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/IC95_por_genes[1]",
+        "guardado": 1.355,
+        "completo": 1.354589,
+        "con_2_decimales": 1.35,
+        "en_lugar_de": 1.36
+      },
+      {
+        "ruta": "/AFR/ponderacion_de_solapamiento/+ homocigotos observados/IC95_por_genes[0]",
+        "guardado": 1.05,
+        "completo": 1.049933,
+        "con_1_decimales": 1.0,
+        "en_lugar_de": 1.1
+      },
+      {
+        "ruta": "/AFR/ponderacion_de_solapamiento/+ homocigotos observados/DEM_despues/log10 del número de alelos",
+        "guardado": -4.015,
+        "completo": -4.014604,
+        "con_2_decimales": -4.01,
+        "en_lugar_de": -4.02
+      },
+      {
+        "ruta": "/AFR/por_numero_de_homocigotos__AF_fina_y_clase_exacta/3 o más/IC95_por_genes[1]",
+        "guardado": 1.835,
+        "completo": 1.834859,
+        "con_2_decimales": 1.83,
+        "en_lugar_de": 1.84
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/AF máxima en 16 tramos por década/IC95_analitico[0]",
+        "guardado": 1.615,
+        "completo": 1.614955,
+        "con_2_decimales": 1.61,
+        "en_lugar_de": 1.62
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/AF máxima en 16 tramos por década/IC95_analitico[1]",
+        "guardado": 1.75,
+        "completo": 1.749735,
+        "con_1_decimales": 1.7,
+        "en_lugar_de": 1.8
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/AF máxima en 16 tramos por década/DEM_despues/sin homocigotos",
+        "guardado": 1.175,
+        "completo": 1.174595,
+        "con_2_decimales": 1.17,
+        "en_lugar_de": 1.18
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/sub-banda + homocigotos en 4 tramos (fila del informe)/soporte_comun_%_de_los_envios_del_grupo",
+        "guardado": 68.5,
+        "completo": 68.49198,
+        "con_0_decimales": 68.0,
+        "en_lugar_de": 69.0
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/AF fina + homocigotos en 12 clases/%VUS_NFE_emparejado",
+        "guardado": 35.5,
+        "completo": 35.479541,
+        "con_0_decimales": 35.0,
+        "en_lugar_de": 36.0
+      },
+      {
+        "ruta": "/EAS/emparejamiento_exacto/AF fina + homocigotos + alelos/IC95_por_genes[1]",
+        "guardado": 1.055,
+        "completo": 1.054929,
+        "con_2_decimales": 1.05,
+        "en_lugar_de": 1.06
+      },
+      {
+        "ruta": "/EAS/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/DEM_despues/sin homocigotos",
+        "guardado": 1.15,
+        "completo": 1.149679,
+        "con_1_decimales": 1.1,
+        "en_lugar_de": 1.2
+      },
+      {
+        "ruta": "/EAS/ponderacion_de_solapamiento/+ número de alelos/IC95_por_genes[0]",
+        "guardado": 0.285,
+        "completo": 0.284815,
+        "con_2_decimales": 0.28,
+        "en_lugar_de": 0.29
+      },
+      {
+        "ruta": "/SAS/emparejamiento_exacto/sub-banda + homocigotos en 4 tramos (fila del informe)/DEM_despues/log10 de la AF global",
+        "guardado": -2.595,
+        "completo": -2.594828,
+        "con_2_decimales": -2.59,
+        "en_lugar_de": -2.6
+      },
+      {
+        "ruta": "/SAS/emparejamiento_exacto/AF fina + alelos en cuartos de década/DEM_despues/año de evaluación",
+        "guardado": 0.005,
+        "completo": 0.004659,
+        "con_2_decimales": 0.0,
+        "en_lugar_de": 0.01
+      },
+      {
+        "ruta": "/SAS/emparejamiento_exacto/AF fina + homocigotos + alelos/%VUS_grupo_emparejado",
+        "guardado": 17.5,
+        "completo": 17.45435,
+        "con_0_decimales": 17.0,
+        "en_lugar_de": 18.0
+      },
+      {
+        "ruta": "/SAS/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/IC95_por_genes[1]",
+        "guardado": 1.155,
+        "completo": 1.154799,
+        "con_2_decimales": 1.15,
+        "en_lugar_de": 1.16
+      },
+      {
+        "ruta": "/SAS/ponderacion_de_solapamiento/laboratorio + consecuencia + AF máxima/DEM_despues/sin homocigotos",
+        "guardado": 0.155,
+        "completo": 0.154765,
+        "con_2_decimales": 0.15,
+        "en_lugar_de": 0.16
+      },
+      {
+        "ruta": "/SAS/ponderacion_de_solapamiento/+ homocigotos observados/%VUS_grupo_ponderado",
+        "guardado": 27.5,
+        "completo": 27.467556,
+        "con_0_decimales": 27.0,
+        "en_lugar_de": 28.0
+      },
+      {
+        "ruta": "/SAS/ponderacion_de_solapamiento/+ número de alelos/%VUS_NFE_ponderado",
+        "guardado": 18.5,
+        "completo": 18.475022,
+        "con_0_decimales": 18.0,
+        "en_lugar_de": 19.0
+      },
+      {
+        "ruta": "/SAS/ponderacion_de_solapamiento/+ número de alelos/DEM_despues/año de evaluación",
+        "guardado": 0.015,
+        "completo": 0.014711,
+        "con_2_decimales": 0.01,
+        "en_lugar_de": 0.02
+      },
+      {
+        "ruta": "/SAS/por_numero_de_homocigotos__AF_fina_y_clase_exacta/sin homocigotos/OR",
+        "guardado": 1.15,
+        "completo": 1.149506,
+        "con_1_decimales": 1.1,
+        "en_lugar_de": 1.2
+      }
+    ]
+  },
+  "verificacion_gnomad_v2.json": {
+    "cifras": 1568,
+    "distintas": [],
+    "sin_pareja": [],
+    "empates": 152,
+    "empates_que_cambian_con_redondeo_hacia_arriba": [
+      {
+        "ruta": "/A_homocigotos_por_version/afr/%_con_algun_homocigoto/v2.1.1+v3.1",
+        "guardado": 40.5,
+        "completo": 40.476624,
+        "con_0_decimales": 40.0,
+        "en_lugar_de": 41.0
+      },
+      {
+        "ruta": "/A_homocigotos_por_version/afr/%_con_algun_homocigoto/v4.1",
+        "guardado": 41.5,
+        "completo": 41.482475,
+        "con_0_decimales": 41.0,
+        "en_lugar_de": 42.0
+      },
+      {
+        "ruta": "/A_homocigotos_por_version/nfe/%_con_algun_homocigoto/v2.1.1",
+        "guardado": 52.5,
+        "completo": 52.481206,
+        "con_0_decimales": 52.0,
+        "en_lugar_de": 53.0
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v4.1/AFR/OR",
+        "guardado": 1.015,
+        "completo": 1.014657,
+        "con_2_decimales": 1.01,
+        "en_lugar_de": 1.02
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v4.1/EAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 56.5,
+        "completo": 56.482618,
+        "con_0_decimales": 56.0,
+        "en_lugar_de": 57.0
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v2.1.1/AMR/OR",
+        "guardado": 1.05,
+        "completo": 1.04998,
+        "con_1_decimales": 1.0,
+        "en_lugar_de": 1.1
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v2.1.1 y v3.1/AFR/IC95_analitico[0]",
+        "guardado": 1.055,
+        "completo": 1.054902,
+        "con_2_decimales": 1.05,
+        "en_lugar_de": 1.06
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v2.1.1 y v3.1/EAS/IC95_analitico[1]",
+        "guardado": 1.215,
+        "completo": 1.21489,
+        "con_2_decimales": 1.21,
+        "en_lugar_de": 1.22
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2018/+ homocigotos de v2.1.1 y v3.1/SAS/IC95_por_genes[1]",
+        "guardado": 1.315,
+        "completo": 1.314514,
+        "con_2_decimales": 1.31,
+        "en_lugar_de": 1.32
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/sin recuento/AMR/IC95_analitico[1]",
+        "guardado": 1.815,
+        "completo": 1.81455,
+        "con_2_decimales": 1.81,
+        "en_lugar_de": 1.82
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v4.1/AMR/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 72.5,
+        "completo": 72.468354,
+        "con_0_decimales": 72.0,
+        "en_lugar_de": 73.0
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v4.1/EAS/IC95_analitico[1]",
+        "guardado": 1.575,
+        "completo": 1.574708,
+        "con_2_decimales": 1.57,
+        "en_lugar_de": 1.58
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v4.1/SAS/IC95_analitico[1]",
+        "guardado": 1.625,
+        "completo": 1.624852,
+        "con_2_decimales": 1.62,
+        "en_lugar_de": 1.63
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v2.1.1/SAS/OR",
+        "guardado": 1.745,
+        "completo": 1.744817,
+        "con_2_decimales": 1.74,
+        "en_lugar_de": 1.75
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v2.1.1 y v3.1/EAS/OR",
+        "guardado": 1.285,
+        "completo": 1.284982,
+        "con_2_decimales": 1.28,
+        "en_lugar_de": 1.29
+      },
+      {
+        "ruta": "/B_por_periodo/2019-2020/+ homocigotos de v2.1.1 y v3.1/EAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 88.5,
+        "completo": 88.484475,
+        "con_0_decimales": 88.0,
+        "en_lugar_de": 89.0
+      },
+      {
+        "ruta": "/B_por_periodo/2021-2023/+ homocigotos de v4.1/EAS/OR",
+        "guardado": 0.835,
+        "completo": 0.834709,
+        "con_2_decimales": 0.83,
+        "en_lugar_de": 0.84
+      },
+      {
+        "ruta": "/B_por_periodo/2021-2023/+ homocigotos de v2.1.1/SAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 91.5,
+        "completo": 91.452197,
+        "con_0_decimales": 91.0,
+        "en_lugar_de": 92.0
+      },
+      {
+        "ruta": "/B_por_periodo/2021-2023/+ homocigotos de v2.1.1 y v3.1/EAS/IC95_por_genes[1]",
+        "guardado": 1.135,
+        "completo": 1.134664,
+        "con_2_decimales": 1.13,
+        "en_lugar_de": 1.14
+      },
+      {
+        "ruta": "/B_por_periodo/desde_2024/+ homocigotos de v4.1/SAS/IC95_por_genes[0]",
+        "guardado": 0.755,
+        "completo": 0.754739,
+        "con_2_decimales": 0.75,
+        "en_lugar_de": 0.76
+      },
+      {
+        "ruta": "/B_por_periodo/desde_2024/+ homocigotos de v2.1.1/EAS/OR",
+        "guardado": 1.265,
+        "completo": 1.264694,
+        "con_2_decimales": 1.26,
+        "en_lugar_de": 1.27
+      },
+      {
+        "ruta": "/B_por_periodo/desde_2024/+ homocigotos de v2.1.1 y v3.1/AMR/IC95_por_genes[0]",
+        "guardado": 0.795,
+        "completo": 0.794594,
+        "con_2_decimales": 0.79,
+        "en_lugar_de": 0.8
+      },
+      {
+        "ruta": "/B_por_periodo/desde_2024/+ homocigotos de v2.1.1 y v3.1/SAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 98.5,
+        "completo": 98.466064,
+        "con_0_decimales": 98.0,
+        "en_lugar_de": 99.0
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1/AMR/IC95_por_genes[0]",
+        "guardado": 0.95,
+        "completo": 0.949975,
+        "con_1_decimales": 0.9,
+        "en_lugar_de": 1.0
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1/AFR/IC95_analitico[0]",
+        "guardado": 1.055,
+        "completo": 1.054683,
+        "con_2_decimales": 1.05,
+        "en_lugar_de": 1.06
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1/EAS/OR",
+        "guardado": 1.25,
+        "completo": 1.249574,
+        "con_1_decimales": 1.2,
+        "en_lugar_de": 1.3
+      },
+      {
+        "ruta": "/B_por_periodo/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 y v3.1/SAS/IC95_analitico[0]",
+        "guardado": 1.085,
+        "completo": 1.084602,
+        "con_2_decimales": 1.08,
+        "en_lugar_de": 1.09
+      },
+      {
+        "ruta": "/B_por_periodo/todas/sin recuento/AFR/IC95_analitico[1]",
+        "guardado": 1.525,
+        "completo": 1.5245,
+        "con_2_decimales": 1.52,
+        "en_lugar_de": 1.53
+      },
+      {
+        "ruta": "/B_por_periodo/todas/+ homocigotos de v4.1/EAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 68.5,
+        "completo": 68.49198,
+        "con_0_decimales": 68.0,
+        "en_lugar_de": 69.0
+      },
+      {
+        "ruta": "/B_por_periodo/todas/+ homocigotos de v2.1.1/EAS/IC95_analitico[1]",
+        "guardado": 1.365,
+        "completo": 1.364835,
+        "con_2_decimales": 1.36,
+        "en_lugar_de": 1.37
+      },
+      {
+        "ruta": "/B_por_periodo/todas/+ homocigotos de v2.1.1 y v3.1/SAS/OR",
+        "guardado": 1.155,
+        "completo": 1.15469,
+        "con_2_decimales": 1.15,
+        "en_lugar_de": 1.16
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/sin recuento (AF fina)/EAS/IC95_por_genes[1]",
+        "guardado": 1.735,
+        "completo": 1.734978,
+        "con_2_decimales": 1.73,
+        "en_lugar_de": 1.74
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v4.1 (clase exacta)/AMR/IC95_por_genes[0]",
+        "guardado": 0.825,
+        "completo": 0.824647,
+        "con_2_decimales": 0.82,
+        "en_lugar_de": 0.83
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 (clase exacta)/AMR/OR",
+        "guardado": 1.05,
+        "completo": 1.049778,
+        "con_1_decimales": 1.0,
+        "en_lugar_de": 1.1
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 (clase exacta)/AMR/IC95_analitico[0]",
+        "guardado": 0.975,
+        "completo": 0.974558,
+        "con_2_decimales": 0.97,
+        "en_lugar_de": 0.98
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 (clase exacta)/AFR/OR",
+        "guardado": 1.155,
+        "completo": 1.154953,
+        "con_2_decimales": 1.15,
+        "en_lugar_de": 1.16
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 y v3.1 (clase exacta)/AFR/IC95_analitico[0]",
+        "guardado": 1.085,
+        "completo": 1.084858,
+        "con_2_decimales": 1.08,
+        "en_lugar_de": 1.09
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/hasta_2023 (anteriores a v4)/+ homocigotos de v2.1.1 y v3.1 (clase exacta)/SAS/IC95_por_genes[1]",
+        "guardado": 1.225,
+        "completo": 1.224823,
+        "con_2_decimales": 1.22,
+        "en_lugar_de": 1.23
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/desde_2024/sin recuento (AF fina)/AMR/IC95_por_genes[0]",
+        "guardado": 0.825,
+        "completo": 0.824607,
+        "con_2_decimales": 0.82,
+        "en_lugar_de": 0.83
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/desde_2024/sin recuento (AF fina)/EAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 97.5,
+        "completo": 97.474747,
+        "con_0_decimales": 97.0,
+        "en_lugar_de": 98.0
+      },
+      {
+        "ruta": "/C_emparejamiento_fino/desde_2024/+ homocigotos de v4.1 (clase exacta)/AFR/IC95_analitico[1]",
+        "guardado": 1.235,
+        "completo": 1.234736,
+        "con_2_decimales": 1.23,
+        "en_lugar_de": 1.24
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/sin recuento/AMR/IC95_analitico[0]",
+        "guardado": 1.215,
+        "completo": 1.214917,
+        "con_2_decimales": 1.21,
+        "en_lugar_de": 1.22
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/sin recuento/EAS/IC95_por_genes[1]",
+        "guardado": 1.995,
+        "completo": 1.994527,
+        "con_2_decimales": 1.99,
+        "en_lugar_de": 2.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/+ homocigotos de v2.1.1/AMR/IC95_analitico[0]",
+        "guardado": 1.145,
+        "completo": 1.144957,
+        "con_2_decimales": 1.14,
+        "en_lugar_de": 1.15
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/corregida: sin recuento/AMR/IC95_analitico[0]",
+        "guardado": 1.275,
+        "completo": 1.27452,
+        "con_2_decimales": 1.27,
+        "en_lugar_de": 1.28
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/corregida: sin recuento/AFR/IC95_analitico[1]",
+        "guardado": 1.805,
+        "completo": 1.804512,
+        "con_2_decimales": 1.8,
+        "en_lugar_de": 1.81
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/hasta_2018/corregida: sin recuento/EAS/IC95_por_genes[1]",
+        "guardado": 1.955,
+        "completo": 1.954601,
+        "con_2_decimales": 1.95,
+        "en_lugar_de": 1.96
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/sin recuento/AMR/IC95_analitico[0]",
+        "guardado": 1.45,
+        "completo": 1.449902,
+        "con_1_decimales": 1.4,
+        "en_lugar_de": 1.5
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/sin recuento/EAS/IC95_por_genes[1]",
+        "guardado": 3.405,
+        "completo": 3.404869,
+        "con_2_decimales": 3.4,
+        "en_lugar_de": 3.41
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/+ homocigotos de v2.1.1/SAS/IC95_analitico[1]",
+        "guardado": 2.345,
+        "completo": 2.344965,
+        "con_2_decimales": 2.34,
+        "en_lugar_de": 2.35
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/+ homocigotos de v2.1.1/SAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 93.5,
+        "completo": 93.477515,
+        "con_0_decimales": 93.0,
+        "en_lugar_de": 94.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: sin recuento/AMR/OR",
+        "guardado": 1.845,
+        "completo": 1.844661,
+        "con_2_decimales": 1.84,
+        "en_lugar_de": 1.85
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: sin recuento/SAS/IC95_por_genes[0]",
+        "guardado": 1.565,
+        "completo": 1.564836,
+        "con_2_decimales": 1.56,
+        "en_lugar_de": 1.57
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: + homocigotos de v2.1.1/AFR/IC95_analitico[0]",
+        "guardado": 1.135,
+        "completo": 1.134888,
+        "con_2_decimales": 1.13,
+        "en_lugar_de": 1.14
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: + homocigotos de v2.1.1/AFR/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 90.5,
+        "completo": 90.488944,
+        "con_0_decimales": 90.0,
+        "en_lugar_de": 91.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: + homocigotos de v2.1.1/EAS/OR",
+        "guardado": 1.865,
+        "completo": 1.864717,
+        "con_2_decimales": 1.86,
+        "en_lugar_de": 1.87
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2019-2020/corregida: + homocigotos de v2.1.1/EAS/IC95_analitico[1]",
+        "guardado": 2.305,
+        "completo": 2.304754,
+        "con_2_decimales": 2.3,
+        "en_lugar_de": 2.31
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2021-2023/sin recuento/EAS/IC95_analitico[0]",
+        "guardado": 1.5,
+        "completo": 1.49996,
+        "con_0_decimales": 1.0,
+        "en_lugar_de": 2.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2021-2023/+ homocigotos de v2.1.1/EAS/OR",
+        "guardado": 1.35,
+        "completo": 1.349901,
+        "con_1_decimales": 1.3,
+        "en_lugar_de": 1.4
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2021-2023/corregida: + homocigotos de v2.1.1/AMR/IC95_analitico[0]",
+        "guardado": 1.125,
+        "completo": 1.124903,
+        "con_2_decimales": 1.12,
+        "en_lugar_de": 1.13
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/2021-2023/corregida: + homocigotos de v2.1.1/AMR/IC95_por_genes[1]",
+        "guardado": 1.425,
+        "completo": 1.424694,
+        "con_2_decimales": 1.42,
+        "en_lugar_de": 1.43
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/sin recuento/AFR/IC95_por_genes[0]",
+        "guardado": 1.535,
+        "completo": 1.534636,
+        "con_2_decimales": 1.53,
+        "en_lugar_de": 1.54
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/sin recuento/SAS/OR",
+        "guardado": 1.205,
+        "completo": 1.204579,
+        "con_2_decimales": 1.2,
+        "en_lugar_de": 1.21
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/+ homocigotos de v2.1.1/AMR/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 98.5,
+        "completo": 98.494281,
+        "con_0_decimales": 98.0,
+        "en_lugar_de": 99.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/+ homocigotos de v2.1.1/AFR/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 95.5,
+        "completo": 95.477995,
+        "con_0_decimales": 95.0,
+        "en_lugar_de": 96.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/%_de_envios_NFE_excluidos_por_v4.1",
+        "guardado": 14.5,
+        "completo": 14.492191,
+        "con_0_decimales": 14.0,
+        "en_lugar_de": 15.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/corregida: sin recuento/AMR/IC95_por_genes[1]",
+        "guardado": 1.525,
+        "completo": 1.524912,
+        "con_2_decimales": 1.52,
+        "en_lugar_de": 1.53
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/corregida: sin recuento/EAS/IC95_por_genes[1]",
+        "guardado": 2.015,
+        "completo": 2.014894,
+        "con_2_decimales": 2.01,
+        "en_lugar_de": 2.02
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/corregida: + homocigotos de v2.1.1/AMR/IC95_analitico[0]",
+        "guardado": 1.205,
+        "completo": 1.204751,
+        "con_2_decimales": 1.2,
+        "en_lugar_de": 1.21
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/corregida: + homocigotos de v2.1.1/AMR/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 98.5,
+        "completo": 98.460081,
+        "con_0_decimales": 98.0,
+        "en_lugar_de": 99.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/desde_2024/corregida: + homocigotos de v2.1.1/EAS/%_del_grupo_en_casillas_con_NFE",
+        "guardado": 97.5,
+        "completo": 97.46826,
+        "con_0_decimales": 97.0,
+        "en_lugar_de": 98.0
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/sin recuento/EAS/IC95_analitico[1]",
+        "guardado": 2.015,
+        "completo": 2.014817,
+        "con_2_decimales": 2.01,
+        "en_lugar_de": 2.02
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/+ homocigotos de v2.1.1/AMR/OR",
+        "guardado": 1.335,
+        "completo": 1.334502,
+        "con_2_decimales": 1.33,
+        "en_lugar_de": 1.34
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/+ homocigotos de v2.1.1/AFR/IC95_analitico[1]",
+        "guardado": 1.575,
+        "completo": 1.574565,
+        "con_2_decimales": 1.57,
+        "en_lugar_de": 1.58
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/+ homocigotos de v2.1.1/EAS/OR",
+        "guardado": 1.665,
+        "completo": 1.66478,
+        "con_2_decimales": 1.66,
+        "en_lugar_de": 1.67
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/corregida: sin recuento/EAS/IC95_por_genes[0]",
+        "guardado": 1.805,
+        "completo": 1.804872,
+        "con_2_decimales": 1.8,
+        "en_lugar_de": 1.81
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/corregida: sin recuento/SAS/IC95_analitico[0]",
+        "guardado": 1.395,
+        "completo": 1.394563,
+        "con_2_decimales": 1.39,
+        "en_lugar_de": 1.4
+      },
+      {
+        "ruta": "/D_definicion_de_la_epoca/todas/corregida: + homocigotos de v2.1.1/AMR/IC95_por_genes[1]",
+        "guardado": 1.515,
+        "completo": 1.514703,
+        "con_2_decimales": 1.51,
+        "en_lugar_de": 1.52
+      }
+    ]
+  },
+  "verificacion_primer_envio.json": {
+    "cifras": 1550,
+    "distintas": [],
+    "sin_pareja": [],
+    "empates": 115,
+    "empates_que_cambian_con_redondeo_hacia_arriba": [
+      {
+        "ruta": "/primer_envio_de_las_variantes_con_varios/AMR/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.455313,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/primer_envio_de_las_variantes_con_varios/AFR/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.455313,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/primer_envio_de_las_variantes_con_varios/EAS/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.455313,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/primer_envio_de_las_variantes_con_varios/SAS/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.455313,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/primer_envio_evaluado_antes_de_que_existiera_el_segundo/AFR/IC95_analitico[1]",
+        "guardado": 1.735,
+        "completo": 1.734668,
+        "con_2_decimales": 1.73,
+        "en_lugar_de": 1.74
+      },
+      {
+        "ruta": "/primer_envio_evaluado_antes_de_que_existiera_el_segundo/AFR/IC95_por_genes[0]",
+        "guardado": 1.425,
+        "completo": 1.424519,
+        "con_2_decimales": 1.42,
+        "en_lugar_de": 1.43
+      },
+      {
+        "ruta": "/primer_envio_reevaluado_despues_de_existir_otros/AMR/OR",
+        "guardado": 0.625,
+        "completo": 0.624546,
+        "con_2_decimales": 0.62,
+        "en_lugar_de": 0.63
+      },
+      {
+        "ruta": "/primer_envio_reevaluado_despues_de_existir_otros/AMR/%VUS_grupo",
+        "guardado": 15.5,
+        "completo": 15.45203,
+        "con_0_decimales": 15.0,
+        "en_lugar_de": 16.0
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/hasta_2018/AFR/IC95_por_genes[0]",
+        "guardado": 1.365,
+        "completo": 1.36489,
+        "con_2_decimales": 1.36,
+        "en_lugar_de": 1.37
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/hasta_2018/EAS/OR",
+        "guardado": 1.555,
+        "completo": 1.554678,
+        "con_2_decimales": 1.55,
+        "en_lugar_de": 1.56
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/hasta_2018/EAS/IC95_analitico[0]",
+        "guardado": 1.385,
+        "completo": 1.384808,
+        "con_2_decimales": 1.38,
+        "en_lugar_de": 1.39
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/hasta_2018/EAS/IC95_por_genes[0]",
+        "guardado": 1.345,
+        "completo": 1.344595,
+        "con_2_decimales": 1.34,
+        "en_lugar_de": 1.35
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/2019-2021/EAS/IC95_por_genes[0]",
+        "guardado": 1.145,
+        "completo": 1.144776,
+        "con_2_decimales": 1.14,
+        "en_lugar_de": 1.15
+      },
+      {
+        "ruta": "/primer_envio_por_periodo_de_creacion/desde_2022/SAS/IC95_analitico[1]",
+        "guardado": 0.705,
+        "completo": 0.704764,
+        "con_2_decimales": 0.7,
+        "en_lugar_de": 0.71
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio/AMR/IC95_por_genes[1]",
+        "guardado": 1.315,
+        "completo": 1.314656,
+        "con_2_decimales": 1.31,
+        "en_lugar_de": 1.32
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio/AFR/%VUS_grupo",
+        "guardado": 25.5,
+        "completo": 25.484743,
+        "con_0_decimales": 25.0,
+        "en_lugar_de": 26.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio/EAS/IC95_por_genes[0]",
+        "guardado": 1.375,
+        "completo": 1.374574,
+        "con_2_decimales": 1.37,
+        "en_lugar_de": 1.38
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio/SAS/IC95_analitico[1]",
+        "guardado": 1.495,
+        "completo": 1.494544,
+        "con_2_decimales": 1.49,
+        "en_lugar_de": 1.5
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/todos_los_envios_de_esas_variantes/AMR/IC95_analitico[1]",
+        "guardado": 1.115,
+        "completo": 1.114505,
+        "con_2_decimales": 1.11,
+        "en_lugar_de": 1.12
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/todos_los_envios_de_esas_variantes/AFR/OR",
+        "guardado": 1.375,
+        "completo": 1.374902,
+        "con_2_decimales": 1.37,
+        "en_lugar_de": 1.38
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/todos_los_envios_de_esas_variantes/SAS/%VUS_grupo",
+        "guardado": 20.5,
+        "completo": 20.45722,
+        "con_0_decimales": 20.0,
+        "en_lugar_de": 21.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/solo_variantes_con_un_envio/SAS/IC95_por_genes[1]",
+        "guardado": 1.585,
+        "completo": 1.584599,
+        "con_2_decimales": 1.58,
+        "en_lugar_de": 1.59
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_de_las_que_tienen_varios/AFR/IC95_por_genes[0]",
+        "guardado": 1.365,
+        "completo": 1.36489,
+        "con_2_decimales": 1.36,
+        "en_lugar_de": 1.37
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_de_las_que_tienen_varios/EAS/OR",
+        "guardado": 1.555,
+        "completo": 1.554678,
+        "con_2_decimales": 1.55,
+        "en_lugar_de": 1.56
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_de_las_que_tienen_varios/EAS/IC95_analitico[0]",
+        "guardado": 1.385,
+        "completo": 1.384808,
+        "con_2_decimales": 1.38,
+        "en_lugar_de": 1.39
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_de_las_que_tienen_varios/EAS/IC95_por_genes[0]",
+        "guardado": 1.345,
+        "completo": 1.344595,
+        "con_2_decimales": 1.34,
+        "en_lugar_de": 1.35
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_a_ciegas_de_las_que_tienen_varios/EAS/IC95_analitico[1]",
+        "guardado": 2.075,
+        "completo": 2.074685,
+        "con_2_decimales": 2.07,
+        "en_lugar_de": 2.08
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/hasta_2018/primer_envio_a_ciegas_de_las_que_tienen_varios/SAS/IC95_analitico[0]",
+        "guardado": 1.375,
+        "completo": 1.37456,
+        "con_2_decimales": 1.37,
+        "en_lugar_de": 1.38
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2019-2021/primer_envio/AFR/IC95_analitico[1]",
+        "guardado": 1.5,
+        "completo": 1.499957,
+        "con_0_decimales": 1.0,
+        "en_lugar_de": 2.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2019-2021/todos_los_envios_de_esas_variantes/SAS/OR",
+        "guardado": 0.955,
+        "completo": 0.954661,
+        "con_2_decimales": 0.95,
+        "en_lugar_de": 0.96
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2019-2021/solo_variantes_con_un_envio/AMR/%VUS_grupo",
+        "guardado": 48.5,
+        "completo": 48.481013,
+        "con_0_decimales": 48.0,
+        "en_lugar_de": 49.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2019-2021/primer_envio_de_las_que_tienen_varios/EAS/IC95_por_genes[0]",
+        "guardado": 1.145,
+        "completo": 1.144776,
+        "con_2_decimales": 1.14,
+        "en_lugar_de": 1.15
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2019-2021/primer_envio_a_ciegas_de_las_que_tienen_varios/SAS/IC95_por_genes[1]",
+        "guardado": 1.545,
+        "completo": 1.544829,
+        "con_2_decimales": 1.54,
+        "en_lugar_de": 1.55
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/primer_envio/AMR/IC95_por_genes[0]",
+        "guardado": 0.605,
+        "completo": 0.60499,
+        "con_2_decimales": 0.6,
+        "en_lugar_de": 0.61
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/primer_envio/AMR/%VUS_grupo",
+        "guardado": 40.5,
+        "completo": 40.487163,
+        "con_0_decimales": 40.0,
+        "en_lugar_de": 41.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/todos_los_envios_de_esas_variantes/AFR/IC95_analitico[0]",
+        "guardado": 0.975,
+        "completo": 0.974657,
+        "con_2_decimales": 0.97,
+        "en_lugar_de": 0.98
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/todos_los_envios_de_esas_variantes/SAS/IC95_analitico[1]",
+        "guardado": 1.065,
+        "completo": 1.064768,
+        "con_2_decimales": 1.06,
+        "en_lugar_de": 1.07
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/todos_los_envios_de_esas_variantes/SAS/IC95_por_genes[1]",
+        "guardado": 1.085,
+        "completo": 1.084724,
+        "con_2_decimales": 1.08,
+        "en_lugar_de": 1.09
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/solo_variantes_con_un_envio/EAS/IC95_analitico[1]",
+        "guardado": 2.785,
+        "completo": 2.784687,
+        "con_2_decimales": 2.78,
+        "en_lugar_de": 2.79
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/primer_envio_a_ciegas_de_las_que_tienen_varios/AMR/IC95_por_genes[0]",
+        "guardado": 0.5,
+        "completo": 0.499776,
+        "con_0_decimales": 0.0,
+        "en_lugar_de": 1.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/2022-2023/primer_envio_a_ciegas_de_las_que_tienen_varios/AFR/IC95_por_genes[1]",
+        "guardado": 1.215,
+        "completo": 1.214736,
+        "con_2_decimales": 1.21,
+        "en_lugar_de": 1.22
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/todos_los_envios_de_esas_variantes/EAS/OR",
+        "guardado": 1.115,
+        "completo": 1.114573,
+        "con_2_decimales": 1.11,
+        "en_lugar_de": 1.12
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/solo_variantes_con_un_envio/AMR/OR",
+        "guardado": 0.65,
+        "completo": 0.649706,
+        "con_1_decimales": 0.6,
+        "en_lugar_de": 0.7
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/AMR/IC95_analitico[1]",
+        "guardado": 2.215,
+        "completo": 2.214671,
+        "con_2_decimales": 2.21,
+        "en_lugar_de": 2.22
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/AMR/%VUS_NFE",
+        "guardado": 13.5,
+        "completo": 13.483146,
+        "con_0_decimales": 13.0,
+        "en_lugar_de": 14.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/AFR/IC95_analitico[1]",
+        "guardado": 3.65,
+        "completo": 3.649804,
+        "con_1_decimales": 3.6,
+        "en_lugar_de": 3.7
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/AFR/%VUS_NFE",
+        "guardado": 13.5,
+        "completo": 13.483146,
+        "con_0_decimales": 13.0,
+        "en_lugar_de": 14.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/EAS/%VUS_NFE",
+        "guardado": 13.5,
+        "completo": 13.483146,
+        "con_0_decimales": 13.0,
+        "en_lugar_de": 14.0
+      },
+      {
+        "ruta": "/por_anio_de_entrada_de_la_variante_en_ClinVar/desde_2024/primer_envio_de_las_que_tienen_varios/SAS/%VUS_NFE",
+        "guardado": 13.5,
+        "completo": 13.483146,
+        "con_0_decimales": 13.0,
+        "en_lugar_de": 14.0
+      },
+      {
+        "ruta": "/variantes_que_entraron_hasta_2021__envios_posteriores/creados_hasta_2021/AMR/OR",
+        "guardado": 1.105,
+        "completo": 1.104601,
+        "con_2_decimales": 1.1,
+        "en_lugar_de": 1.11
+      },
+      {
+        "ruta": "/variantes_que_entraron_hasta_2021__envios_posteriores/creados_hasta_2021/SAS/%VUS_grupo",
+        "guardado": 21.5,
+        "completo": 21.471713,
+        "con_0_decimales": 21.0,
+        "en_lugar_de": 22.0
+      },
+      {
+        "ruta": "/variantes_que_entraron_hasta_2021__envios_posteriores/creados_en_2022-2023/AMR/IC95_analitico[1]",
+        "guardado": 1.025,
+        "completo": 1.024564,
+        "con_2_decimales": 1.02,
+        "en_lugar_de": 1.03
+      },
+      {
+        "ruta": "/variantes_que_entraron_hasta_2021__envios_posteriores/creados_en_2022-2023/EAS/OR",
+        "guardado": 1.385,
+        "completo": 1.384621,
+        "con_2_decimales": 1.38,
+        "en_lugar_de": 1.39
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_en_2021-2023/variante_que_entro_en_2019-2021/AFR/IC95_analitico[0]",
+        "guardado": 0.845,
+        "completo": 0.844955,
+        "con_2_decimales": 0.84,
+        "en_lugar_de": 0.85
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_en_2021-2023/variante_que_entro_desde_2024/AFR/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.489796,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_en_2021-2023/variante_que_entro_desde_2024/EAS/IC95_analitico[1]",
+        "guardado": 2.685,
+        "completo": 2.684911,
+        "con_2_decimales": 2.68,
+        "en_lugar_de": 2.69
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_en_2021-2023/variante_que_entro_desde_2024/EAS/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.489796,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_en_2021-2023/variante_que_entro_desde_2024/SAS/%VUS_NFE",
+        "guardado": 24.5,
+        "completo": 24.489796,
+        "con_0_decimales": 24.0,
+        "en_lugar_de": 25.0
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_desde_2024/variante_que_entro_hasta_2018/AMR/IC95_analitico[1]",
+        "guardado": 1.145,
+        "completo": 1.144731,
+        "con_2_decimales": 1.14,
+        "en_lugar_de": 1.15
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_desde_2024/variante_que_entro_hasta_2018/AMR/IC95_por_genes[0]",
+        "guardado": 0.865,
+        "completo": 0.864794,
+        "con_2_decimales": 0.86,
+        "en_lugar_de": 0.87
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_desde_2024/variante_que_entro_hasta_2018/EAS/IC95_analitico[1]",
+        "guardado": 1.705,
+        "completo": 1.704645,
+        "con_2_decimales": 1.7,
+        "en_lugar_de": 1.71
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_desde_2024/variante_que_entro_en_2019-2021/AMR/IC95_analitico[1]",
+        "guardado": 1.175,
+        "completo": 1.174893,
+        "con_2_decimales": 1.17,
+        "en_lugar_de": 1.18
+      },
+      {
+        "ruta": "/evaluaciones_recientes_segun_la_entrada_de_la_variante/evaluados_desde_2024/variante_que_entro_desde_2024/EAS/IC95_analitico[0]",
+        "guardado": 0.865,
+        "completo": 0.864796,
+        "con_2_decimales": 0.86,
+        "en_lugar_de": 0.87
+      }
+    ]
+  },
+  "nota": "«distintas»: cifras cuyo valor completo no redondea a lo guardado (debería estar vacío). «empates»: cifras guardadas que acaban en 5. «empates_que_cambian…»: aquellas en las que el valor completo, redondeado con un decimal menos, no coincide con el redondeo hacia arriba de lo guardado."
+}

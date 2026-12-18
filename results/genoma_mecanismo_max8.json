@@ -1,0 +1,340 @@
+{
+  "banda": "AF máxima 0,1-1 %",
+  "definicion": "máximo entre 8 grupos",
+  "bootstrap_por_gen": 500,
+  "n_envios": 320157,
+  "mediana_por_grupo": {
+    "afr": {
+      "AF_global": 0.000110225,
+      "alelos_en_gnomAD": 159.0,
+      "homocigotos_esperados": 0.179,
+      "fraccion_con_1_o_mas_homocigotos_esperados": 0.13
+    },
+    "amr": {
+      "AF_global": 0.000114247,
+      "alelos_en_gnomAD": 165.0,
+      "homocigotos_esperados": 0.123,
+      "fraccion_con_1_o_mas_homocigotos_esperados": 0.155
+    },
+    "eas": {
+      "AF_global": 0.0001013205,
+      "alelos_en_gnomAD": 147.0,
+      "homocigotos_esperados": 0.135,
+      "fraccion_con_1_o_mas_homocigotos_esperados": 0.111
+    },
+    "nfe": {
+      "AF_global": 0.00224873,
+      "alelos_en_gnomAD": 3256.0,
+      "homocigotos_esperados": 4.188,
+      "fraccion_con_1_o_mas_homocigotos_esperados": 0.836
+    },
+    "sas": {
+      "AF_global": 0.000215549,
+      "alelos_en_gnomAD": 312.0,
+      "homocigotos_esperados": 0.313,
+      "fraccion_con_1_o_mas_homocigotos_esperados": 0.269
+    }
+  },
+  "comparaciones": {
+    "AMR_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.07,
+        "IC95": [
+          0.99,
+          1.15
+        ],
+        "estratos_informativos": 463,
+        "envios_en_estratos": 66234
+      },
+      "mas_homocigotos_esperados": {
+        "OR": 0.78,
+        "IC95": [
+          0.64,
+          0.98
+        ],
+        "estratos_informativos": 347,
+        "envios_en_estratos": 44512
+      },
+      "mas_AF_global": {
+        "OR": 0.75,
+        "IC95": [
+          0.62,
+          0.89
+        ],
+        "estratos_informativos": 411,
+        "envios_en_estratos": 40597
+      },
+      "mas_AF_global_y_homocigotos_esperados": {
+        "OR": 0.75,
+        "IC95": [
+          0.6,
+          0.92
+        ],
+        "estratos_informativos": 432,
+        "envios_en_estratos": 39006
+      },
+      "mas_homocigotos_observados": {
+        "OR": 0.83,
+        "IC95": [
+          0.74,
+          0.93
+        ],
+        "estratos_informativos": 631,
+        "envios_en_estratos": 57408
+      },
+      "solo_variantes_sin_homocigotos_observados": {
+        "OR": 0.82,
+        "IC95": [
+          0.66,
+          1.0
+        ],
+        "estratos_informativos": 154,
+        "envios_en_estratos": 12843
+      },
+      "solo_variantes_con_homocigotos_observados": {
+        "OR": 0.98,
+        "IC95": [
+          0.86,
+          1.09
+        ],
+        "estratos_informativos": 392,
+        "envios_en_estratos": 50163
+      }
+    },
+    "AFR_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.47,
+        "IC95": [
+          1.38,
+          1.57
+        ],
+        "estratos_informativos": 679,
+        "envios_en_estratos": 164188
+      },
+      "mas_homocigotos_esperados": {
+        "OR": 0.42,
+        "IC95": [
+          0.17,
+          0.77
+        ],
+        "estratos_informativos": 136,
+        "envios_en_estratos": 30419
+      },
+      "mas_AF_global": {
+        "OR": 0.53,
+        "IC95": [
+          0.26,
+          0.99
+        ],
+        "estratos_informativos": 138,
+        "envios_en_estratos": 24258
+      },
+      "mas_AF_global_y_homocigotos_esperados": {
+        "OR": 0.45,
+        "IC95": [
+          0.16,
+          0.96
+        ],
+        "estratos_informativos": 126,
+        "envios_en_estratos": 20689
+      },
+      "mas_homocigotos_observados": {
+        "OR": 1.09,
+        "IC95": [
+          0.99,
+          1.21
+        ],
+        "estratos_informativos": 635,
+        "envios_en_estratos": 107282
+      },
+      "solo_variantes_sin_homocigotos_observados": {
+        "OR": 1.05,
+        "IC95": [
+          0.85,
+          1.26
+        ],
+        "estratos_informativos": 205,
+        "envios_en_estratos": 54559
+      },
+      "solo_variantes_con_homocigotos_observados": {
+        "OR": 1.43,
+        "IC95": [
+          1.32,
+          1.56
+        ],
+        "estratos_informativos": 521,
+        "envios_en_estratos": 86145
+      }
+    },
+    "EAS_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.67,
+        "IC95": [
+          1.57,
+          1.79
+        ],
+        "estratos_informativos": 580,
+        "envios_en_estratos": 98634
+      },
+      "mas_homocigotos_esperados": {
+        "OR": 0.51,
+        "IC95": [
+          0.29,
+          0.79
+        ],
+        "estratos_informativos": 97,
+        "envios_en_estratos": 22958
+      },
+      "mas_AF_global": {
+        "OR": 0.57,
+        "IC95": [
+          0.34,
+          1.01
+        ],
+        "estratos_informativos": 92,
+        "envios_en_estratos": 15661
+      },
+      "mas_AF_global_y_homocigotos_esperados": {
+        "OR": 0.43,
+        "IC95": [
+          0.23,
+          0.75
+        ],
+        "estratos_informativos": 83,
+        "envios_en_estratos": 13972
+      },
+      "mas_homocigotos_observados": {
+        "OR": 0.98,
+        "IC95": [
+          0.88,
+          1.08
+        ],
+        "estratos_informativos": 608,
+        "envios_en_estratos": 71135
+      },
+      "solo_variantes_sin_homocigotos_observados": {
+        "OR": 0.99,
+        "IC95": [
+          0.82,
+          1.19
+        ],
+        "estratos_informativos": 170,
+        "envios_en_estratos": 23290
+      },
+      "solo_variantes_con_homocigotos_observados": {
+        "OR": 1.68,
+        "IC95": [
+          1.56,
+          1.83
+        ],
+        "estratos_informativos": 450,
+        "envios_en_estratos": 65165
+      }
+    },
+    "SAS_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.17,
+        "IC95": [
+          1.1,
+          1.25
+        ],
+        "estratos_informativos": 583,
+        "envios_en_estratos": 93815
+      },
+      "mas_homocigotos_esperados": {
+        "OR": 0.69,
+        "IC95": [
+          0.55,
+          0.85
+        ],
+        "estratos_informativos": 318,
+        "envios_en_estratos": 44956
+      },
+      "mas_AF_global": {
+        "OR": 0.73,
+        "IC95": [
+          0.6,
+          0.88
+        ],
+        "estratos_informativos": 381,
+        "envios_en_estratos": 40779
+      },
+      "mas_AF_global_y_homocigotos_esperados": {
+        "OR": 0.66,
+        "IC95": [
+          0.53,
+          0.84
+        ],
+        "estratos_informativos": 377,
+        "envios_en_estratos": 38389
+      },
+      "mas_homocigotos_observados": {
+        "OR": 1.01,
+        "IC95": [
+          0.95,
+          1.09
+        ],
+        "estratos_informativos": 827,
+        "envios_en_estratos": 82649
+      },
+      "solo_variantes_sin_homocigotos_observados": {
+        "OR": 1.15,
+        "IC95": [
+          0.93,
+          1.39
+        ],
+        "estratos_informativos": 129,
+        "envios_en_estratos": 8818
+      },
+      "solo_variantes_con_homocigotos_observados": {
+        "OR": 1.15,
+        "IC95": [
+          1.07,
+          1.23
+        ],
+        "estratos_informativos": 548,
+        "envios_en_estratos": 83685
+      }
+    }
+  },
+  "homocigotos_observados": {
+    "envios_sin_dato": 0,
+    "por_grupo": {
+      "afr": {
+        "mediana": 0.0,
+        "fraccion_con_1_o_mas": 0.415,
+        "frac_vus_sin_homocigotos": 0.2877,
+        "frac_vus_con_1_o_mas": 0.1555,
+        "correlacion_con_esperados_log": 0.571
+      },
+      "amr": {
+        "mediana": 0.0,
+        "fraccion_con_1_o_mas": 0.496,
+        "frac_vus_sin_homocigotos": 0.3459,
+        "frac_vus_con_1_o_mas": 0.2237,
+        "correlacion_con_esperados_log": 0.697
+      },
+      "eas": {
+        "mediana": 0.0,
+        "fraccion_con_1_o_mas": 0.464,
+        "frac_vus_sin_homocigotos": 0.3611,
+        "frac_vus_con_1_o_mas": 0.2351,
+        "correlacion_con_esperados_log": 0.576
+      },
+      "nfe": {
+        "mediana": 6.0,
+        "fraccion_con_1_o_mas": 0.933,
+        "frac_vus_sin_homocigotos": 0.395,
+        "frac_vus_con_1_o_mas": 0.1964,
+        "correlacion_con_esperados_log": 0.851
+      },
+      "sas": {
+        "mediana": 3.0,
+        "fraccion_con_1_o_mas": 0.876,
+        "frac_vus_sin_homocigotos": 0.3982,
+        "frac_vus_con_1_o_mas": 0.2142,
+        "correlacion_con_esperados_log": 0.687
+      }
+    }
+  }
+}

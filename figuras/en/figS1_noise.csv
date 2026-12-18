@@ -1,0 +1,29 @@
+﻿figure,panel,row,series,OR,OR_relative_to_observed,source
+S1,AMR,lambda 0,OR with added noise (mean of 20 replicates),1.069,1.0,results/verificacion_ruido_af.json
+S1,AMR,lambda 0.5,OR with added noise (mean of 20 replicates),1.076,1.0065,results/verificacion_ruido_af.json
+S1,AMR,lambda 1,OR with added noise (mean of 20 replicates),1.106,1.0346,results/verificacion_ruido_af.json
+S1,AMR,lambda 1.5,OR with added noise (mean of 20 replicates),1.123,1.0505,results/verificacion_ruido_af.json
+S1,AMR,lambda 2,OR with added noise (mean of 20 replicates),1.141,1.0674,results/verificacion_ruido_af.json
+S1,AMR,lambda -1,Quadratic extrapolation to no noise,1.036,0.9691,results/verificacion_ruido_af.json
+S1,AMR,lambda -1,Linear extrapolation to no noise,1.029,0.9626,results/verificacion_ruido_af.json
+S1,AFR,lambda 0,OR with added noise (mean of 20 replicates),1.472,1.0,results/verificacion_ruido_af.json
+S1,AFR,lambda 0.5,OR with added noise (mean of 20 replicates),1.477,1.0034,results/verificacion_ruido_af.json
+S1,AFR,lambda 1,OR with added noise (mean of 20 replicates),1.482,1.0068,results/verificacion_ruido_af.json
+S1,AFR,lambda 1.5,OR with added noise (mean of 20 replicates),1.489,1.0115,results/verificacion_ruido_af.json
+S1,AFR,lambda 2,OR with added noise (mean of 20 replicates),1.507,1.0238,results/verificacion_ruido_af.json
+S1,AFR,lambda -1,Quadratic extrapolation to no noise,1.479,1.0048,results/verificacion_ruido_af.json
+S1,AFR,lambda -1,Linear extrapolation to no noise,1.453,0.9871,results/verificacion_ruido_af.json
+S1,EAS,lambda 0,OR with added noise (mean of 20 replicates),1.668,1.0,results/verificacion_ruido_af.json
+S1,EAS,lambda 0.5,OR with added noise (mean of 20 replicates),1.684,1.0096,results/verificacion_ruido_af.json
+S1,EAS,lambda 1,OR with added noise (mean of 20 replicates),1.698,1.018,results/verificacion_ruido_af.json
+S1,EAS,lambda 1.5,OR with added noise (mean of 20 replicates),1.701,1.0198,results/verificacion_ruido_af.json
+S1,EAS,lambda 2,OR with added noise (mean of 20 replicates),1.718,1.03,results/verificacion_ruido_af.json
+S1,EAS,lambda -1,Quadratic extrapolation to no noise,1.64,0.9832,results/verificacion_ruido_af.json
+S1,EAS,lambda -1,Linear extrapolation to no noise,1.648,0.988,results/verificacion_ruido_af.json
+S1,SAS,lambda 0,OR with added noise (mean of 20 replicates),1.17,1.0,results/verificacion_ruido_af.json
+S1,SAS,lambda 0.5,OR with added noise (mean of 20 replicates),1.167,0.9974,results/verificacion_ruido_af.json
+S1,SAS,lambda 1,OR with added noise (mean of 20 replicates),1.168,0.9983,results/verificacion_ruido_af.json
+S1,SAS,lambda 1.5,OR with added noise (mean of 20 replicates),1.169,0.9991,results/verificacion_ruido_af.json
+S1,SAS,lambda 2,OR with added noise (mean of 20 replicates),1.173,1.0026,results/verificacion_ruido_af.json
+S1,SAS,lambda -1,Quadratic extrapolation to no noise,1.179,1.0077,results/verificacion_ruido_af.json
+S1,SAS,lambda -1,Linear extrapolation to no noise,1.166,0.9966,results/verificacion_ruido_af.json

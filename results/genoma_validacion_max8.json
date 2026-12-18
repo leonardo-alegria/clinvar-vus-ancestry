@@ -1,0 +1,134 @@
+{
+  "chr1": {
+    "snv_clinvar": 391135,
+    "posiciones_en_gnomad": 303933,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 267401
+  },
+  "chr2": {
+    "snv_clinvar": 370340,
+    "posiciones_en_gnomad": 278065,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 239281
+  },
+  "chr3": {
+    "snv_clinvar": 235915,
+    "posiciones_en_gnomad": 179970,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 157215
+  },
+  "chr4": {
+    "snv_clinvar": 154193,
+    "posiciones_en_gnomad": 120155,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 105705
+  },
+  "chr5": {
+    "snv_clinvar": 206156,
+    "posiciones_en_gnomad": 153430,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 131905
+  },
+  "chr6": {
+    "snv_clinvar": 192115,
+    "posiciones_en_gnomad": 149737,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 132409
+  },
+  "chr7": {
+    "snv_clinvar": 209592,
+    "posiciones_en_gnomad": 157958,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 136498
+  },
+  "chr8": {
+    "snv_clinvar": 145278,
+    "posiciones_en_gnomad": 114945,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 100350
+  },
+  "chr9": {
+    "snv_clinvar": 190375,
+    "posiciones_en_gnomad": 146866,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 127799
+  },
+  "chr10": {
+    "snv_clinvar": 160550,
+    "posiciones_en_gnomad": 122509,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 107532
+  },
+  "chr11": {
+    "snv_clinvar": 249511,
+    "posiciones_en_gnomad": 193438,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 168113
+  },
+  "chr12": {
+    "snv_clinvar": 198492,
+    "posiciones_en_gnomad": 150644,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 131073
+  },
+  "chr13": {
+    "snv_clinvar": 80093,
+    "posiciones_en_gnomad": 57094,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 47963
+  },
+  "chr14": {
+    "snv_clinvar": 137185,
+    "posiciones_en_gnomad": 104319,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 90892
+  },
+  "chr15": {
+    "snv_clinvar": 148131,
+    "posiciones_en_gnomad": 112731,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 98360
+  },
+  "chr16": {
+    "snv_clinvar": 221253,
+    "posiciones_en_gnomad": 176178,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 151215
+  },
+  "chr17": {
+    "snv_clinvar": 253073,
+    "posiciones_en_gnomad": 189295,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 162167
+  },
+  "chr18": {
+    "snv_clinvar": 71705,
+    "posiciones_en_gnomad": 54673,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 48108
+  },
+  "chr19": {
+    "snv_clinvar": 248557,
+    "posiciones_en_gnomad": 201172,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 177312
+  },
+  "chr20": {
+    "snv_clinvar": 94389,
+    "posiciones_en_gnomad": 75519,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 66905
+  },
+  "chr21": {
+    "snv_clinvar": 48110,
+    "posiciones_en_gnomad": 36110,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 32121
+  },
+  "chr22": {
+    "snv_clinvar": 92804,
+    "posiciones_en_gnomad": 72450,
+    "concordancia_ref": 1.0,
+    "cruzadas_PASS": 63207
+  }
+}

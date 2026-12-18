@@ -1,0 +1,1174 @@
+{
+  "controles": {
+    "banda": "AF máxima 0,1-1 %",
+    "bootstrap_por_gen": 500,
+    "n_envios": 393054,
+    "fraccion_en_genes_clinicos": 0.719,
+    "fraccion_con_panel_de_expertos": 0.0232,
+    "comparaciones": {
+      "AMR_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.2,
+          "IC95": [
+            1.12,
+            1.29
+          ],
+          "estratos_informativos": 593,
+          "envios_en_estratos": 109425
+        },
+        "mas_gen": {
+          "OR": 1.54,
+          "IC95": [
+            1.36,
+            1.74
+          ],
+          "estratos_informativos": 1584,
+          "envios_en_estratos": 7283
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.04,
+          "IC95": [
+            0.96,
+            1.13
+          ],
+          "estratos_informativos": 930,
+          "envios_en_estratos": 97692
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.38,
+          "IC95": [
+            1.16,
+            1.64
+          ],
+          "estratos_informativos": 1031,
+          "envios_en_estratos": 4647
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.2,
+          "IC95": [
+            1.09,
+            1.31
+          ],
+          "estratos_informativos": 544,
+          "envios_en_estratos": 76228
+        },
+        "resto_de_genes": {
+          "OR": 1.22,
+          "IC95": [
+            1.08,
+            1.37
+          ],
+          "estratos_informativos": 218,
+          "envios_en_estratos": 26642
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.19,
+          "IC95": [
+            1.1,
+            1.28
+          ],
+          "estratos_informativos": 551,
+          "envios_en_estratos": 106611
+        }
+      },
+      "AFR_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.95,
+          "IC95": [
+            1.84,
+            2.09
+          ],
+          "estratos_informativos": 767,
+          "envios_en_estratos": 204986
+        },
+        "mas_gen": {
+          "OR": 2.73,
+          "IC95": [
+            2.47,
+            3.07
+          ],
+          "estratos_informativos": 3462,
+          "envios_en_estratos": 17687
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.57,
+          "IC95": [
+            1.46,
+            1.71
+          ],
+          "estratos_informativos": 1218,
+          "envios_en_estratos": 183804
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 2.46,
+          "IC95": [
+            2.11,
+            2.92
+          ],
+          "estratos_informativos": 1979,
+          "envios_en_estratos": 9947
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.99,
+          "IC95": [
+            1.86,
+            2.17
+          ],
+          "estratos_informativos": 699,
+          "envios_en_estratos": 143074
+        },
+        "resto_de_genes": {
+          "OR": 1.68,
+          "IC95": [
+            1.54,
+            1.85
+          ],
+          "estratos_informativos": 293,
+          "envios_en_estratos": 53874
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.94,
+          "IC95": [
+            1.84,
+            2.07
+          ],
+          "estratos_informativos": 730,
+          "envios_en_estratos": 200371
+        }
+      },
+      "EAS_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 2.12,
+          "IC95": [
+            2.01,
+            2.26
+          ],
+          "estratos_informativos": 655,
+          "envios_en_estratos": 137800
+        },
+        "mas_gen": {
+          "OR": 2.93,
+          "IC95": [
+            2.61,
+            3.34
+          ],
+          "estratos_informativos": 2608,
+          "envios_en_estratos": 12014
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.66,
+          "IC95": [
+            1.56,
+            1.78
+          ],
+          "estratos_informativos": 1001,
+          "envios_en_estratos": 117990
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 2.25,
+          "IC95": [
+            1.9,
+            2.8
+          ],
+          "estratos_informativos": 1002,
+          "envios_en_estratos": 4963
+        },
+        "solo_genes_clinicos": {
+          "OR": 2.15,
+          "IC95": [
+            2.01,
+            2.31
+          ],
+          "estratos_informativos": 603,
+          "envios_en_estratos": 97382
+        },
+        "resto_de_genes": {
+          "OR": 1.95,
+          "IC95": [
+            1.77,
+            2.16
+          ],
+          "estratos_informativos": 243,
+          "envios_en_estratos": 32134
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 2.13,
+          "IC95": [
+            1.99,
+            2.28
+          ],
+          "estratos_informativos": 627,
+          "envios_en_estratos": 134590
+        }
+      },
+      "SAS_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.37,
+          "IC95": [
+            1.3,
+            1.45
+          ],
+          "estratos_informativos": 712,
+          "envios_en_estratos": 142162
+        },
+        "mas_gen": {
+          "OR": 1.96,
+          "IC95": [
+            1.76,
+            2.16
+          ],
+          "estratos_informativos": 2340,
+          "envios_en_estratos": 10962
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.15,
+          "IC95": [
+            1.08,
+            1.23
+          ],
+          "estratos_informativos": 1108,
+          "envios_en_estratos": 126269
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.87,
+          "IC95": [
+            1.63,
+            2.13
+          ],
+          "estratos_informativos": 1281,
+          "envios_en_estratos": 5926
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.4,
+          "IC95": [
+            1.3,
+            1.5
+          ],
+          "estratos_informativos": 642,
+          "envios_en_estratos": 101594
+        },
+        "resto_de_genes": {
+          "OR": 1.33,
+          "IC95": [
+            1.21,
+            1.48
+          ],
+          "estratos_informativos": 266,
+          "envios_en_estratos": 33448
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.35,
+          "IC95": [
+            1.28,
+            1.43
+          ],
+          "estratos_informativos": 679,
+          "envios_en_estratos": 138807
+        }
+      }
+    }
+  },
+  "contrafactual": {
+    "AF_maxima_0,1-1%__lab_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 35019,
+          "cobertura_estratos_con_NFE": 0.978,
+          "envios_VUS": 8841,
+          "VUS_observadas_en_estratos_cubiertos": 8485,
+          "VUS_esperadas_con_tasa_NFE": 7913,
+          "VUS_de_mas": 572,
+          "VUS_de_mas_IC95": [
+            313,
+            845
+          ],
+          "porcentaje_de_las_VUS_observadas": 6.7
+        },
+        "AFR": {
+          "envios": 136512,
+          "cobertura_estratos_con_NFE": 0.983,
+          "envios_VUS": 31655,
+          "VUS_observadas_en_estratos_cubiertos": 30714,
+          "VUS_esperadas_con_tasa_NFE": 23193,
+          "VUS_de_mas": 7521,
+          "VUS_de_mas_IC95": [
+            6818,
+            8369
+          ],
+          "porcentaje_de_las_VUS_observadas": 24.5
+        },
+        "EAS": {
+          "envios": 53195,
+          "cobertura_estratos_con_NFE": 0.965,
+          "envios_VUS": 15876,
+          "VUS_observadas_en_estratos_cubiertos": 14930,
+          "VUS_esperadas_con_tasa_NFE": 10988,
+          "VUS_de_mas": 3942,
+          "VUS_de_mas_IC95": [
+            3462,
+            4563
+          ],
+          "porcentaje_de_las_VUS_observadas": 26.4
+        },
+        "SAS": {
+          "envios": 68313,
+          "cobertura_estratos_con_NFE": 0.977,
+          "envios_VUS": 15030,
+          "VUS_observadas_en_estratos_cubiertos": 14238,
+          "VUS_esperadas_con_tasa_NFE": 12561,
+          "VUS_de_mas": 1677,
+          "VUS_de_mas_IC95": [
+            1297,
+            2127
+          ],
+          "porcentaje_de_las_VUS_observadas": 11.8
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 13713,
+        "IC95": [
+          12129,
+          15663
+        ],
+        "porcentaje_de_las_VUS_observadas": 20.1
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 20874,
+        "amr": 5071,
+        "eas": 10035,
+        "nfe": 7680,
+        "sas": 9599
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 251486,
+          "cobertura_estratos_con_NFE": 0.988,
+          "envios_VUS": 141033,
+          "VUS_observadas_en_estratos_cubiertos": 139205,
+          "VUS_esperadas_con_tasa_NFE": 134463,
+          "VUS_de_mas": 4742,
+          "VUS_de_mas_IC95": [
+            3761,
+            5931
+          ],
+          "porcentaje_de_las_VUS_observadas": 3.4
+        },
+        "AFR": {
+          "envios": 358339,
+          "cobertura_estratos_con_NFE": 0.988,
+          "envios_VUS": 165610,
+          "VUS_observadas_en_estratos_cubiertos": 163347,
+          "VUS_esperadas_con_tasa_NFE": 148497,
+          "VUS_de_mas": 14850,
+          "VUS_de_mas_IC95": [
+            13003,
+            16889
+          ],
+          "porcentaje_de_las_VUS_observadas": 9.1
+        },
+        "EAS": {
+          "envios": 213365,
+          "cobertura_estratos_con_NFE": 0.978,
+          "envios_VUS": 113784,
+          "VUS_observadas_en_estratos_cubiertos": 110869,
+          "VUS_esperadas_con_tasa_NFE": 103430,
+          "VUS_de_mas": 7439,
+          "VUS_de_mas_IC95": [
+            6399,
+            8668
+          ],
+          "porcentaje_de_las_VUS_observadas": 6.7
+        },
+        "SAS": {
+          "envios": 230006,
+          "cobertura_estratos_con_NFE": 0.983,
+          "envios_VUS": 109794,
+          "VUS_observadas_en_estratos_cubiertos": 107276,
+          "VUS_esperadas_con_tasa_NFE": 102368,
+          "VUS_de_mas": 4908,
+          "VUS_de_mas_IC95": [
+            3930,
+            6043
+          ],
+          "porcentaje_de_las_VUS_observadas": 4.6
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 31941,
+        "IC95": [
+          27495,
+          37523
+        ],
+        "porcentaje_de_las_VUS_observadas": 6.1
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 112892,
+        "amr": 92647,
+        "eas": 80873,
+        "nfe": 68028,
+        "sas": 76068
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_cons_x_subbanda__min20": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 20,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 251486,
+          "cobertura_estratos_con_NFE": 0.972,
+          "envios_VUS": 141033,
+          "VUS_observadas_en_estratos_cubiertos": 136947,
+          "VUS_esperadas_con_tasa_NFE": 132265,
+          "VUS_de_mas": 4682,
+          "VUS_de_mas_IC95": [
+            3668,
+            5997
+          ],
+          "porcentaje_de_las_VUS_observadas": 3.4
+        },
+        "AFR": {
+          "envios": 358339,
+          "cobertura_estratos_con_NFE": 0.972,
+          "envios_VUS": 165610,
+          "VUS_observadas_en_estratos_cubiertos": 160867,
+          "VUS_esperadas_con_tasa_NFE": 146271,
+          "VUS_de_mas": 14596,
+          "VUS_de_mas_IC95": [
+            12841,
+            16834
+          ],
+          "porcentaje_de_las_VUS_observadas": 9.1
+        },
+        "EAS": {
+          "envios": 213365,
+          "cobertura_estratos_con_NFE": 0.961,
+          "envios_VUS": 113784,
+          "VUS_observadas_en_estratos_cubiertos": 108907,
+          "VUS_esperadas_con_tasa_NFE": 101585,
+          "VUS_de_mas": 7322,
+          "VUS_de_mas_IC95": [
+            6384,
+            8730
+          ],
+          "porcentaje_de_las_VUS_observadas": 6.7
+        },
+        "SAS": {
+          "envios": 230006,
+          "cobertura_estratos_con_NFE": 0.963,
+          "envios_VUS": 109794,
+          "VUS_observadas_en_estratos_cubiertos": 105012,
+          "VUS_esperadas_con_tasa_NFE": 100210,
+          "VUS_de_mas": 4802,
+          "VUS_de_mas_IC95": [
+            3839,
+            6041
+          ],
+          "porcentaje_de_las_VUS_observadas": 4.6
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 31403,
+        "IC95": [
+          26899,
+          37224
+        ],
+        "porcentaje_de_las_VUS_observadas": 6.1
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 112892,
+        "amr": 92647,
+        "eas": 80873,
+        "nfe": 68028,
+        "sas": 76068
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_gen_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "gene_name",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 251486,
+          "cobertura_estratos_con_NFE": 0.13,
+          "envios_VUS": 141033,
+          "VUS_observadas_en_estratos_cubiertos": 21404,
+          "VUS_esperadas_con_tasa_NFE": 20148,
+          "VUS_de_mas": 1256,
+          "VUS_de_mas_IC95": [
+            712,
+            1861
+          ],
+          "porcentaje_de_las_VUS_observadas": 5.9
+        },
+        "AFR": {
+          "envios": 358339,
+          "cobertura_estratos_con_NFE": 0.096,
+          "envios_VUS": 165610,
+          "VUS_observadas_en_estratos_cubiertos": 20974,
+          "VUS_esperadas_con_tasa_NFE": 18944,
+          "VUS_de_mas": 2030,
+          "VUS_de_mas_IC95": [
+            1078,
+            3308
+          ],
+          "porcentaje_de_las_VUS_observadas": 9.7
+        },
+        "EAS": {
+          "envios": 213365,
+          "cobertura_estratos_con_NFE": 0.126,
+          "envios_VUS": 113784,
+          "VUS_observadas_en_estratos_cubiertos": 16836,
+          "VUS_esperadas_con_tasa_NFE": 15370,
+          "VUS_de_mas": 1466,
+          "VUS_de_mas_IC95": [
+            822,
+            2180
+          ],
+          "porcentaje_de_las_VUS_observadas": 8.7
+        },
+        "SAS": {
+          "envios": 230006,
+          "cobertura_estratos_con_NFE": 0.108,
+          "envios_VUS": 109794,
+          "VUS_observadas_en_estratos_cubiertos": 14860,
+          "VUS_esperadas_con_tasa_NFE": 13668,
+          "VUS_de_mas": 1192,
+          "VUS_de_mas_IC95": [
+            648,
+            1790
+          ],
+          "porcentaje_de_las_VUS_observadas": 8.0
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 5944,
+        "IC95": [
+          3324,
+          9089
+        ],
+        "porcentaje_de_las_VUS_observadas": 8.0
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 112892,
+        "amr": 92647,
+        "eas": 80873,
+        "nfe": 68028,
+        "sas": 76068
+      }
+    }
+  },
+  "carga_esperada_por_persona": {
+    "variantes_VUS": 1466532,
+    "variantes_VUS_en_genes_clinicos": 571885,
+    "definicion_gen_clinico": ">= 10 SNV P/LP en ClinVar",
+    "bootstrap_por_gen": 500,
+    "por_grupo": {
+      "NFE": {
+        "total": 91.87,
+        "AF_propia_<0,01%": 28.25,
+        "AF_propia_0,01-0,1%": 30.59,
+        "AF_propia_0,1-1%": 11.95,
+        "AF_propia_>=1%": 21.08,
+        "AF_propia_>=0,1%": 33.04,
+        "genes_clinicos_total": 17.34,
+        "genes_clinicos_AF_propia_>=0,1%": 2.38,
+        "n_variantes_VUS_con_AF_propia_>=0,1%": 3335,
+        "n_variantes_VUS_con_AF_propia_>=1%": 75
+      },
+      "AMR": {
+        "total": 112.7,
+        "AF_propia_<0,01%": 24.12,
+        "AF_propia_0,01-0,1%": 54.06,
+        "AF_propia_0,1-1%": 11.56,
+        "AF_propia_>=1%": 22.96,
+        "AF_propia_>=0,1%": 34.53,
+        "genes_clinicos_total": 22.24,
+        "genes_clinicos_AF_propia_>=0,1%": 2.47,
+        "n_variantes_VUS_con_AF_propia_>=0,1%": 3532,
+        "n_variantes_VUS_con_AF_propia_>=1%": 71
+      },
+      "AFR": {
+        "total": 179.26,
+        "AF_propia_<0,01%": 25.16,
+        "AF_propia_0,01-0,1%": 58.19,
+        "AF_propia_0,1-1%": 64.27,
+        "AF_propia_>=1%": 31.64,
+        "AF_propia_>=0,1%": 95.91,
+        "genes_clinicos_total": 30.31,
+        "genes_clinicos_AF_propia_>=0,1%": 9.0,
+        "n_variantes_VUS_con_AF_propia_>=0,1%": 13152,
+        "n_variantes_VUS_con_AF_propia_>=1%": 340
+      },
+      "EAS": {
+        "total": 110.71,
+        "AF_propia_<0,01%": 13.52,
+        "AF_propia_0,01-0,1%": 38.15,
+        "AF_propia_0,1-1%": 28.48,
+        "AF_propia_>=1%": 30.55,
+        "AF_propia_>=0,1%": 59.04,
+        "genes_clinicos_total": 24.98,
+        "genes_clinicos_AF_propia_>=0,1%": 9.82,
+        "n_variantes_VUS_con_AF_propia_>=0,1%": 6389,
+        "n_variantes_VUS_con_AF_propia_>=1%": 224
+      },
+      "SAS": {
+        "total": 105.16,
+        "AF_propia_<0,01%": 17.7,
+        "AF_propia_0,01-0,1%": 42.61,
+        "AF_propia_0,1-1%": 19.84,
+        "AF_propia_>=1%": 25.02,
+        "AF_propia_>=0,1%": 44.85,
+        "genes_clinicos_total": 21.95,
+        "genes_clinicos_AF_propia_>=0,1%": 4.94,
+        "n_variantes_VUS_con_AF_propia_>=0,1%": 5792,
+        "n_variantes_VUS_con_AF_propia_>=1%": 97
+      }
+    },
+    "fraccion_VUS_de_los_alelos_clasificados": {
+      "NFE": {
+        "AF_propia_<0,01%": {
+          "fraccion": 0.6458,
+          "IC95": [
+            0.6392,
+            0.6519
+          ],
+          "alelos_VUS_por_persona": 28.25,
+          "alelos_VUS_o_BLB_por_persona": 43.75
+        },
+        "AF_propia_0,01-0,1%": {
+          "fraccion": 0.4849,
+          "IC95": [
+            0.4771,
+            0.4923
+          ],
+          "alelos_VUS_por_persona": 30.59,
+          "alelos_VUS_o_BLB_por_persona": 63.08
+        },
+        "AF_propia_0,1-1%": {
+          "fraccion": 0.0555,
+          "IC95": [
+            0.0526,
+            0.058
+          ],
+          "alelos_VUS_por_persona": 11.95,
+          "alelos_VUS_o_BLB_por_persona": 215.3
+        },
+        "AF_propia_>=1%": {
+          "fraccion": 0.0008,
+          "IC95": [
+            0.0006,
+            0.0012
+          ],
+          "alelos_VUS_por_persona": 21.08,
+          "alelos_VUS_o_BLB_por_persona": 24963.42
+        },
+        "AF_propia_>=0,1%": {
+          "fraccion": 0.0013,
+          "IC95": [
+            0.001,
+            0.0016
+          ],
+          "alelos_VUS_por_persona": 33.04,
+          "alelos_VUS_o_BLB_por_persona": 25178.71
+        },
+        "todas": {
+          "fraccion": 0.0036,
+          "IC95": [
+            0.0033,
+            0.004
+          ],
+          "alelos_VUS_por_persona": 91.87,
+          "alelos_VUS_o_BLB_por_persona": 25285.54
+        }
+      },
+      "AMR": {
+        "AF_propia_<0,01%": {
+          "fraccion": 0.6541,
+          "IC95": [
+            0.6472,
+            0.6605
+          ],
+          "alelos_VUS_por_persona": 24.12,
+          "alelos_VUS_o_BLB_por_persona": 36.88
+        },
+        "AF_propia_0,01-0,1%": {
+          "fraccion": 0.4589,
+          "IC95": [
+            0.4513,
+            0.4659
+          ],
+          "alelos_VUS_por_persona": 54.06,
+          "alelos_VUS_o_BLB_por_persona": 117.8
+        },
+        "AF_propia_0,1-1%": {
+          "fraccion": 0.0314,
+          "IC95": [
+            0.0298,
+            0.033
+          ],
+          "alelos_VUS_por_persona": 11.56,
+          "alelos_VUS_o_BLB_por_persona": 368.02
+        },
+        "AF_propia_>=1%": {
+          "fraccion": 0.0009,
+          "IC95": [
+            0.0006,
+            0.0014
+          ],
+          "alelos_VUS_por_persona": 22.96,
+          "alelos_VUS_o_BLB_por_persona": 25220.27
+        },
+        "AF_propia_>=0,1%": {
+          "fraccion": 0.0013,
+          "IC95": [
+            0.001,
+            0.0019
+          ],
+          "alelos_VUS_por_persona": 34.53,
+          "alelos_VUS_o_BLB_por_persona": 25588.29
+        },
+        "todas": {
+          "fraccion": 0.0044,
+          "IC95": [
+            0.004,
+            0.0049
+          ],
+          "alelos_VUS_por_persona": 112.7,
+          "alelos_VUS_o_BLB_por_persona": 25742.97
+        }
+      },
+      "AFR": {
+        "AF_propia_<0,01%": {
+          "fraccion": 0.6606,
+          "IC95": [
+            0.6534,
+            0.6673
+          ],
+          "alelos_VUS_por_persona": 25.16,
+          "alelos_VUS_o_BLB_por_persona": 38.08
+        },
+        "AF_propia_0,01-0,1%": {
+          "fraccion": 0.5314,
+          "IC95": [
+            0.5242,
+            0.5383
+          ],
+          "alelos_VUS_por_persona": 58.19,
+          "alelos_VUS_o_BLB_por_persona": 109.49
+        },
+        "AF_propia_0,1-1%": {
+          "fraccion": 0.1627,
+          "IC95": [
+            0.1557,
+            0.169
+          ],
+          "alelos_VUS_por_persona": 64.27,
+          "alelos_VUS_o_BLB_por_persona": 394.96
+        },
+        "AF_propia_>=1%": {
+          "fraccion": 0.0011,
+          "IC95": [
+            0.0007,
+            0.0016
+          ],
+          "alelos_VUS_por_persona": 31.64,
+          "alelos_VUS_o_BLB_por_persona": 28536.07
+        },
+        "AF_propia_>=0,1%": {
+          "fraccion": 0.0033,
+          "IC95": [
+            0.0029,
+            0.0039
+          ],
+          "alelos_VUS_por_persona": 95.91,
+          "alelos_VUS_o_BLB_por_persona": 28931.03
+        },
+        "todas": {
+          "fraccion": 0.0062,
+          "IC95": [
+            0.0057,
+            0.0068
+          ],
+          "alelos_VUS_por_persona": 179.26,
+          "alelos_VUS_o_BLB_por_persona": 29078.6
+        }
+      },
+      "EAS": {
+        "AF_propia_<0,01%": {
+          "fraccion": 0.6124,
+          "IC95": [
+            0.6045,
+            0.6195
+          ],
+          "alelos_VUS_por_persona": 13.52,
+          "alelos_VUS_o_BLB_por_persona": 22.07
+        },
+        "AF_propia_0,01-0,1%": {
+          "fraccion": 0.5731,
+          "IC95": [
+            0.5641,
+            0.5813
+          ],
+          "alelos_VUS_por_persona": 38.15,
+          "alelos_VUS_o_BLB_por_persona": 66.57
+        },
+        "AF_propia_0,1-1%": {
+          "fraccion": 0.1995,
+          "IC95": [
+            0.1917,
+            0.2071
+          ],
+          "alelos_VUS_por_persona": 28.48,
+          "alelos_VUS_o_BLB_por_persona": 142.77
+        },
+        "AF_propia_>=1%": {
+          "fraccion": 0.0012,
+          "IC95": [
+            0.0008,
+            0.0018
+          ],
+          "alelos_VUS_por_persona": 30.55,
+          "alelos_VUS_o_BLB_por_persona": 25581.04
+        },
+        "AF_propia_>=0,1%": {
+          "fraccion": 0.0023,
+          "IC95": [
+            0.0018,
+            0.0029
+          ],
+          "alelos_VUS_por_persona": 59.04,
+          "alelos_VUS_o_BLB_por_persona": 25723.82
+        },
+        "todas": {
+          "fraccion": 0.0043,
+          "IC95": [
+            0.0038,
+            0.0049
+          ],
+          "alelos_VUS_por_persona": 110.71,
+          "alelos_VUS_o_BLB_por_persona": 25812.46
+        }
+      },
+      "SAS": {
+        "AF_propia_<0,01%": {
+          "fraccion": 0.5892,
+          "IC95": [
+            0.5825,
+            0.5954
+          ],
+          "alelos_VUS_por_persona": 17.7,
+          "alelos_VUS_o_BLB_por_persona": 30.05
+        },
+        "AF_propia_0,01-0,1%": {
+          "fraccion": 0.4811,
+          "IC95": [
+            0.4732,
+            0.4883
+          ],
+          "alelos_VUS_por_persona": 42.61,
+          "alelos_VUS_o_BLB_por_persona": 88.56
+        },
+        "AF_propia_0,1-1%": {
+          "fraccion": 0.0819,
+          "IC95": [
+            0.0787,
+            0.0856
+          ],
+          "alelos_VUS_por_persona": 19.84,
+          "alelos_VUS_o_BLB_por_persona": 242.07
+        },
+        "AF_propia_>=1%": {
+          "fraccion": 0.001,
+          "IC95": [
+            0.0006,
+            0.0015
+          ],
+          "alelos_VUS_por_persona": 25.02,
+          "alelos_VUS_o_BLB_por_persona": 25203.42
+        },
+        "AF_propia_>=0,1%": {
+          "fraccion": 0.0018,
+          "IC95": [
+            0.0014,
+            0.0023
+          ],
+          "alelos_VUS_por_persona": 44.85,
+          "alelos_VUS_o_BLB_por_persona": 25445.48
+        },
+        "todas": {
+          "fraccion": 0.0041,
+          "IC95": [
+            0.0037,
+            0.0046
+          ],
+          "alelos_VUS_por_persona": 105.16,
+          "alelos_VUS_o_BLB_por_persona": 25564.09
+        }
+      }
+    },
+    "razon_frente_a_NFE": {
+      "AMR": {
+        "total": {
+          "razon": 1.23,
+          "IC95": [
+            1.18,
+            1.29
+          ]
+        },
+        "AF_propia_<0,01%": {
+          "razon": 0.85,
+          "IC95": [
+            0.85,
+            0.86
+          ]
+        },
+        "AF_propia_0,01-0,1%": {
+          "razon": 1.77,
+          "IC95": [
+            1.74,
+            1.79
+          ]
+        },
+        "AF_propia_0,1-1%": {
+          "razon": 0.97,
+          "IC95": [
+            0.92,
+            1.01
+          ]
+        },
+        "AF_propia_>=1%": {
+          "razon": 1.09,
+          "IC95": [
+            0.89,
+            1.34
+          ]
+        },
+        "AF_propia_>=0,1%": {
+          "razon": 1.05,
+          "IC95": [
+            0.92,
+            1.2
+          ]
+        },
+        "genes_clinicos_total": {
+          "razon": 1.28,
+          "IC95": [
+            1.25,
+            1.31
+          ]
+        },
+        "genes_clinicos_AF_propia_>=0,1%": {
+          "razon": 1.04,
+          "IC95": [
+            0.9,
+            1.22
+          ]
+        }
+      },
+      "AFR": {
+        "total": {
+          "razon": 1.95,
+          "IC95": [
+            1.84,
+            2.08
+          ]
+        },
+        "AF_propia_<0,01%": {
+          "razon": 0.89,
+          "IC95": [
+            0.89,
+            0.9
+          ]
+        },
+        "AF_propia_0,01-0,1%": {
+          "razon": 1.9,
+          "IC95": [
+            1.87,
+            1.93
+          ]
+        },
+        "AF_propia_0,1-1%": {
+          "razon": 5.38,
+          "IC95": [
+            5.12,
+            5.65
+          ]
+        },
+        "AF_propia_>=1%": {
+          "razon": 1.5,
+          "IC95": [
+            1.17,
+            2.04
+          ]
+        },
+        "AF_propia_>=0,1%": {
+          "razon": 2.9,
+          "IC95": [
+            2.49,
+            3.51
+          ]
+        },
+        "genes_clinicos_total": {
+          "razon": 1.75,
+          "IC95": [
+            1.68,
+            1.81
+          ]
+        },
+        "genes_clinicos_AF_propia_>=0,1%": {
+          "razon": 3.77,
+          "IC95": [
+            3.01,
+            4.84
+          ]
+        }
+      },
+      "EAS": {
+        "total": {
+          "razon": 1.2,
+          "IC95": [
+            1.13,
+            1.3
+          ]
+        },
+        "AF_propia_<0,01%": {
+          "razon": 0.48,
+          "IC95": [
+            0.47,
+            0.48
+          ]
+        },
+        "AF_propia_0,01-0,1%": {
+          "razon": 1.25,
+          "IC95": [
+            1.23,
+            1.27
+          ]
+        },
+        "AF_propia_0,1-1%": {
+          "razon": 2.38,
+          "IC95": [
+            2.25,
+            2.51
+          ]
+        },
+        "AF_propia_>=1%": {
+          "razon": 1.45,
+          "IC95": [
+            1.14,
+            1.89
+          ]
+        },
+        "AF_propia_>=0,1%": {
+          "razon": 1.79,
+          "IC95": [
+            1.56,
+            2.09
+          ]
+        },
+        "genes_clinicos_total": {
+          "razon": 1.44,
+          "IC95": [
+            1.38,
+            1.51
+          ]
+        },
+        "genes_clinicos_AF_propia_>=0,1%": {
+          "razon": 4.12,
+          "IC95": [
+            3.16,
+            5.43
+          ]
+        }
+      },
+      "SAS": {
+        "total": {
+          "razon": 1.14,
+          "IC95": [
+            1.1,
+            1.2
+          ]
+        },
+        "AF_propia_<0,01%": {
+          "razon": 0.63,
+          "IC95": [
+            0.62,
+            0.63
+          ]
+        },
+        "AF_propia_0,01-0,1%": {
+          "razon": 1.39,
+          "IC95": [
+            1.37,
+            1.41
+          ]
+        },
+        "AF_propia_0,1-1%": {
+          "razon": 1.66,
+          "IC95": [
+            1.57,
+            1.76
+          ]
+        },
+        "AF_propia_>=1%": {
+          "razon": 1.19,
+          "IC95": [
+            0.97,
+            1.43
+          ]
+        },
+        "AF_propia_>=0,1%": {
+          "razon": 1.36,
+          "IC95": [
+            1.22,
+            1.53
+          ]
+        },
+        "genes_clinicos_total": {
+          "razon": 1.27,
+          "IC95": [
+            1.23,
+            1.3
+          ]
+        },
+        "genes_clinicos_AF_propia_>=0,1%": {
+          "razon": 2.07,
+          "IC95": [
+            1.73,
+            2.55
+          ]
+        }
+      }
+    }
+  }
+}

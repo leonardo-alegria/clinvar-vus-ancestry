@@ -1,0 +1,911 @@
+{
+  "nota": "OR de Mantel-Haenszel de VUS frente a NFE: [OR, IC95 inferior, IC95 superior, envíos en estratos con los dos grupos]. IC analítico, sin remuestreo de genes.",
+  "A_ajuste": {
+    "porcentaje_VUS_por_envio_sin_ajustar": {
+      "afr": 23.3,
+      "amr": 28.5,
+      "eas": 30.3,
+      "nfe": 21.0,
+      "sas": 23.7
+    },
+    "sin_ajustar": {
+      "AMR": [
+        1.505,
+        1.454,
+        1.557,
+        82689
+      ],
+      "AFR": [
+        1.144,
+        1.118,
+        1.172,
+        190589
+      ],
+      "EAS": [
+        1.636,
+        1.592,
+        1.682,
+        110159
+      ],
+      "SAS": [
+        1.171,
+        1.139,
+        1.205,
+        112703
+      ]
+    },
+    "laboratorio": {
+      "AMR": [
+        1.434,
+        1.374,
+        1.495,
+        82294
+      ],
+      "AFR": [
+        0.995,
+        0.966,
+        1.024,
+        190224
+      ],
+      "EAS": [
+        1.407,
+        1.359,
+        1.455,
+        109407
+      ],
+      "SAS": [
+        1.077,
+        1.04,
+        1.115,
+        112303
+      ]
+    },
+    "consecuencia": {
+      "AMR": [
+        1.522,
+        1.466,
+        1.579,
+        82689
+      ],
+      "AFR": [
+        1.305,
+        1.272,
+        1.339,
+        190589
+      ],
+      "EAS": [
+        1.767,
+        1.716,
+        1.82,
+        110159
+      ],
+      "SAS": [
+        1.238,
+        1.201,
+        1.276,
+        112703
+      ]
+    },
+    "sub-banda": {
+      "AMR": [
+        1.115,
+        1.075,
+        1.156,
+        82689
+      ],
+      "AFR": [
+        1.321,
+        1.289,
+        1.354,
+        190589
+      ],
+      "EAS": [
+        1.626,
+        1.581,
+        1.673,
+        110159
+      ],
+      "SAS": [
+        1.109,
+        1.076,
+        1.142,
+        112703
+      ]
+    },
+    "consecuencia_x_sub-banda": {
+      "AMR": [
+        1.078,
+        1.036,
+        1.122,
+        82657
+      ],
+      "AFR": [
+        1.507,
+        1.466,
+        1.549,
+        190589
+      ],
+      "EAS": [
+        1.783,
+        1.729,
+        1.839,
+        110159
+      ],
+      "SAS": [
+        1.156,
+        1.12,
+        1.195,
+        112703
+      ]
+    },
+    "laboratorio_x_consecuencia": {
+      "AMR": [
+        1.468,
+        1.402,
+        1.537,
+        81805
+      ],
+      "AFR": [
+        1.123,
+        1.088,
+        1.159,
+        189759
+      ],
+      "EAS": [
+        1.526,
+        1.471,
+        1.584,
+        108893
+      ],
+      "SAS": [
+        1.134,
+        1.093,
+        1.177,
+        111925
+      ]
+    },
+    "laboratorio_x_sub-banda": {
+      "AMR": [
+        1.086,
+        1.038,
+        1.135,
+        81359
+      ],
+      "AFR": [
+        1.249,
+        1.21,
+        1.289,
+        189708
+      ],
+      "EAS": [
+        1.506,
+        1.453,
+        1.561,
+        108798
+      ],
+      "SAS": [
+        1.094,
+        1.054,
+        1.135,
+        111764
+      ]
+    },
+    "laboratorio_x_consecuencia_x_sub-banda": {
+      "AMR": [
+        1.069,
+        1.017,
+        1.124,
+        80339
+      ],
+      "AFR": [
+        1.472,
+        1.421,
+        1.525,
+        188661
+      ],
+      "EAS": [
+        1.668,
+        1.604,
+        1.735,
+        107826
+      ],
+      "SAS": [
+        1.17,
+        1.123,
+        1.219,
+        110971
+      ]
+    },
+    "solo_missense__laboratorio_x_sub-banda": {
+      "AMR": [
+        1.088,
+        1.03,
+        1.148,
+        44480
+      ],
+      "AFR": [
+        1.53,
+        1.472,
+        1.591,
+        96259
+      ],
+      "EAS": [
+        1.719,
+        1.646,
+        1.796,
+        58541
+      ],
+      "SAS": [
+        1.162,
+        1.111,
+        1.215,
+        59515
+      ]
+    },
+    "reparto_por_sub-banda_%": {
+      "afr": {
+        "-12": 25.6,
+        "-11": 23.7,
+        "-10": 24.2,
+        "-9": 26.5
+      },
+      "amr": {
+        "-12": 49.3,
+        "-11": 27.7,
+        "-10": 15.3,
+        "-9": 7.7
+      },
+      "eas": {
+        "-12": 33.5,
+        "-11": 25.9,
+        "-10": 22.6,
+        "-9": 18.0
+      },
+      "nfe": {
+        "-12": 31.1,
+        "-11": 25.3,
+        "-10": 24.6,
+        "-9": 18.9
+      },
+      "sas": {
+        "-12": 35.0,
+        "-11": 25.4,
+        "-10": 21.7,
+        "-9": 17.9
+      }
+    },
+    "reparto_por_consecuencia_%": {
+      "afr": {
+        "missense": 49.5,
+        "sinonima": 35.2,
+        "intron": 13.5,
+        "UTR": 1.2,
+        "LoF": 0.3,
+        "splicing": 0.2,
+        "otra": 0.1
+      },
+      "amr": {
+        "missense": 57.4,
+        "sinonima": 29.1,
+        "intron": 11.9,
+        "UTR": 1.0,
+        "LoF": 0.3,
+        "otra": 0.2,
+        "splicing": 0.1
+      },
+      "eas": {
+        "missense": 54.5,
+        "sinonima": 31.2,
+        "intron": 12.4,
+        "UTR": 1.4,
+        "LoF": 0.3,
+        "splicing": 0.1,
+        "otra": 0.1
+      },
+      "nfe": {
+        "missense": 54.1,
+        "sinonima": 31.6,
+        "intron": 12.1,
+        "UTR": 1.5,
+        "LoF": 0.4,
+        "splicing": 0.2,
+        "otra": 0.2
+      },
+      "sas": {
+        "missense": 53.0,
+        "sinonima": 32.5,
+        "intron": 12.8,
+        "UTR": 1.2,
+        "LoF": 0.3,
+        "otra": 0.1,
+        "splicing": 0.1
+      }
+    },
+    "porcentaje_VUS_por_sub-banda": {
+      "afr": {
+        "-12": 43.0,
+        "-11": 25.5,
+        "-10": 15.2,
+        "-9": 9.5
+      },
+      "amr": {
+        "-12": 40.2,
+        "-11": 21.4,
+        "-10": 13.7,
+        "-9": 8.9
+      },
+      "eas": {
+        "-12": 40.7,
+        "-11": 32.3,
+        "-10": 24.2,
+        "-9": 15.5
+      },
+      "nfe": {
+        "-12": 36.7,
+        "-11": 22.6,
+        "-10": 11.3,
+        "-9": 5.4
+      },
+      "sas": {
+        "-12": 40.9,
+        "-11": 21.0,
+        "-10": 12.2,
+        "-9": 7.9
+      }
+    },
+    "definicion_anterior_sin_ajustar": {
+      "AMR": [
+        1.716,
+        1.667,
+        1.767,
+        135034
+      ],
+      "AFR": [
+        1.534,
+        1.502,
+        1.566,
+        236527
+      ],
+      "EAS": [
+        2.162,
+        2.108,
+        2.216,
+        153210
+      ],
+      "SAS": [
+        1.433,
+        1.398,
+        1.469,
+        168328
+      ]
+    }
+  },
+  "B_AN_minimo": {
+    "AN_maximo_por_grupo": {
+      "nfe": 1112012.0,
+      "afr": 33480.0,
+      "amr": 44724.0,
+      "eas": 39700.0,
+      "sas": 86258.0,
+      "fin": 53420.0,
+      "asj": 26136.0,
+      "mid": 5768.0
+    },
+    "variantes_de_la_banda_con_AN_cero": {
+      "nfe": 0,
+      "afr": 0,
+      "amr": 0,
+      "eas": 0,
+      "sas": 0,
+      "fin": 0,
+      "asj": 0,
+      "mid": 0
+    },
+    "variantes_de_la_banda_con_AN_menor_del_80%_del_maximo": {
+      "nfe": 1871,
+      "afr": 2614,
+      "amr": 10589,
+      "eas": 1642,
+      "sas": 2009,
+      "fin": 5968,
+      "asj": 2262,
+      "mid": 5684
+    },
+    "variantes_en_la_banda": 118502,
+    "todos_los_envios": {
+      "AMR": [
+        1.069,
+        1.017,
+        1.124,
+        80339
+      ],
+      "AFR": [
+        1.472,
+        1.421,
+        1.525,
+        188661
+      ],
+      "EAS": [
+        1.668,
+        1.604,
+        1.735,
+        107826
+      ],
+      "SAS": [
+        1.17,
+        1.123,
+        1.219,
+        110971
+      ]
+    },
+    "AN_>=80%_del_maximo_en_los_5_grupos": {
+      "envios": 298130,
+      "AMR": [
+        1.06,
+        1.006,
+        1.116,
+        74374
+      ],
+      "AFR": [
+        1.464,
+        1.412,
+        1.519,
+        175319
+      ],
+      "EAS": [
+        1.655,
+        1.588,
+        1.724,
+        100079
+      ],
+      "SAS": [
+        1.156,
+        1.108,
+        1.206,
+        103374
+      ]
+    },
+    "AN_>=80%_del_maximo_en_los_8_grupos": {
+      "envios": 288768,
+      "AMR": [
+        1.053,
+        0.999,
+        1.109,
+        71949
+      ],
+      "AFR": [
+        1.453,
+        1.4,
+        1.508,
+        169719
+      ],
+      "EAS": [
+        1.653,
+        1.586,
+        1.723,
+        96856
+      ],
+      "SAS": [
+        1.149,
+        1.101,
+        1.2,
+        100113
+      ]
+    }
+  },
+  "C_por_periodo": {
+    "envios_sin_fecha": 23063,
+    "hasta_2019": {
+      "envios": 73490,
+      "laboratorio_x_consecuencia_x_sub-banda": {
+        "AMR": [
+          1.123,
+          1.016,
+          1.242,
+          18924
+        ],
+        "AFR": [
+          1.376,
+          1.288,
+          1.47,
+          43685
+        ],
+        "EAS": [
+          1.57,
+          1.463,
+          1.685,
+          26523
+        ],
+        "SAS": [
+          1.284,
+          1.192,
+          1.384,
+          25202
+        ]
+      },
+      "mas_homocigotos_observados_v4": {
+        "AMR": [
+          0.909,
+          0.799,
+          1.033,
+          15940
+        ],
+        "AFR": [
+          1.071,
+          0.938,
+          1.222,
+          22076
+        ],
+        "EAS": [
+          1.039,
+          0.919,
+          1.174,
+          17667
+        ],
+        "SAS": [
+          1.122,
+          1.031,
+          1.221,
+          22985
+        ]
+      }
+    },
+    "2020-2023": {
+      "envios": 74650,
+      "laboratorio_x_consecuencia_x_sub-banda": {
+        "AMR": [
+          1.068,
+          0.962,
+          1.185,
+          17510
+        ],
+        "AFR": [
+          1.341,
+          1.245,
+          1.445,
+          41334
+        ],
+        "EAS": [
+          1.471,
+          1.352,
+          1.601,
+          23741
+        ],
+        "SAS": [
+          0.97,
+          0.891,
+          1.056,
+          24421
+        ]
+      },
+      "mas_homocigotos_observados_v4": {
+        "AMR": [
+          0.828,
+          0.725,
+          0.945,
+          14795
+        ],
+        "AFR": [
+          1.037,
+          0.918,
+          1.172,
+          24922
+        ],
+        "EAS": [
+          0.848,
+          0.744,
+          0.966,
+          16501
+        ],
+        "SAS": [
+          0.831,
+          0.757,
+          0.911,
+          22228
+        ]
+      }
+    },
+    "desde_2024": {
+      "envios": 148954,
+      "laboratorio_x_consecuencia_x_sub-banda": {
+        "AMR": [
+          0.946,
+          0.866,
+          1.033,
+          34067
+        ],
+        "AFR": [
+          1.383,
+          1.296,
+          1.476,
+          85764
+        ],
+        "EAS": [
+          1.553,
+          1.444,
+          1.669,
+          47098
+        ],
+        "SAS": [
+          0.952,
+          0.883,
+          1.027,
+          49686
+        ]
+      },
+      "mas_homocigotos_observados_v4": {
+        "AMR": [
+          0.744,
+          0.667,
+          0.831,
+          31661
+        ],
+        "AFR": [
+          0.974,
+          0.881,
+          1.076,
+          57825
+        ],
+        "EAS": [
+          0.929,
+          0.836,
+          1.034,
+          38259
+        ],
+        "SAS": [
+          0.848,
+          0.781,
+          0.92,
+          46794
+        ]
+      }
+    }
+  },
+  "D_propio_grupo": {
+    "mas_homocigotos_totales": {
+      "AMR": [
+        0.828,
+        0.778,
+        0.882,
+        73409
+      ],
+      "AFR": [
+        1.092,
+        1.029,
+        1.159,
+        124279
+      ],
+      "EAS": [
+        0.98,
+        0.921,
+        1.042,
+        85261
+      ],
+      "SAS": [
+        1.014,
+        0.97,
+        1.06,
+        104281
+      ]
+    },
+    "mas_homocigotos_del_propio_grupo": {
+      "AMR": [
+        0.792,
+        0.738,
+        0.849,
+        58546
+      ],
+      "AFR": [
+        1.156,
+        1.087,
+        1.231,
+        121661
+      ],
+      "EAS": [
+        1.076,
+        1.009,
+        1.148,
+        71602
+      ],
+      "SAS": [
+        1.034,
+        0.989,
+        1.081,
+        102761
+      ]
+    },
+    "fraccion_con_homocigotos_en_el_propio_grupo": {
+      "afr": 0.347,
+      "amr": 0.353,
+      "eas": 0.383,
+      "nfe": 0.917,
+      "sas": 0.862
+    },
+    "ausente_en_NFE_frente_a_presente": {
+      "AMR": {
+        "fraccion_de_envios_con_variante_ausente_en_NFE": 0.23,
+        "OR_VUS_ausente_vs_presente": [
+          1.14,
+          1.035,
+          1.255
+        ],
+        "OR_VUS_ausente_vs_presente_a_igual_homocigotos_propios": [
+          1.121,
+          1.017,
+          1.237
+        ]
+      },
+      "AFR": {
+        "fraccion_de_envios_con_variante_ausente_en_NFE": 0.143,
+        "OR_VUS_ausente_vs_presente": [
+          1.181,
+          1.121,
+          1.244
+        ],
+        "OR_VUS_ausente_vs_presente_a_igual_homocigotos_propios": [
+          1.183,
+          1.122,
+          1.247
+        ]
+      },
+      "EAS": {
+        "fraccion_de_envios_con_variante_ausente_en_NFE": 0.243,
+        "OR_VUS_ausente_vs_presente": [
+          1.541,
+          1.453,
+          1.634
+        ],
+        "OR_VUS_ausente_vs_presente_a_igual_homocigotos_propios": [
+          1.526,
+          1.439,
+          1.619
+        ]
+      },
+      "SAS": {
+        "fraccion_de_envios_con_variante_ausente_en_NFE": 0.112,
+        "OR_VUS_ausente_vs_presente": [
+          1.12,
+          1.027,
+          1.221
+        ],
+        "OR_VUS_ausente_vs_presente_a_igual_homocigotos_propios": [
+          1.119,
+          1.025,
+          1.221
+        ]
+      }
+    }
+  },
+  "E_clases_por_variante_%": {
+    "afr": {
+      "B_LB": 54.6,
+      "VUS": 24.7,
+      "conflictiva": 15.3,
+      "otra": 5.3,
+      "P_LP": 0.1
+    },
+    "amr": {
+      "B_LB": 51.5,
+      "VUS": 26.4,
+      "conflictiva": 17.7,
+      "otra": 4.0,
+      "P_LP": 0.3
+    },
+    "eas": {
+      "B_LB": 50.2,
+      "VUS": 26.9,
+      "conflictiva": 16.1,
+      "otra": 6.3,
+      "P_LP": 0.5
+    },
+    "nfe": {
+      "B_LB": 54.8,
+      "conflictiva": 19.5,
+      "VUS": 15.7,
+      "otra": 9.4,
+      "P_LP": 0.6
+    },
+    "sas": {
+      "B_LB": 58.4,
+      "VUS": 22.9,
+      "conflictiva": 15.5,
+      "otra": 2.9,
+      "P_LP": 0.2
+    }
+  },
+  "F_por_cromosoma": {
+    "definicion_corregida": {
+      "cromosomas": 22,
+      "por_variante_diferencia_positiva_en_n_cromosomas": {
+        "AMR": 22,
+        "AFR": 21,
+        "EAS": 22,
+        "SAS": 21
+      },
+      "dentro_de_laboratorio_OR_mayor_que_1_en_n_cromosomas": {
+        "AMR": 11,
+        "AFR": 22,
+        "EAS": 21,
+        "SAS": 16
+      }
+    },
+    "definicion_anterior": {
+      "cromosomas": 22,
+      "por_variante_diferencia_positiva_en_n_cromosomas": {
+        "AMR": 22,
+        "AFR": 22,
+        "EAS": 22,
+        "SAS": 22
+      },
+      "dentro_de_laboratorio_OR_mayor_que_1_en_n_cromosomas": {
+        "AMR": 20,
+        "AFR": 22,
+        "EAS": 22,
+        "SAS": 22
+      }
+    }
+  },
+  "G_numero_de_envios": {
+    "variantes_con_un_envio": {
+      "envios": 50660,
+      "AMR": [
+        0.987,
+        0.81,
+        1.203,
+        8989
+      ],
+      "AFR": [
+        0.972,
+        0.837,
+        1.129,
+        26121
+      ],
+      "EAS": [
+        1.254,
+        1.077,
+        1.461,
+        15110
+      ],
+      "SAS": [
+        0.954,
+        0.813,
+        1.12,
+        14441
+      ]
+    },
+    "variantes_con_dos_o_mas": {
+      "envios": 269497,
+      "AMR": [
+        1.066,
+        1.011,
+        1.124,
+        71155
+      ],
+      "AFR": [
+        1.472,
+        1.419,
+        1.527,
+        162104
+      ],
+      "EAS": [
+        1.618,
+        1.552,
+        1.687,
+        92340
+      ],
+      "SAS": [
+        1.166,
+        1.117,
+        1.218,
+        96180
+      ]
+    },
+    "media_de_envios_por_variante": {
+      "afr": 2.8,
+      "amr": 2.79,
+      "eas": 2.51,
+      "nfe": 4.36,
+      "sas": 2.66
+    }
+  }
+}

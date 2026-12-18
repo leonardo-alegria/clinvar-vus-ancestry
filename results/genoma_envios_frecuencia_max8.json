@@ -1,0 +1,363 @@
+{
+  "conjunto": "envíos VUS o B/LB con AF máxima 0,01-1 %",
+  "bootstrap_por_gen": {
+    "modelo_completo": 100,
+    "subconjuntos": 40
+  },
+  "todos": {
+    "n_envios": 1113146,
+    "b_AF_max": -1.74,
+    "b_AF_max_IC95": [
+      -1.79,
+      -1.69
+    ],
+    "b_AF_global": -0.3,
+    "b_AF_global_IC95": [
+      -0.32,
+      -0.28
+    ],
+    "alfa_peso_AF_max": 0.85,
+    "alfa_IC95": [
+      0.84,
+      0.86
+    ]
+  },
+  "todos_con_efecto_de_grupo": {
+    "n_envios": 1113146,
+    "b_AF_max": -1.57,
+    "b_AF_max_IC95": [
+      -1.64,
+      -1.54
+    ],
+    "b_AF_global": -0.49,
+    "b_AF_global_IC95": [
+      -0.53,
+      -0.45
+    ],
+    "alfa_peso_AF_max": 0.76,
+    "alfa_IC95": [
+      0.75,
+      0.78
+    ],
+    "coef_grupo_vs_AFR": {
+      "amr": 0.07,
+      "eas": -0.0,
+      "nfe": 0.33,
+      "sas": 0.07
+    }
+  },
+  "por_periodo_de_evaluacion": {
+    "hasta 2019": {
+      "n_envios": 159424,
+      "b_AF_max": -1.59,
+      "b_AF_max_IC95": [
+        -1.63,
+        -1.52
+      ],
+      "b_AF_global": -0.33,
+      "b_AF_global_IC95": [
+        -0.39,
+        -0.3
+      ],
+      "alfa_peso_AF_max": 0.83,
+      "alfa_IC95": [
+        0.8,
+        0.84
+      ]
+    },
+    "2020-2022": {
+      "n_envios": 203424,
+      "b_AF_max": -1.52,
+      "b_AF_max_IC95": [
+        -1.58,
+        -1.45
+      ],
+      "b_AF_global": -0.22,
+      "b_AF_global_IC95": [
+        -0.26,
+        -0.19
+      ],
+      "alfa_peso_AF_max": 0.87,
+      "alfa_IC95": [
+        0.85,
+        0.89
+      ]
+    },
+    "2023-2026": {
+      "n_envios": 713066,
+      "b_AF_max": -1.66,
+      "b_AF_max_IC95": [
+        -1.73,
+        -1.62
+      ],
+      "b_AF_global": -0.25,
+      "b_AF_global_IC95": [
+        -0.28,
+        -0.22
+      ],
+      "alfa_peso_AF_max": 0.87,
+      "alfa_IC95": [
+        0.86,
+        0.88
+      ]
+    }
+  },
+  "por_laboratorio": {
+    "Ambry Genetics": {
+      "n_envios": 329300,
+      "b_AF_max": -0.72,
+      "b_AF_max_IC95": [
+        -0.77,
+        -0.67
+      ],
+      "b_AF_global": -0.35,
+      "b_AF_global_IC95": [
+        -0.38,
+        -0.33
+      ],
+      "alfa_peso_AF_max": 0.68,
+      "alfa_IC95": [
+        0.65,
+        0.69
+      ]
+    },
+    "Labcorp Genetics (formerly Invitae), Labcorp": {
+      "n_envios": 269202,
+      "b_AF_max": -2.51,
+      "b_AF_max_IC95": [
+        -2.61,
+        -2.37
+      ],
+      "b_AF_global": -0.09,
+      "b_AF_global_IC95": [
+        -0.13,
+        -0.06
+      ],
+      "alfa_peso_AF_max": 0.96,
+      "alfa_IC95": [
+        0.95,
+        0.98
+      ]
+    },
+    "Blueprint Genetics": {
+      "n_envios": 77382,
+      "b_AF_max": -1.65,
+      "b_AF_max_IC95": [
+        -1.78,
+        -1.53
+      ],
+      "b_AF_global": -0.62,
+      "b_AF_global_IC95": [
+        -0.7,
+        -0.55
+      ],
+      "alfa_peso_AF_max": 0.73,
+      "alfa_IC95": [
+        0.7,
+        0.75
+      ]
+    },
+    "PreventionGenetics, part of Exact Sciences": {
+      "n_envios": 73755,
+      "b_AF_max": -3.88,
+      "b_AF_max_IC95": [
+        -4.01,
+        -3.67
+      ],
+      "b_AF_global": -0.36,
+      "b_AF_global_IC95": [
+        -0.54,
+        -0.22
+      ],
+      "alfa_peso_AF_max": 0.92,
+      "alfa_IC95": [
+        0.88,
+        0.95
+      ]
+    },
+    "GeneDx": {
+      "n_envios": 55881,
+      "b_AF_max": -1.46,
+      "b_AF_max_IC95": [
+        -1.69,
+        -1.29
+      ],
+      "b_AF_global": -0.52,
+      "b_AF_global_IC95": [
+        -0.58,
+        -0.47
+      ],
+      "alfa_peso_AF_max": 0.74,
+      "alfa_IC95": [
+        0.71,
+        0.76
+      ]
+    },
+    "Illumina Laboratory Services, Illumina": {
+      "n_envios": 39285,
+      "b_AF_max": -1.4,
+      "b_AF_max_IC95": [
+        -1.57,
+        -1.17
+      ],
+      "b_AF_global": -0.21,
+      "b_AF_global_IC95": [
+        -0.26,
+        -0.18
+      ],
+      "alfa_peso_AF_max": 0.87,
+      "alfa_IC95": [
+        0.82,
+        0.9
+      ]
+    },
+    "CeGaT Center for Human Genetics Tuebingen": {
+      "n_envios": 38595,
+      "b_AF_max": -1.86,
+      "b_AF_max_IC95": [
+        -1.93,
+        -1.79
+      ],
+      "b_AF_global": -0.37,
+      "b_AF_global_IC95": [
+        -0.42,
+        -0.28
+      ],
+      "alfa_peso_AF_max": 0.83,
+      "alfa_IC95": [
+        0.81,
+        0.87
+      ]
+    }
+  },
+  "por_grupo": {
+    "NFE": {
+      "n_envios": 203371,
+      "b_AF_max": 6.79,
+      "b_AF_max_IC95": [
+        3.62,
+        8.81
+      ],
+      "b_AF_global": -8.75,
+      "b_AF_global_IC95": [
+        -10.77,
+        -5.56
+      ],
+      "alfa_peso_AF_max": -3.46,
+      "alfa_IC95": [
+        -4.48,
+        -1.86
+      ]
+    },
+    "AFR": {
+      "n_envios": 329822,
+      "b_AF_max": -1.56,
+      "b_AF_max_IC95": [
+        -1.63,
+        -1.51
+      ],
+      "b_AF_global": -0.64,
+      "b_AF_global_IC95": [
+        -0.7,
+        -0.6
+      ],
+      "alfa_peso_AF_max": 0.71,
+      "alfa_IC95": [
+        0.69,
+        0.73
+      ]
+    },
+    "EAS": {
+      "n_envios": 199802,
+      "b_AF_max": -1.24,
+      "b_AF_max_IC95": [
+        -1.3,
+        -1.19
+      ],
+      "b_AF_global": -0.55,
+      "b_AF_global_IC95": [
+        -0.6,
+        -0.48
+      ],
+      "alfa_peso_AF_max": 0.69,
+      "alfa_IC95": [
+        0.67,
+        0.73
+      ]
+    },
+    "AMR": {
+      "n_envios": 195824,
+      "b_AF_max": -1.63,
+      "b_AF_max_IC95": [
+        -1.72,
+        -1.53
+      ],
+      "b_AF_global": -0.4,
+      "b_AF_global_IC95": [
+        -0.45,
+        -0.35
+      ],
+      "alfa_peso_AF_max": 0.8,
+      "alfa_IC95": [
+        0.78,
+        0.83
+      ]
+    },
+    "SAS": {
+      "n_envios": 184327,
+      "b_AF_max": -1.72,
+      "b_AF_max_IC95": [
+        -1.8,
+        -1.59
+      ],
+      "b_AF_global": -0.47,
+      "b_AF_global_IC95": [
+        -0.56,
+        -0.35
+      ],
+      "alfa_peso_AF_max": 0.79,
+      "alfa_IC95": [
+        0.73,
+        0.83
+      ]
+    }
+  },
+  "robustez": {
+    "AF_grpmax_de_gnomAD": {
+      "n_envios": 1113146,
+      "b_AF_max": -1.74,
+      "b_AF_max_IC95": [
+        -1.78,
+        -1.7
+      ],
+      "b_AF_global": -0.3,
+      "b_AF_global_IC95": [
+        -0.32,
+        -0.28
+      ],
+      "alfa_peso_AF_max": 0.85,
+      "alfa_IC95": [
+        0.84,
+        0.86
+      ]
+    },
+    "FAF95_maxima_de_gnomAD": {
+      "n_envios": 855091,
+      "b_AF_max": -1.83,
+      "b_AF_max_IC95": [
+        -1.87,
+        -1.79
+      ],
+      "b_AF_global": -0.2,
+      "b_AF_global_IC95": [
+        -0.22,
+        -0.17
+      ],
+      "alfa_peso_AF_max": 0.9,
+      "alfa_IC95": [
+        0.89,
+        0.91
+      ]
+    }
+  }
+}

@@ -1,0 +1,2749 @@
+{
+  "banda": "AF máxima 0,1-1 %, definición corregida (max8)",
+  "datos": {
+    "envios_VUS_o_BLB_en_la_banda": 320157,
+    "sin_recuento_de_homocigotos_o_alelos": 0,
+    "envios_analizados": 320157,
+    "genes": 13246,
+    "laboratorios": 542,
+    "estratos_lab_x_cons_x_subbanda": 2876,
+    "envios_por_grupo": {
+      "afr": 131928,
+      "nfe": 58661,
+      "sas": 54042,
+      "eas": 51498,
+      "amr": 24028
+    }
+  },
+  "nota": "OR de VUS frente a NFE (envíos VUS o B/LB). 'por_pares': cada grupo frente a NFE en un modelo aparte (análisis principal, como el Mantel-Haenszel); 'conjunto': los cinco grupos en un solo modelo. Valores sin redondear.",
+  "penalizacion_efectos_fijos": 0.0001,
+  "remuestreo_de_genes": {
+    "replicas": 200,
+    "semilla": 2026,
+    "modelos": [
+      "P1_estratos",
+      "P2_estratos_mas_gen",
+      "P5_estratos_x_homocigotos_mas_gen"
+    ]
+  },
+  "por_pares": {
+    "P1_estratos": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 66792,
+        "fraccion_usada": 0.8077495192830969,
+        "niveles": {
+          "estrato": 578
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.7956940951012097
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -23654.348923667065,
+        "segundos": 0.2,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.070600903531116,
+            "IC95": [
+              0.9893624725236178,
+              1.1585099763466926
+            ],
+            "log_OR": 0.06822008292514929,
+            "EE_log": 0.040263287163649304
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 1.070600903531116,
+            "IC95": [
+              1.0179777554417044,
+              1.1259443426092421
+            ],
+            "log_OR": 0.06822008292514929,
+            "EE_log": 0.025715786755066295
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 22.6,
+          "IC95_percentil": {
+            "AMR": [
+              0.9878325037680412,
+              1.146358714996209
+            ]
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 164579,
+        "fraccion_usada": 0.8635283253493119,
+        "niveles": {
+          "estrato": 771
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.882494121364208
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -50096.582792273315,
+        "segundos": 0.6,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.4850906778931388,
+            "IC95": [
+              1.3904062914794622,
+              1.5862229156186756
+            ],
+            "log_OR": 0.39547583294472327,
+            "EE_log": 0.033612776808091605
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.4850906778931388,
+            "IC95": [
+              1.4332395515356011,
+              1.538817652082021
+            ],
+            "log_OR": 0.39547583294472327,
+            "EE_log": 0.01813223621204553
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 75.6,
+          "IC95_percentil": {
+            "AFR": [
+              1.3996567540082478,
+              1.5956191988433488
+            ]
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 99222,
+        "fraccion_usada": 0.9007162374386115,
+        "niveles": {
+          "estrato": 692
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.8775977101852411
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -34748.5694255875,
+        "segundos": 0.4,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.6900483235136918,
+            "IC95": [
+              1.5845051642867019,
+              1.8026216639674046
+            ],
+            "log_OR": 0.5247571223212713,
+            "EE_log": 0.03290109559386816
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.6900483235136918,
+            "IC95": [
+              1.6240998297590552,
+              1.7586747338278976
+            ],
+            "log_OR": 0.5247571223212713,
+            "EE_log": 0.02030823573523295
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 34.9,
+          "IC95_percentil": {
+            "EAS": [
+              1.608714223881418,
+              1.8066613262553357
+            ]
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 94128,
+        "fraccion_usada": 0.8351862860793413,
+        "niveles": {
+          "estrato": 667
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.8753824579296278
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -31357.68783091329,
+        "segundos": 0.4,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.1746522963656143,
+            "IC95": [
+              1.0971070279895188,
+              1.257678587553623
+            ],
+            "log_OR": 0.16097218581704412,
+            "EE_log": 0.034845254824276105
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.1746522963656143,
+            "IC95": [
+              1.1273395641400066,
+              1.2239506722267843
+            ],
+            "log_OR": 0.16097218581704412,
+            "EE_log": 0.020975740877225816
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 38.2,
+          "IC95_percentil": {
+            "SAS": [
+              1.1071022843332925,
+              1.258209559056225
+            ]
+          }
+        }
+      }
+    },
+    "P2_estratos_mas_gen": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato",
+          "gene_name"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 54018,
+        "fraccion_usada": 0.6532670609149948,
+        "niveles": {
+          "estrato": 548,
+          "gene_name": 2913
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.8747824799141027
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -15675.264656420164,
+        "segundos": 5.9,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.2755717955943537,
+            "IC95": [
+              1.1515700095284425,
+              1.412926172315029
+            ],
+            "log_OR": 0.2433945452118868,
+            "EE_log": 0.052178666665854946
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 1.2755717955943537,
+            "IC95": [
+              1.1838718544628675,
+              1.3743745993978587
+            ],
+            "log_OR": 0.2433945452118868,
+            "EE_log": 0.03806408976667777
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 797.7,
+          "IC95_percentil": {
+            "AMR": [
+              1.1443159331842427,
+              1.4152874018359292
+            ]
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato",
+          "gene_name"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 144558,
+        "fraccion_usada": 0.7584802900482189,
+        "niveles": {
+          "estrato": 755,
+          "gene_name": 5211
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.9267837131116922
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -36463.95957418184,
+        "segundos": 17.3,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.7309478141403818,
+            "IC95": [
+              1.620147285754614,
+              1.8493258987141026
+            ],
+            "log_OR": 0.5486691279293242,
+            "EE_log": 0.03375167384975734
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.7309478141403818,
+            "IC95": [
+              1.651542179124261,
+              1.814171247425304
+            ],
+            "log_OR": 0.5486691279293242,
+            "EE_log": 0.023959431152419736
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 2175.1,
+          "IC95_percentil": {
+            "AFR": [
+              1.648274891548748,
+              1.8337555460862498
+            ]
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato",
+          "gene_name"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 84303,
+        "fraccion_usada": 0.76528472480687,
+        "niveles": {
+          "estrato": 667,
+          "gene_name": 3824
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.9363486471418574
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -25582.427853355843,
+        "segundos": 15.6,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 2.1881336342171354,
+            "IC95": [
+              2.0201948149156754,
+              2.370033209590303
+            ],
+            "log_OR": 0.7830489586622859,
+            "EE_log": 0.04074309980792508
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 2.1881336342171354,
+            "IC95": [
+              2.073984470078244,
+              2.308565406476576
+            ],
+            "log_OR": 0.7830489586622859,
+            "EE_log": 0.027335878001461617
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 1074.0,
+          "IC95_percentil": {
+            "EAS": [
+              2.034844439012521,
+              2.397428059599805
+            ]
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato",
+          "gene_name"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 78946,
+        "fraccion_usada": 0.7004782481389138,
+        "niveles": {
+          "estrato": 635,
+          "gene_name": 3684
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.9388442733007372
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -21935.330463665807,
+        "segundos": 7.6,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.4323002951093662,
+            "IC95": [
+              1.3134852989824546,
+              1.5618630349038884
+            ],
+            "log_OR": 0.35928174984245626,
+            "EE_log": 0.04418326663626385
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.4323002951093662,
+            "IC95": [
+              1.3531985437580658,
+              1.5160259703450851
+            ],
+            "log_OR": 0.35928174984245626,
+            "EE_log": 0.028985567115253862
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 1004.4,
+          "IC95_percentil": {
+            "SAS": [
+              1.3262992064920327,
+              1.5556945062040466
+            ]
+          }
+        }
+      }
+    },
+    "P3_aditivo_lab_mas_consxsb_mas_gen": {
+      "AMR": {
+        "efectos_fijos": [
+          "lab",
+          "cons_sb",
+          "gene_name"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 66106,
+        "fraccion_usada": 0.7994533734837765,
+        "niveles": {
+          "lab": 142,
+          "cons_sb": 28,
+          "gene_name": 3116
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.8833993888603152
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -17872.060438295026,
+        "segundos": 2.6,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.2716448286129844,
+            "IC95": [
+              1.1575545951965298,
+              1.3969799583090927
+            ],
+            "log_OR": 0.24031120313945528,
+            "EE_log": 0.04796084560584936
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 1.2716448286129844,
+            "IC95": [
+              1.1865779559997118,
+              1.3628102241084776
+            ],
+            "log_OR": 0.24031120313945528,
+            "EE_log": 0.035326009007321774
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "lab",
+          "cons_sb",
+          "gene_name"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 166820,
+        "fraccion_usada": 0.8752866115043365,
+        "niveles": {
+          "lab": 159,
+          "cons_sb": 28,
+          "gene_name": 5380
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.9296007672940895
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -41321.65823311492,
+        "segundos": 3.1,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.696240390951097,
+            "IC95": [
+              1.5930416402398007,
+              1.806124454763669
+            ],
+            "log_OR": 0.5284142672731349,
+            "EE_log": 0.032025637805909606
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.696240390951097,
+            "IC95": [
+              1.6224709214334838,
+              1.773363963498244
+            ],
+            "log_OR": 0.5284142672731349,
+            "EE_log": 0.02268614112938995
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "lab",
+          "cons_sb",
+          "gene_name"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 93666,
+        "fraccion_usada": 0.8502800497462758,
+        "niveles": {
+          "lab": 157,
+          "cons_sb": 28,
+          "gene_name": 3895
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.940821642858668
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -28416.90371840686,
+        "segundos": 1.6,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 2.113696961500786,
+            "IC95": [
+              1.962049485693196,
+              2.2770653225798747
+            ],
+            "log_OR": 0.7484385287813805,
+            "EE_log": 0.037984853747533576
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 2.113696961500786,
+            "IC95": [
+              2.0091946751156713,
+              2.2236346235590356
+            ],
+            "log_OR": 0.7484385287813805,
+            "EE_log": 0.025870141564921324
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "lab",
+          "cons_sb",
+          "gene_name"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 93980,
+        "fraccion_usada": 0.8338731000949398,
+        "niveles": {
+          "lab": 154,
+          "cons_sb": 28,
+          "gene_name": 3783
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.9437646307725048
+        },
+        "iteraciones": 8,
+        "convergio": true,
+        "log_verosimilitud": -24654.537550628753,
+        "segundos": 1.4,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.40862676398047,
+            "IC95": [
+              1.2894119349236681,
+              1.5388638079571946
+            ],
+            "log_OR": 0.3426153035607573,
+            "EE_log": 0.045117692735784136
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.40862676398047,
+            "IC95": [
+              1.3353838608348922,
+              1.4858868812159636
+            ],
+            "log_OR": 0.3426153035607573,
+            "EE_log": 0.027243621226331186
+          }
+        }
+      }
+    },
+    "P4_estratos_x_homocigotos": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato_nhom"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 60669,
+        "fraccion_usada": 0.7337009759460146,
+        "niveles": {
+          "estrato_nhom": 970
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.7817666353491899
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -22767.378696897933,
+        "segundos": 0.2,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 0.8239466221780901,
+            "IC95": [
+              0.738095263671666,
+              0.9197837591065761
+            ],
+            "log_OR": -0.19364953008099442,
+            "EE_log": 0.056140239854045156
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 0.8239466221780901,
+            "IC95": [
+              0.7731560258796026,
+              0.8780737826188812
+            ],
+            "log_OR": -0.19364953008099442,
+            "EE_log": 0.0324622677134289
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato_nhom"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 147897,
+        "fraccion_usada": 0.7759996641988782,
+        "niveles": {
+          "estrato_nhom": 1457
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.8707343624279059
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -48707.179110436,
+        "segundos": 0.4,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.0959298225710108,
+            "IC95": [
+              0.9887172836342946,
+              1.2147680594655959
+            ],
+            "log_OR": 0.09160315597488121,
+            "EE_log": 0.05252647754509369
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.0959298225710108,
+            "IC95": [
+              1.031456661731587,
+              1.1644330009796149
+            ],
+            "log_OR": 0.09160315597488121,
+            "EE_log": 0.030934812134561507
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato_nhom"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 86694,
+        "fraccion_usada": 0.7869897148666927,
+        "niveles": {
+          "estrato_nhom": 1238
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.8698064456594459
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -33308.94130491248,
+        "segundos": 0.3,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 0.9792038183414509,
+            "IC95": [
+              0.8807448323073707,
+              1.0886695926929402
+            ],
+            "log_OR": -0.021015467781667203,
+            "EE_log": 0.054068269301741315
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 0.9792038183414509,
+            "IC95": [
+              0.9195698978182884,
+              1.0427049864609081
+            ],
+            "log_OR": -0.021015467781667203,
+            "EE_log": 0.03205862599624997
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato_nhom"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 86541,
+        "fraccion_usada": 0.7678677586222195,
+        "niveles": {
+          "estrato_nhom": 1097
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.868108757698663
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -30304.956945852253,
+        "segundos": 0.3,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.014705115067943,
+            "IC95": [
+              0.9440541507242839,
+              1.0906434442930122
+            ],
+            "log_OR": 0.014598043255941048,
+            "EE_log": 0.03682200013999699
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.014705115067943,
+            "IC95": [
+              0.969935971226472,
+              1.0615406594757977
+            ],
+            "log_OR": 0.014598043255941048,
+            "EE_log": 0.02302249529288124
+          }
+        }
+      }
+    },
+    "P5_estratos_x_homocigotos_mas_gen": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato_nhom",
+          "gene_name"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 48692,
+        "fraccion_usada": 0.5888570426537991,
+        "niveles": {
+          "estrato_nhom": 912,
+          "gene_name": 2816
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.8642898217366303
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -14801.473750383853,
+        "segundos": 9.1,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 0.8363807535462199,
+            "IC95": [
+              0.7242286440018778,
+              0.9659004386199461
+            ],
+            "log_OR": -0.17867132275623843,
+            "EE_log": 0.07345890386975094
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 0.8363807535462199,
+            "IC95": [
+              0.7590017378677357,
+              0.9216484363629266
+            ],
+            "log_OR": -0.17867132275623843,
+            "EE_log": 0.04953146545144641
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 1009.5,
+          "IC95_percentil": {
+            "AMR": [
+              0.7232108227878827,
+              0.9526686058597502
+            ]
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato_nhom",
+          "gene_name"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 129593,
+        "fraccion_usada": 0.6799605433681902,
+        "niveles": {
+          "estrato_nhom": 1426,
+          "gene_name": 5037
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.9200882763729522
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -35072.67502901084,
+        "segundos": 64.1,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.0744701075615817,
+            "IC95": [
+              0.9612972809712195,
+              1.2009666883453523
+            ],
+            "log_OR": 0.07182761685452055,
+            "EE_log": 0.05678634365747785
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.0744701075615817,
+            "IC95": [
+              0.9894906918988803,
+              1.1667477233443024
+            ],
+            "log_OR": 0.07182761685452055,
+            "EE_log": 0.042037781159027066
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 4810.7,
+          "IC95_percentil": {
+            "AFR": [
+              0.9756292978045148,
+              1.2376946144471452
+            ]
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato_nhom",
+          "gene_name"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 73509,
+        "fraccion_usada": 0.6672990858667925,
+        "niveles": {
+          "estrato_nhom": 1192,
+          "gene_name": 3592
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.931722646206587
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -24121.242085294427,
+        "segundos": 26.7,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.06086811223478,
+            "IC95": [
+              0.9332183975190494,
+              1.2059783160603763
+            ],
+            "log_OR": 0.05908754675431213,
+            "EE_log": 0.06541118680730834
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.06086811223478,
+            "IC95": [
+              0.9736310353601744,
+              1.1559216075525496
+            ],
+            "log_OR": 0.05908754675431213,
+            "EE_log": 0.043781624387271956
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 2565.8,
+          "IC95_percentil": {
+            "EAS": [
+              0.9195522926029087,
+              1.221711733823938
+            ]
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato_nhom",
+          "gene_name"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 72274,
+        "fraccion_usada": 0.6412784043015713,
+        "niveles": {
+          "estrato_nhom": 1046,
+          "gene_name": 3550
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.9345684478512328
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -20922.797035697644,
+        "segundos": 24.3,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.155732474129585,
+            "IC95": [
+              1.0484241705123793,
+              1.2740239965136517
+            ],
+            "log_OR": 0.14473431970423958,
+            "EE_log": 0.049718297293399445
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.155732474129585,
+            "IC95": [
+              1.0848375819793417,
+              1.2312603968979454
+            ],
+            "log_OR": 0.14473431970423958,
+            "EE_log": 0.03229857178261562
+          }
+        },
+        "remuestreo_de_genes": {
+          "replicas": 200,
+          "sin_converger": 0,
+          "segundos": 2005.3,
+          "IC95_percentil": {
+            "SAS": [
+              1.0308202541922744,
+              1.2575457936175742
+            ]
+          }
+        }
+      }
+    },
+    "P6_estratos_x_numero_de_envios": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato_nsub"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 59206,
+        "fraccion_usada": 0.7160081752107293,
+        "niveles": {
+          "estrato_nsub": 892
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.784988007972165
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -21823.9834492012,
+        "segundos": 0.1,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 0.8784839653425368,
+            "IC95": [
+              0.8011629960227983,
+              0.9632672517266218
+            ],
+            "log_OR": -0.12955762383512157,
+            "EE_log": 0.047007617545478865
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 0.8784839653425368,
+            "IC95": [
+              0.8304549145687667,
+              0.9292907583847443
+            ],
+            "log_OR": -0.12955762383512157,
+            "EE_log": 0.02868624865602718
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato_nsub"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 147741,
+        "fraccion_usada": 0.7751811489645257,
+        "niveles": {
+          "estrato_nsub": 1307
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.8743544446023784
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -46197.305970209585,
+        "segundos": 0.4,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.1696715870540029,
+            "IC95": [
+              1.0717872313611125,
+              1.276495540839739
+            ],
+            "log_OR": 0.15672301458186014,
+            "EE_log": 0.044590334230921305
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.1696715870540029,
+            "IC95": [
+              1.1248301014500517,
+              1.21630068380792
+            ],
+            "log_OR": 0.15672301458186014,
+            "EE_log": 0.01994475983414672
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato_nsub"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 85953,
+        "fraccion_usada": 0.7802630742835356,
+        "niveles": {
+          "estrato_nsub": 1119
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.8652752085442044
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -32254.427853981266,
+        "segundos": 0.2,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.2925012697606981,
+            "IC95": [
+              1.1967094660140036,
+              1.3959608240564119
+            ],
+            "log_OR": 0.25657930980669436,
+            "EE_log": 0.03928828853125541
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.2925012697606981,
+            "IC95": [
+              1.2347602770927646,
+              1.3529423996910066
+            ],
+            "log_OR": 0.25657930980669436,
+            "EE_log": 0.023318013078439292
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato_nsub"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 83263,
+        "fraccion_usada": 0.7387824636433813,
+        "niveles": {
+          "estrato_nsub": 1094
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.8657386834488308
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -29100.383679132923,
+        "segundos": 0.2,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 0.9656091312072815,
+            "IC95": [
+              0.8898472714233386,
+              1.047821378133212
+            ],
+            "log_OR": -0.034996152732258604,
+            "EE_log": 0.04168917561335625
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 0.9656091312072815,
+            "IC95": [
+              0.9216041104992726,
+              1.0117153164234038
+            ],
+            "log_OR": -0.034996152732258604,
+            "EE_log": 0.02379807799583877
+          }
+        }
+      }
+    },
+    "P7_estratos_x_numero_de_envios_mas_gen": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato_nsub",
+          "gene_name"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 46858,
+        "fraccion_usada": 0.5666775508229631,
+        "niveles": {
+          "estrato_nsub": 830,
+          "gene_name": 2574
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.8610909556532502
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -14639.25044507193,
+        "segundos": 6.0,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.2247307472267628,
+            "IC95": [
+              1.0804702739538212,
+              1.3882523558132913
+            ],
+            "log_OR": 0.20272102165529515,
+            "EE_log": 0.06394231549611051
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 1.2247307472267628,
+            "IC95": [
+              1.1216643100896695,
+              1.337267656383497
+            ],
+            "log_OR": 0.20272102165529515,
+            "EE_log": 0.044851562676200454
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato_nsub",
+          "gene_name"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 129317,
+        "fraccion_usada": 0.6785124010304897,
+        "niveles": {
+          "estrato_nsub": 1269,
+          "gene_name": 4907
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.9226783794860691
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -34446.23558586096,
+        "segundos": 33.9,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.692542341828604,
+            "IC95": [
+              1.5538535844304562,
+              1.843609724614222
+            ],
+            "log_OR": 0.5262317428199345,
+            "EE_log": 0.0436200429326976
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.692542341828604,
+            "IC95": [
+              1.6022448248723742,
+              1.787928744978684
+            ],
+            "log_OR": 0.5262317428199345,
+            "EE_log": 0.027973004267248233
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato_nsub",
+          "gene_name"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 72386,
+        "fraccion_usada": 0.6571047304350983,
+        "niveles": {
+          "estrato_nsub": 1056,
+          "gene_name": 3371
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.9295167573840245
+        },
+        "iteraciones": 9,
+        "convergio": true,
+        "log_verosimilitud": -24059.28189654941,
+        "segundos": 17.9,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.578479127443181,
+            "IC95": [
+              1.4185884166084548,
+              1.7563913018059647
+            ],
+            "log_OR": 0.456461805895973,
+            "EE_log": 0.05449054243435756
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.578479127443181,
+            "IC95": [
+              1.4731208651582743,
+              1.6913726597077865
+            ],
+            "log_OR": 0.456461805895973,
+            "EE_log": 0.03524484023288689
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato_nsub",
+          "gene_name"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 69452,
+        "fraccion_usada": 0.6162391418152134,
+        "niveles": {
+          "estrato_nsub": 1033,
+          "gene_name": 3287
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.9333496515579105
+        },
+        "iteraciones": 12,
+        "convergio": true,
+        "log_verosimilitud": -20618.60890832151,
+        "segundos": 19.1,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.4507194526922995,
+            "IC95": [
+              1.3070246213708099,
+              1.6102121536261118
+            ],
+            "log_OR": 0.3720596076492834,
+            "EE_log": 0.053218495392997944
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.4507194526922995,
+            "IC95": [
+              1.3525539980260022,
+              1.5560095445293898
+            ],
+            "log_OR": 0.3720596076492834,
+            "EE_log": 0.03574808114048055
+          }
+        }
+      }
+    },
+    "P8_estratos_mas_homocigotos_aditivo": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 66792,
+        "fraccion_usada": 0.8077495192830969,
+        "niveles": {
+          "estrato": 578,
+          "nhom4": 4
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.7956940951012097
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -23544.081477508433,
+        "segundos": 0.2,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 0.8401491948570745,
+            "IC95": [
+              0.7558387607975922,
+              0.9338640808446341
+            ],
+            "log_OR": -0.17417578999099714,
+            "EE_log": 0.05395579455905831
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 0.8401491948570745,
+            "IC95": [
+              0.7904825244706466,
+              0.8929364631959062
+            ],
+            "log_OR": -0.17417578999099714,
+            "EE_log": 0.031090336106927633
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 164579,
+        "fraccion_usada": 0.8635283253493119,
+        "niveles": {
+          "estrato": 771,
+          "nhom4": 4
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.882494121364208
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -49985.681596440045,
+        "segundos": 0.6,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.1193574216926523,
+            "IC95": [
+              1.0239154048855965,
+              1.223695855653639
+            ],
+            "log_OR": 0.11275479002904587,
+            "EE_log": 0.04547067152291216
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.1193574216926523,
+            "IC95": [
+              1.0616628279082247,
+              1.1801873481499856
+            ],
+            "log_OR": 0.11275479002904587,
+            "EE_log": 0.02699968237406269
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 99222,
+        "fraccion_usada": 0.9007162374386115,
+        "niveles": {
+          "estrato": 692,
+          "nhom4": 4
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.8775977101852411
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -34465.92030061274,
+        "segundos": 0.3,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.0877909375642003,
+            "IC95": [
+              0.9889999596795432,
+              1.1964501234461247
+            ],
+            "log_OR": 0.08414897699592222,
+            "EE_log": 0.0485774050565535
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.0877909375642003,
+            "IC95": [
+              1.02815320787022,
+              1.150887936534225
+            ],
+            "log_OR": 0.08414897699592222,
+            "EE_log": 0.028768276445044406
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 94128,
+        "fraccion_usada": 0.8351862860793413,
+        "niveles": {
+          "estrato": 667,
+          "nhom4": 4
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.8753824579296278
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -31159.95221454761,
+        "segundos": 0.3,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.0228173262429943,
+            "IC95": [
+              0.9522853307866969,
+              1.0985733467075711
+            ],
+            "log_OR": 0.02256090430216343,
+            "EE_log": 0.03645550437979961
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.0228173262429943,
+            "IC95": [
+              0.978824357505369,
+              1.0687875458362095
+            ],
+            "log_OR": 0.02256090430216343,
+            "EE_log": 0.022431007384107002
+          }
+        }
+      }
+    },
+    "P9_estratos_mas_homocigotos_aditivo_mas_gen": {
+      "AMR": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4",
+          "gene_name"
+        ],
+        "envios_de_partida": 82689,
+        "envios_usados": 54018,
+        "fraccion_usada": 0.6532670609149948,
+        "niveles": {
+          "estrato": 548,
+          "nhom4": 4,
+          "gene_name": 2913
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AMR": 0.8747824799141027
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -15550.507180294784,
+        "segundos": 5.1,
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 0.83771425781151,
+            "IC95": [
+              0.7311909678534493,
+              0.959756354486783
+            ],
+            "log_OR": -0.1770782177791883,
+            "EE_log": 0.06939025086038272
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AMR": {
+            "OR": 0.83771425781151,
+            "IC95": [
+              0.7638171257390187,
+              0.9187607270021703
+            ],
+            "log_OR": -0.1770782177791883,
+            "EE_log": 0.04711753119167421
+          }
+        }
+      },
+      "AFR": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4",
+          "gene_name"
+        ],
+        "envios_de_partida": 190589,
+        "envios_usados": 144558,
+        "fraccion_usada": 0.7584802900482189,
+        "niveles": {
+          "estrato": 755,
+          "nhom4": 4,
+          "gene_name": 5211
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "AFR": 0.9267837131116922
+        },
+        "iteraciones": 11,
+        "convergio": true,
+        "log_verosimilitud": -36339.31986011258,
+        "segundos": 16.0,
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.1438024520627013,
+            "IC95": [
+              1.040849334940092,
+              1.2569389299940792
+            ],
+            "log_OR": 0.1343581962830209,
+            "EE_log": 0.0481239187098077
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "AFR": {
+            "OR": 1.1438024520627013,
+            "IC95": [
+              1.0649677707201168,
+              1.2284729034194193
+            ],
+            "log_OR": 0.1343581962830209,
+            "EE_log": 0.036436209958027446
+          }
+        }
+      },
+      "EAS": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4",
+          "gene_name"
+        ],
+        "envios_de_partida": 110159,
+        "envios_usados": 84303,
+        "fraccion_usada": 0.76528472480687,
+        "niveles": {
+          "estrato": 667,
+          "nhom4": 4,
+          "gene_name": 3824
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "EAS": 0.9363486471418574
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -25273.545029738892,
+        "segundos": 13.3,
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 1.1608161438967877,
+            "IC95": [
+              1.0374077468014997,
+              1.2989050101909838
+            ],
+            "log_OR": 0.14912333005211353,
+            "EE_log": 0.057347114349266474
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "EAS": {
+            "OR": 1.1608161438967877,
+            "IC95": [
+              1.075121957244718,
+              1.2533407125129459
+            ],
+            "log_OR": 0.14912333005211353,
+            "EE_log": 0.03912787495461938
+          }
+        }
+      },
+      "SAS": {
+        "efectos_fijos": [
+          "estrato",
+          "nhom4",
+          "gene_name"
+        ],
+        "envios_de_partida": 112703,
+        "envios_usados": 78946,
+        "fraccion_usada": 0.7004782481389138,
+        "niveles": {
+          "estrato": 635,
+          "nhom4": 4,
+          "gene_name": 3684
+        },
+        "fraccion_en_genes_con_NFE_y_el_grupo": {
+          "SAS": 0.9388442733007372
+        },
+        "iteraciones": 10,
+        "convergio": true,
+        "log_verosimilitud": -21732.276210038868,
+        "segundos": 10.2,
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.1612668323926079,
+            "IC95": [
+              1.0569259656554313,
+              1.2759083415827437
+            ],
+            "log_OR": 0.14951150610446082,
+            "EE_log": 0.048034986164361575
+          }
+        },
+        "OR_IC95_del_modelo": {
+          "SAS": {
+            "OR": 1.1612668323926079,
+            "IC95": [
+              1.0921873238089859,
+              1.2347155351630956
+            ],
+            "log_OR": 0.14951150610446082,
+            "EE_log": 0.0312909326619084
+          }
+        }
+      }
+    }
+  },
+  "conjunto": {
+    "P1_estratos": {
+      "efectos_fijos": [
+        "estrato"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 301105,
+      "fraccion_usada": 0.9404916962615217,
+      "niveles": {
+        "estrato": 973
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8042975163871902,
+        "AFR": 0.8845892659711193,
+        "EAS": 0.8807227978770972,
+        "SAS": 0.8812267816932856
+      },
+      "iteraciones": 11,
+      "convergio": true,
+      "log_verosimilitud": -92536.45138942714,
+      "segundos": 1.5,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 1.1297264116803865,
+          "IC95": [
+            1.0488492663467543,
+            1.2168400228696898
+          ],
+          "log_OR": 0.1219754898528501,
+          "EE_log": 0.03789960605088198
+        },
+        "AFR": {
+          "OR": 1.48471070139296,
+          "IC95": [
+            1.3925352981322812,
+            1.582987425731578
+          ],
+          "log_OR": 0.39521993939918004,
+          "EE_log": 0.03270156908629739
+        },
+        "EAS": {
+          "OR": 1.7915847554170639,
+          "IC95": [
+            1.6705032654466807,
+            1.9214424791827924
+          ],
+          "log_OR": 0.5831005663937664,
+          "EE_log": 0.03570250719348417
+        },
+        "SAS": {
+          "OR": 1.1849061755173125,
+          "IC95": [
+            1.111133938134906,
+            1.2635764209810323
+          ],
+          "log_OR": 0.1696635946738086,
+          "EE_log": 0.0327978140953603
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 1.1297264116803865,
+          "IC95": [
+            1.076885669113907,
+            1.1851599495222218
+          ],
+          "log_OR": 0.1219754898528501,
+          "EE_log": 0.024440374478935118
+        },
+        "AFR": {
+          "OR": 1.48471070139296,
+          "IC95": [
+            1.435239640494598,
+            1.5358869729037923
+          ],
+          "log_OR": 0.39521993939918004,
+          "EE_log": 0.01729016822231028
+        },
+        "EAS": {
+          "OR": 1.7915847554170639,
+          "IC95": [
+            1.7227708079478143,
+            1.863147390839728
+          ],
+          "log_OR": 0.5831005663937664,
+          "EE_log": 0.019983345040387623
+        },
+        "SAS": {
+          "OR": 1.1849061755173125,
+          "IC95": [
+            1.1391215613686976,
+            1.2325310066926498
+          ],
+          "log_OR": 0.1696635946738086,
+          "EE_log": 0.020105568012684243
+        }
+      }
+    },
+    "P2_estratos_mas_gen": {
+      "efectos_fijos": [
+        "estrato",
+        "gene_name"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 279763,
+      "fraccion_usada": 0.8738306518364427,
+      "niveles": {
+        "estrato": 962,
+        "gene_name": 6943
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8352983554773549,
+        "AFR": 0.9147698732108814,
+        "EAS": 0.9112347862269843,
+        "SAS": 0.9100566212273693
+      },
+      "iteraciones": 11,
+      "convergio": true,
+      "log_verosimilitud": -72257.52233006213,
+      "segundos": 32.2,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 1.2766475808857634,
+          "IC95": [
+            1.1843997295891076,
+            1.3760802244921926
+          ],
+          "log_OR": 0.24423756471486152,
+          "EE_log": 0.03826676193033879
+        },
+        "AFR": {
+          "OR": 1.6411050558656104,
+          "IC95": [
+            1.5447257953438318,
+            1.743497656675176
+          ],
+          "log_OR": 0.4953698294772081,
+          "EE_log": 0.03087985984465597
+        },
+        "EAS": {
+          "OR": 2.322641916456027,
+          "IC95": [
+            2.152028057143467,
+            2.5067821277568436
+          ],
+          "log_OR": 0.8427052948792896,
+          "EE_log": 0.0389265389357507
+        },
+        "SAS": {
+          "OR": 1.3951758246858157,
+          "IC95": [
+            1.3036072056031678,
+            1.4931764517879527
+          ],
+          "log_OR": 0.3330204465323578,
+          "EE_log": 0.03463596836550211
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 1.2766475808857634,
+          "IC95": [
+            1.2040684942705193,
+            1.3536016045074726
+          ],
+          "log_OR": 0.24423756471486152,
+          "EE_log": 0.02986347224609393
+        },
+        "AFR": {
+          "OR": 1.6411050558656104,
+          "IC95": [
+            1.5743367265994683,
+            1.7107050600318363
+          ],
+          "log_OR": 0.4953698294772081,
+          "EE_log": 0.021192109582955053
+        },
+        "EAS": {
+          "OR": 2.322641916456027,
+          "IC95": [
+            2.214432405404059,
+            2.4361391474011516
+          ],
+          "log_OR": 0.8427052948792896,
+          "EE_log": 0.024341862708623336
+        },
+        "SAS": {
+          "OR": 1.3951758246858157,
+          "IC95": [
+            1.330040570886098,
+            1.4635009069617635
+          ],
+          "log_OR": 0.3330204465323578,
+          "EE_log": 0.02439381556921876
+        }
+      }
+    },
+    "P3_aditivo_lab_mas_consxsb_mas_gen": {
+      "efectos_fijos": [
+        "lab",
+        "cons_sb",
+        "gene_name"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 296638,
+      "fraccion_usada": 0.9265391667213273,
+      "niveles": {
+        "lab": 206,
+        "cons_sb": 28,
+        "gene_name": 7022
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8358589471767323,
+        "AFR": 0.9168381256837106,
+        "EAS": 0.9144332311776533,
+        "SAS": 0.9131897134908007
+      },
+      "iteraciones": 9,
+      "convergio": true,
+      "log_verosimilitud": -79660.42516244388,
+      "segundos": 4.6,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 1.2903842781959836,
+          "IC95": [
+            1.195898073598294,
+            1.39233570333075
+          ],
+          "log_OR": 0.25494006408754794,
+          "EE_log": 0.03879797533764577
+        },
+        "AFR": {
+          "OR": 1.6270779107473987,
+          "IC95": [
+            1.5362976467353429,
+            1.7232224063272183
+          ],
+          "log_OR": 0.48678571322893266,
+          "EE_log": 0.02929151599202763
+        },
+        "EAS": {
+          "OR": 2.254000582417282,
+          "IC95": [
+            2.097846968625929,
+            2.4217775183406918
+          ],
+          "log_OR": 0.8127066740103115,
+          "EE_log": 0.036630830080351034
+        },
+        "SAS": {
+          "OR": 1.3682597583138294,
+          "IC95": [
+            1.2721617203206192,
+            1.4716169621494273
+          ],
+          "log_OR": 0.31353968298344476,
+          "EE_log": 0.03715480872613188
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 1.2903842781959836,
+          "IC95": [
+            1.2191154004993097,
+            1.3658194989033874
+          ],
+          "log_OR": 0.25494006408754794,
+          "EE_log": 0.02898754767898618
+        },
+        "AFR": {
+          "OR": 1.6270779107473987,
+          "IC95": [
+            1.5634501418664781,
+            1.6932951405035672
+          ],
+          "log_OR": 0.48678571322893266,
+          "EE_log": 0.02035277414190075
+        },
+        "EAS": {
+          "OR": 2.254000582417282,
+          "IC95": [
+            2.152866752224313,
+            2.359885311196488
+          ],
+          "log_OR": 0.8127066740103115,
+          "EE_log": 0.02342203575968557
+        },
+        "SAS": {
+          "OR": 1.3682597583138294,
+          "IC95": [
+            1.3061972585016364,
+            1.4332710882953317
+          ],
+          "log_OR": 0.31353968298344476,
+          "EE_log": 0.023683916303714723
+        }
+      }
+    },
+    "P4_estratos_x_homocigotos": {
+      "efectos_fijos": [
+        "estrato_nhom"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 275466,
+      "fraccion_usada": 0.8604091117795332,
+      "niveles": {
+        "estrato_nhom": 1887
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8023225241016652,
+        "AFR": 0.87532523985469,
+        "EAS": 0.8745069646311285,
+        "SAS": 0.874223117439869
+      },
+      "iteraciones": 10,
+      "convergio": true,
+      "log_verosimilitud": -90430.02515264995,
+      "segundos": 1.1,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 0.8172285648872493,
+          "IC95": [
+            0.74724845922367,
+            0.893762334366708
+          ],
+          "log_OR": -0.2018364620640934,
+          "EE_log": 0.045674858152990584
+        },
+        "AFR": {
+          "OR": 0.9631771068822814,
+          "IC95": [
+            0.8879483211042718,
+            1.04477942823114
+          ],
+          "log_OR": -0.03751797248175619,
+          "EE_log": 0.041492477492631574
+        },
+        "EAS": {
+          "OR": 1.2238732395451521,
+          "IC95": [
+            1.1239693546631935,
+            1.3326570695725002
+          ],
+          "log_OR": 0.20202061626406126,
+          "EE_log": 0.04344678254231786
+        },
+        "SAS": {
+          "OR": 1.0100360471440846,
+          "IC95": [
+            0.9400646620385262,
+            1.085215579020072
+          ],
+          "log_OR": 0.00998602045795447,
+          "EE_log": 0.03662956928761799
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 0.8172285648872493,
+          "IC95": [
+            0.7741701688874958,
+            0.8626818161017625
+          ],
+          "log_OR": -0.2018364620640934,
+          "EE_log": 0.027616380224029447
+        },
+        "AFR": {
+          "OR": 0.9631771068822814,
+          "IC95": [
+            0.9191861008313416,
+            1.0092734631029243
+          ],
+          "log_OR": -0.03751797248175619,
+          "EE_log": 0.023851816166430423
+        },
+        "EAS": {
+          "OR": 1.2238732395451521,
+          "IC95": [
+            1.1648931182007323,
+            1.2858396045710316
+          ],
+          "log_OR": 0.20202061626406126,
+          "EE_log": 0.02520009423073324
+        },
+        "SAS": {
+          "OR": 1.0100360471440846,
+          "IC95": [
+            0.9671758570674792,
+            1.0547955773251594
+          ],
+          "log_OR": 0.00998602045795447,
+          "EE_log": 0.022123346207651183
+        }
+      }
+    },
+    "P5_estratos_x_homocigotos_mas_gen": {
+      "efectos_fijos": [
+        "estrato_nhom",
+        "gene_name"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 255310,
+      "fraccion_usada": 0.7974524998672526,
+      "niveles": {
+        "estrato_nhom": 1867,
+        "gene_name": 6768
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8342995926041993,
+        "AFR": 0.9082986132077371,
+        "EAS": 0.906773185133727,
+        "SAS": 0.9061205175259398
+      },
+      "iteraciones": 10,
+      "convergio": true,
+      "log_verosimilitud": -70035.809523233,
+      "segundos": 98.8,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 0.8084694790800532,
+          "IC95": [
+            0.7377720080966488,
+            0.8859415800963099
+          ],
+          "log_OR": -0.21261235073311965,
+          "EE_log": 0.04668865524890465
+        },
+        "AFR": {
+          "OR": 0.8853340055659946,
+          "IC95": [
+            0.8164409849972855,
+            0.9600403652128446
+          ],
+          "log_OR": -0.12179029775527082,
+          "EE_log": 0.04133257011239723
+        },
+        "EAS": {
+          "OR": 1.3573969986061276,
+          "IC95": [
+            1.2381145971332126,
+            1.4881713018255294
+          ],
+          "log_OR": 0.30556889415064853,
+          "EE_log": 0.046929003710668396
+        },
+        "SAS": {
+          "OR": 1.1035507008979888,
+          "IC95": [
+            1.018892939281114,
+            1.1952425053722382
+          ],
+          "log_OR": 0.09853289119429569,
+          "EE_log": 0.040723302553964155
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 0.8084694790800532,
+          "IC95": [
+            0.7563008989257214,
+            0.8642365750621259
+          ],
+          "log_OR": -0.21261235073311965,
+          "EE_log": 0.03403308265060639
+        },
+        "AFR": {
+          "OR": 0.8853340055659946,
+          "IC95": [
+            0.8355575651819636,
+            0.9380757641046946
+          ],
+          "log_OR": -0.12179029775527082,
+          "EE_log": 0.02952387721616526
+        },
+        "EAS": {
+          "OR": 1.3573969986061276,
+          "IC95": [
+            1.2774821448006137,
+            1.442311048591995
+          ],
+          "log_OR": 0.30556889415064853,
+          "EE_log": 0.03095864404923262
+        },
+        "SAS": {
+          "OR": 1.1035507008979888,
+          "IC95": [
+            1.046482260599784,
+            1.1637312884352715
+          ],
+          "log_OR": 0.09853289119429569,
+          "EE_log": 0.027091609644271954
+        }
+      }
+    },
+    "P6_estratos_x_numero_de_envios": {
+      "efectos_fijos": [
+        "estrato_nsub"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 277390,
+      "fraccion_usada": 0.8664186633432972,
+      "niveles": {
+        "estrato_nsub": 1766
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.7981378129740714,
+        "AFR": 0.8781526789715008,
+        "EAS": 0.8716064953492039,
+        "SAS": 0.874058469917279
+      },
+      "iteraciones": 10,
+      "convergio": true,
+      "log_verosimilitud": -86179.44926174542,
+      "segundos": 1.0,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 0.9564845729895318,
+          "IC95": [
+            0.8804099354998615,
+            1.039132682944502
+          ],
+          "log_OR": -0.044490618836672775,
+          "EE_log": 0.04228497326773603
+        },
+        "AFR": {
+          "OR": 1.1876026838161513,
+          "IC95": [
+            1.0969598121303663,
+            1.2857354654298938
+          ],
+          "log_OR": 0.17193672377031613,
+          "EE_log": 0.040507977435835237
+        },
+        "EAS": {
+          "OR": 1.3894874479277786,
+          "IC95": [
+            1.27763105087586,
+            1.5111368549044788
+          ],
+          "log_OR": 0.328934936642367,
+          "EE_log": 0.04282084515437504
+        },
+        "SAS": {
+          "OR": 0.95342835411815,
+          "IC95": [
+            0.8827170852907,
+            1.0298040466012737
+          ],
+          "log_OR": -0.04769099665138177,
+          "EE_log": 0.03931681131677721
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 0.9564845729895318,
+          "IC95": [
+            0.9096253497792682,
+            1.0057577425573834
+          ],
+          "log_OR": -0.044490618836672775,
+          "EE_log": 0.02562896509681032
+        },
+        "AFR": {
+          "OR": 1.1876026838161513,
+          "IC95": [
+            1.1452534005471073,
+            1.2315179626915345
+          ],
+          "log_OR": 0.17193672377031613,
+          "EE_log": 0.018526259017095727
+        },
+        "EAS": {
+          "OR": 1.3894874479277786,
+          "IC95": [
+            1.3320772211655345,
+            1.449371956274095
+          ],
+          "log_OR": 0.328934936642367,
+          "EE_log": 0.021528656830732257
+        },
+        "SAS": {
+          "OR": 0.95342835411815,
+          "IC95": [
+            0.9140776441640872,
+            0.9944730978162553
+          ],
+          "log_OR": -0.04769099665138177,
+          "EE_log": 0.02150486673905267
+        }
+      }
+    },
+    "P7_estratos_x_numero_de_envios_mas_gen": {
+      "efectos_fijos": [
+        "estrato_nsub",
+        "gene_name"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 256687,
+      "fraccion_usada": 0.8017535146818592,
+      "niveles": {
+        "estrato_nsub": 1748,
+        "gene_name": 6579
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8302019657197651,
+        "AFR": 0.9109391090588977,
+        "EAS": 0.904110980675456,
+        "SAS": 0.9051921973608721
+      },
+      "iteraciones": 10,
+      "convergio": true,
+      "log_verosimilitud": -69163.33423428272,
+      "segundos": 70.8,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 1.1921100733203087,
+          "IC95": [
+            1.100572117036266,
+            1.2912615219970391
+          ],
+          "log_OR": 0.1757249077692905,
+          "EE_log": 0.04076337972371556
+        },
+        "AFR": {
+          "OR": 1.504946890765834,
+          "IC95": [
+            1.3973412439453334,
+            1.6208389710383135
+          ],
+          "log_OR": 0.4087576090504993,
+          "EE_log": 0.03785084292133562
+        },
+        "EAS": {
+          "OR": 2.117043917421023,
+          "IC95": [
+            1.943546662863766,
+            2.306028990158344
+          ],
+          "log_OR": 0.7500207370584877,
+          "EE_log": 0.043626442286947835
+        },
+        "SAS": {
+          "OR": 1.2628947916623205,
+          "IC95": [
+            1.170342365863529,
+            1.3627664018050203
+          ],
+          "log_OR": 0.23340653955214802,
+          "EE_log": 0.038832454652892825
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 1.1921100733203087,
+          "IC95": [
+            1.1210031811958077,
+            1.2677273809301717
+          ],
+          "log_OR": 0.1757249077692905,
+          "EE_log": 0.03137859974145546
+        },
+        "AFR": {
+          "OR": 1.504946890765834,
+          "IC95": [
+            1.4382367535903289,
+            1.5747512628723166
+          ],
+          "log_OR": 0.4087576090504993,
+          "EE_log": 0.023132936329477133
+        },
+        "EAS": {
+          "OR": 2.117043917421023,
+          "IC95": [
+            2.0068784566879323,
+            2.2332567940791237
+          ],
+          "log_OR": 0.7500207370584877,
+          "EE_log": 0.027265923647165513
+        },
+        "SAS": {
+          "OR": 1.2628947916623205,
+          "IC95": [
+            1.1983450248788008,
+            1.3309215807602013
+          ],
+          "log_OR": 0.23340653955214802,
+          "EE_log": 0.02676838992429664
+        }
+      }
+    },
+    "P8_estratos_mas_homocigotos_aditivo": {
+      "efectos_fijos": [
+        "estrato",
+        "nhom4"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 301105,
+      "fraccion_usada": 0.9404916962615217,
+      "niveles": {
+        "estrato": 973,
+        "nhom4": 4
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8042975163871902,
+        "AFR": 0.8845892659711193,
+        "EAS": 0.8807227978770972,
+        "SAS": 0.8812267816932856
+      },
+      "iteraciones": 11,
+      "convergio": true,
+      "log_verosimilitud": -92161.80001788473,
+      "segundos": 1.2,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 0.8535142566055217,
+          "IC95": [
+            0.7839737836107544,
+            0.9292231468170782
+          ],
+          "log_OR": -0.15839303318999207,
+          "EE_log": 0.04336133993932491
+        },
+        "AFR": {
+          "OR": 1.0081137336963115,
+          "IC95": [
+            0.9334887595944515,
+            1.088704378731502
+          ],
+          "log_OR": 0.008080994332161072,
+          "EE_log": 0.039239165385931175
+        },
+        "EAS": {
+          "OR": 1.263023331041249,
+          "IC95": [
+            1.1658789747837648,
+            1.3682620317005023
+          ],
+          "log_OR": 0.23350831591448068,
+          "EE_log": 0.0408339278601317
+        },
+        "SAS": {
+          "OR": 1.0379000804969467,
+          "IC95": [
+            0.9693759697239652,
+            1.1112680845619858
+          ],
+          "log_OR": 0.03719951854662009,
+          "EE_log": 0.0348487335677922
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 0.8535142566055217,
+          "IC95": [
+            0.8100612865368866,
+            0.8992981127924873
+          ],
+          "log_OR": -0.15839303318999207,
+          "EE_log": 0.026659846097528788
+        },
+        "AFR": {
+          "OR": 1.0081137336963115,
+          "IC95": [
+            0.9645339701644958,
+            1.053662526674716
+          ],
+          "log_OR": 0.008080994332161072,
+          "EE_log": 0.02254695550366275
+        },
+        "EAS": {
+          "OR": 1.263023331041249,
+          "IC95": [
+            1.2053755734246991,
+            1.3234281247480315
+          ],
+          "log_OR": 0.23350831591448068,
+          "EE_log": 0.023835702259382998
+        },
+        "SAS": {
+          "OR": 1.0379000804969467,
+          "IC95": [
+            0.995901283702587,
+            1.0816700356993125
+          ],
+          "log_OR": 0.03719951854662009,
+          "EE_log": 0.021075212404186267
+        }
+      }
+    },
+    "P9_estratos_mas_homocigotos_aditivo_mas_gen": {
+      "efectos_fijos": [
+        "estrato",
+        "nhom4",
+        "gene_name"
+      ],
+      "envios_de_partida": 320157,
+      "envios_usados": 279763,
+      "fraccion_usada": 0.8738306518364427,
+      "niveles": {
+        "estrato": 962,
+        "nhom4": 4,
+        "gene_name": 6943
+      },
+      "fraccion_en_genes_con_NFE_y_el_grupo": {
+        "AMR": 0.8352983554773549,
+        "AFR": 0.9147698732108814,
+        "EAS": 0.9112347862269843,
+        "SAS": 0.9100566212273693
+      },
+      "iteraciones": 11,
+      "convergio": true,
+      "log_verosimilitud": -71787.11292870279,
+      "segundos": 29.7,
+      "OR_IC95_robusto_por_gen": {
+        "AMR": {
+          "OR": 0.8601738077344278,
+          "IC95": [
+            0.7895129052646672,
+            0.937158815997199
+          ],
+          "log_OR": -0.1506208081376686,
+          "EE_log": 0.043734625308760995
+        },
+        "AFR": {
+          "OR": 0.9490643097951842,
+          "IC95": [
+            0.8792619365647716,
+            1.0244081162504148
+          ],
+          "log_OR": -0.0522787168144868,
+          "EE_log": 0.03897710113922221
+        },
+        "EAS": {
+          "OR": 1.4225630614700464,
+          "IC95": [
+            1.3045054257380848,
+            1.55130490370635
+          ],
+          "log_OR": 0.35246021747338224,
+          "EE_log": 0.044202971401566336
+        },
+        "SAS": {
+          "OR": 1.157615690330447,
+          "IC95": [
+            1.0750370365764168,
+            1.24653759908297
+          ],
+          "log_OR": 0.14636245043336893,
+          "EE_log": 0.037759538857854526
+        }
+      },
+      "OR_IC95_del_modelo": {
+        "AMR": {
+          "OR": 0.8601738077344278,
+          "IC95": [
+            0.8066942288315571,
+            0.9171988010674611
+          ],
+          "log_OR": -0.1506208081376686,
+          "EE_log": 0.03275048570920354
+        },
+        "AFR": {
+          "OR": 0.9490643097951842,
+          "IC95": [
+            0.8985065149032094,
+            1.0024669261569448
+          ],
+          "log_OR": -0.0522787168144868,
+          "EE_log": 0.027930413570965235
+        },
+        "EAS": {
+          "OR": 1.4225630614700464,
+          "IC95": [
+            1.343259206015254,
+            1.5065488885516338
+          ],
+          "log_OR": 0.35246021747338224,
+          "EE_log": 0.029266513737917714
+        },
+        "SAS": {
+          "OR": 1.157615690330447,
+          "IC95": [
+            1.1007586338146815,
+            1.2174095622172936
+          ],
+          "log_OR": 0.14636245043336893,
+          "EE_log": 0.02569579912480913
+        }
+      }
+    }
+  },
+  "comprobacion_frente_a_scikit_learn": {
+    "subconjunto": "cromosomas 21 y 22, modelo P2 con los cinco grupos",
+    "envios": 6369,
+    "columnas": 372,
+    "OR_este_ajustador": {
+      "AMR": 1.4827109497261781,
+      "AFR": 2.0813645290536305,
+      "EAS": 3.493512022850796,
+      "SAS": 1.572290317405971
+    },
+    "OR_scikit_learn": {
+      "AMR": 1.482704575695497,
+      "AFR": 2.0813560082474734,
+      "EAS": 3.4934946611600886,
+      "SAS": 1.572283779766819
+    }
+  },
+  "sensibilidad": {
+    "P2_solo_genes_con_al_menos_30_envios": {
+      "AMR": {
+        "envios_usados": 31562,
+        "niveles": {
+          "estrato": 426,
+          "gene_name": 562
+        },
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.3227116075956364,
+            "IC95": [
+              1.171958497447268,
+              1.4928566162360661
+            ],
+            "log_OR": 0.2796838776941562,
+            "EE_log": 0.06173970486231302
+          }
+        }
+      },
+      "AFR": {
+        "envios_usados": 108830,
+        "niveles": {
+          "estrato": 674,
+          "gene_name": 1396
+        },
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.7259961682972533,
+            "IC95": [
+              1.6049584854481878,
+              1.8561618882901454
+            ],
+            "log_OR": 0.5458043726687681,
+            "EE_log": 0.0370958253241807
+          }
+        }
+      },
+      "EAS": {
+        "envios_usados": 54764,
+        "niveles": {
+          "estrato": 565,
+          "gene_name": 828
+        },
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 2.193815350461836,
+            "IC95": [
+              1.9980783330088734,
+              2.4087272818150387
+            ],
+            "log_OR": 0.7856421971726566,
+            "EE_log": 0.04768266764321781
+          }
+        }
+      },
+      "SAS": {
+        "envios_usados": 52845,
+        "niveles": {
+          "estrato": 542,
+          "gene_name": 816
+        },
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.4883775932813337,
+            "IC95": [
+              1.350676018348678,
+              1.6401178595665733
+            ],
+            "log_OR": 0.39768666314517725,
+            "EE_log": 0.04953225758131066
+          }
+        }
+      }
+    },
+    "P2_solo_genes_con_al_menos_100_envios": {
+      "AMR": {
+        "envios_usados": 11941,
+        "niveles": {
+          "estrato": 284,
+          "gene_name": 96
+        },
+        "OR_IC95_robusto_por_gen": {
+          "AMR": {
+            "OR": 1.3926219590383886,
+            "IC95": [
+              1.154397181519323,
+              1.6800074981501991
+            ],
+            "log_OR": 0.33118827177653276,
+            "EE_log": 0.09572113815014824
+          }
+        }
+      },
+      "AFR": {
+        "envios_usados": 59481,
+        "niveles": {
+          "estrato": 532,
+          "gene_name": 350
+        },
+        "OR_IC95_robusto_por_gen": {
+          "AFR": {
+            "OR": 1.7906833347274962,
+            "IC95": [
+              1.6260763995587284,
+              1.9719533511100424
+            ],
+            "log_OR": 0.5825972982486081,
+            "EE_log": 0.04919850672171846
+          }
+        }
+      },
+      "EAS": {
+        "envios_usados": 23518,
+        "niveles": {
+          "estrato": 396,
+          "gene_name": 157
+        },
+        "OR_IC95_robusto_por_gen": {
+          "EAS": {
+            "OR": 2.4378572163773202,
+            "IC95": [
+              2.1042657548537993,
+              2.824333282872769
+            ],
+            "log_OR": 0.8911194634610619,
+            "EE_log": 0.07507937248887854
+          }
+        }
+      },
+      "SAS": {
+        "envios_usados": 23216,
+        "niveles": {
+          "estrato": 389,
+          "gene_name": 163
+        },
+        "OR_IC95_robusto_por_gen": {
+          "SAS": {
+            "OR": 1.7131387369989577,
+            "IC95": [
+              1.493113020746476,
+              1.9655875284907236
+            ],
+            "log_OR": 0.5383272067214695,
+            "EE_log": 0.07013597729169753
+          }
+        }
+      }
+    },
+    "P2_con_penalizacion_1e-2": {
+      "AMR": 1.2711351497736847,
+      "AFR": 1.7234942569369547,
+      "EAS": 2.177061706411004,
+      "SAS": 1.4265059144564995
+    }
+  }
+}

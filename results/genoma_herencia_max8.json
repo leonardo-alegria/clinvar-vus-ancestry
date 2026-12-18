@@ -1,0 +1,2876 @@
+{
+  "banda": "AF máxima 0,1-1 %",
+  "definicion": "máximo entre 8 grupos",
+  "bootstrap_por_gen": 200,
+  "semilla": 2026,
+  "n_envios": 320157,
+  "gencc": {
+    "archivo": "cache\\gencc\\gencc-submissions.tsv",
+    "bytes": 27536251,
+    "sha256": "21367bbba6500e0910bd76330fd479a3d77a4ba965de959029c3669d3b152830",
+    "filas": 31856,
+    "genes": 6145,
+    "fecha_de_ejecucion_mas_reciente": "2026-11-29"
+  },
+  "niveles": {
+    "principal": [
+      "Definitive",
+      "Strong",
+      "Moderate"
+    ],
+    "con_supportive": [
+      "Definitive",
+      "Strong",
+      "Moderate",
+      "Supportive"
+    ]
+  },
+  "resultados": {
+    "principal": {
+      "asignacion": {
+        "envios_por_simbolo_actual": 273474,
+        "envios_solo_por_simbolo_enviado": 20,
+        "genes_por_categoria": {
+          "solo_AR": 2395,
+          "solo_AD": 1296,
+          "AD_y_AR": 651,
+          "sin_dato": 8904
+        }
+      },
+      "descripcion": {
+        "todos": {
+          "NFE": {
+            "envios": 58661,
+            "genes": 6412,
+            "VUS_%": 20.961115562298634,
+            "con_algun_homocigoto_%": 93.34992584511004,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 24028,
+            "genes": 4639,
+            "VUS_%": 28.52505410354586,
+            "con_algun_homocigoto_%": 49.617113367737645,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 131928,
+            "genes": 10348,
+            "VUS_%": 23.281638469468195,
+            "con_algun_homocigoto_%": 41.48247528955188,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 51498,
+            "genes": 6870,
+            "VUS_%": 30.263311196551324,
+            "con_algun_homocigoto_%": 46.397918365761775,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 54042,
+            "genes": 6778,
+            "VUS_%": 23.70193553162355,
+            "con_algun_homocigoto_%": 87.58003034676733,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "solo_AR": {
+          "NFE": {
+            "envios": 22561,
+            "genes": 1683,
+            "VUS_%": 27.950888701741945,
+            "con_algun_homocigoto_%": 92.89481849208812,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 9190,
+            "genes": 1391,
+            "VUS_%": 33.405875952121875,
+            "con_algun_homocigoto_%": 51.22959738846572,
+            "mediana_homocigotos": 1.0
+          },
+          "AFR": {
+            "envios": 52303,
+            "genes": 2238,
+            "VUS_%": 25.256677437240693,
+            "con_algun_homocigoto_%": 41.80257346614917,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 20406,
+            "genes": 1921,
+            "VUS_%": 33.03440164657454,
+            "con_algun_homocigoto_%": 46.657845731647555,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 21587,
+            "genes": 1929,
+            "VUS_%": 26.40014823736508,
+            "con_algun_homocigoto_%": 88.51160420623523,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "solo_AD": {
+          "NFE": {
+            "envios": 12805,
+            "genes": 903,
+            "VUS_%": 6.044513861772745,
+            "con_algun_homocigoto_%": 93.47910972276455,
+            "mediana_homocigotos": 7.0
+          },
+          "AMR": {
+            "envios": 5245,
+            "genes": 700,
+            "VUS_%": 8.808388941849381,
+            "con_algun_homocigoto_%": 49.0371782650143,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 26680,
+            "genes": 1178,
+            "VUS_%": 6.690404797601198,
+            "con_algun_homocigoto_%": 41.36431784107946,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 10573,
+            "genes": 956,
+            "VUS_%": 13.402061855670103,
+            "con_algun_homocigoto_%": 48.80355622812825,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 11798,
+            "genes": 982,
+            "VUS_%": 7.246991015426343,
+            "con_algun_homocigoto_%": 87.8369215121207,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "AD_y_AR": {
+          "NFE": {
+            "envios": 14858,
+            "genes": 510,
+            "VUS_%": 19.235428725265848,
+            "con_algun_homocigoto_%": 93.57921658365863,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 5950,
+            "genes": 458,
+            "VUS_%": 24.016806722689076,
+            "con_algun_homocigoto_%": 47.714285714285715,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 31940,
+            "genes": 620,
+            "VUS_%": 17.467125860989356,
+            "con_algun_homocigoto_%": 41.56543519098309,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 13794,
+            "genes": 567,
+            "VUS_%": 25.692329998550097,
+            "con_algun_homocigoto_%": 46.48397854139481,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 13804,
+            "genes": 570,
+            "VUS_%": 20.718632280498404,
+            "con_algun_homocigoto_%": 87.83685888148362,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "sin_dato": {
+          "NFE": {
+            "envios": 8437,
+            "genes": 3316,
+            "VUS_%": 27.9483228635771,
+            "con_algun_homocigoto_%": 93.96704989925328,
+            "mediana_homocigotos": 7.0
+          },
+          "AMR": {
+            "envios": 3643,
+            "genes": 2090,
+            "VUS_%": 51.96266813066154,
+            "con_algun_homocigoto_%": 49.49217677738128,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 21005,
+            "genes": 6312,
+            "VUS_%": 48.27898119495359,
+            "con_algun_homocigoto_%": 40.70935491549631,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 6725,
+            "genes": 3426,
+            "VUS_%": 57.73977695167286,
+            "con_algun_homocigoto_%": 41.65055762081785,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 6853,
+            "genes": 3297,
+            "VUS_%": 49.54034729315629,
+            "con_algun_homocigoto_%": 83.6859769444039,
+            "mediana_homocigotos": 2.0
+          }
+        }
+      },
+      "OR": {
+        "todos": {
+          "AMR": {
+            "base": {
+              "OR": 1.0689838656912647,
+              "IC95": [
+                0.9776842829830648,
+                1.1658748533906085
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 66234,
+              "fraccion_del_grupo_en_esos_estratos": 0.8572914932578658
+            },
+            "mas_homocigotos": {
+              "OR": 0.8283960373311885,
+              "IC95": [
+                0.7531266090445095,
+                0.9346610845512714
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 57408,
+              "fraccion_del_grupo_en_esos_estratos": 0.7096720492758448
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7749378301378771,
+              "IC95": [
+                0.7291642706568507,
+                0.825259126185664
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.4717954048510986,
+              "IC95": [
+                1.379750456644839,
+                1.5728519274133186
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 164188,
+              "fraccion_del_grupo_en_esos_estratos": 0.857187253653508
+            },
+            "mas_homocigotos": {
+              "OR": 1.0922508094429646,
+              "IC95": [
+                0.9903581066821281,
+                1.2131592496340065
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 107282,
+              "fraccion_del_grupo_en_esos_estratos": 0.5349584621914983
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.74212136132703,
+              "IC95": [
+                0.685682959560503,
+                0.8080149392971125
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.6683121485045402,
+              "IC95": [
+                1.5661109849919528,
+                1.7802720851313212
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 98634,
+              "fraccion_del_grupo_en_esos_estratos": 0.9146374616489961
+            },
+            "mas_homocigotos": {
+              "OR": 0.979835068151538,
+              "IC95": [
+                0.8857804234920839,
+                1.078712547015579
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 71135,
+              "fraccion_del_grupo_en_esos_estratos": 0.6266845314381141
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5873211850850892,
+              "IC95": [
+                0.5457013171471633,
+                0.6375797335101464
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.170066880102639,
+              "IC95": [
+                1.092173271749983,
+                1.2422800080773828
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 93815,
+              "fraccion_del_grupo_en_esos_estratos": 0.8320380444839199
+            },
+            "mas_homocigotos": {
+              "OR": 1.014313354355514,
+              "IC95": [
+                0.9446721095108532,
+                1.08151878411343
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 82649,
+              "fraccion_del_grupo_en_esos_estratos": 0.7064135302172384
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8668849376084705,
+              "IC95": [
+                0.8408962591406678,
+                0.8890200379199995
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "solo_AR": {
+          "AMR": {
+            "base": {
+              "OR": 1.0563195138969954,
+              "IC95": [
+                0.9404427986069951,
+                1.183765184810524
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 25009,
+              "fraccion_del_grupo_en_esos_estratos": 0.8392818280739934
+            },
+            "mas_homocigotos": {
+              "OR": 0.7181787390578126,
+              "IC95": [
+                0.6190004532628983,
+                0.8329829004715845
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 21121,
+              "fraccion_del_grupo_en_esos_estratos": 0.6665941240478781
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.6798877892620699,
+              "IC95": [
+                0.6227139380518951,
+                0.7514884104074526
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.6072808139163648,
+              "IC95": [
+                1.4815654330537933,
+                1.7562779421505093
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 63409,
+              "fraccion_del_grupo_en_esos_estratos": 0.8407930711431467
+            },
+            "mas_homocigotos": {
+              "OR": 0.954705451874271,
+              "IC95": [
+                0.8391527120779083,
+                1.1048809927933088
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 38071,
+              "fraccion_del_grupo_en_esos_estratos": 0.4865877674320785
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5939879600428984,
+              "IC95": [
+                0.5385729232605662,
+                0.6720619869400343
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.5734818577978977,
+              "IC95": [
+                1.4289644729688606,
+                1.717411629705119
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 36844,
+              "fraccion_del_grupo_en_esos_estratos": 0.8807213564637851
+            },
+            "mas_homocigotos": {
+              "OR": 0.6713248623706018,
+              "IC95": [
+                0.5854732629021612,
+                0.7727971967016545
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 25413,
+              "fraccion_del_grupo_en_esos_estratos": 0.5775262177790845
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.42664925499053874,
+              "IC95": [
+                0.3909068280187205,
+                0.49032989154913464
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.1267928049974099,
+              "IC95": [
+                1.0287568587655407,
+                1.231019978137374
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 35652,
+              "fraccion_del_grupo_en_esos_estratos": 0.8031685736786028
+            },
+            "mas_homocigotos": {
+              "OR": 0.8955787385911613,
+              "IC95": [
+                0.815631656836211,
+                0.9826442043890848
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 31289,
+              "fraccion_del_grupo_en_esos_estratos": 0.6800389123083337
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.794803387649622,
+              "IC95": [
+                0.7518172943518978,
+                0.8303716127238526
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "base": {
+              "OR": 1.4950244111144146,
+              "IC95": [
+                1.2317377085633971,
+                1.8457844178015381
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 7968,
+              "fraccion_del_grupo_en_esos_estratos": 0.5025738798856053
+            },
+            "mas_homocigotos": {
+              "OR": 1.2389765227039269,
+              "IC95": [
+                0.9108551681359748,
+                1.793810281700679
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 5116,
+              "fraccion_del_grupo_en_esos_estratos": 0.34680648236415634
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8287333059534288,
+              "IC95": [
+                0.6732311274812675,
+                1.0456196003707239
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.8136862134795877,
+              "IC95": [
+                1.5889300774465887,
+                2.1421181578987984
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20569,
+              "fraccion_del_grupo_en_esos_estratos": 0.5082458770614693
+            },
+            "mas_homocigotos": {
+              "OR": 1.5699140604889277,
+              "IC95": [
+                1.1848657149672095,
+                2.169031005920025
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 9668,
+              "fraccion_del_grupo_en_esos_estratos": 0.2510119940029985
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8655929834064411,
+              "IC95": [
+                0.6860623512536448,
+                1.125920378777547
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 3.3347170678879867,
+              "IC95": [
+                2.808483505778432,
+                3.9947796240574314
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 14348,
+              "fraccion_del_grupo_en_esos_estratos": 0.6474983448406318
+            },
+            "mas_homocigotos": {
+              "OR": 2.831209375395065,
+              "IC95": [
+                2.0989240210125604,
+                3.9580597621228173
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 7601,
+              "fraccion_del_grupo_en_esos_estratos": 0.3686749267000851
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8490103711221852,
+              "IC95": [
+                0.673128286655472,
+                1.0729195456517069
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.515864041684722,
+              "IC95": [
+                1.2841634057897326,
+                1.8008095688539845
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 11405,
+              "fraccion_del_grupo_en_esos_estratos": 0.4536362095270385
+            },
+            "mas_homocigotos": {
+              "OR": 1.4920084722509166,
+              "IC95": [
+                1.2521618732325932,
+                1.779917020423975
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8201,
+              "fraccion_del_grupo_en_esos_estratos": 0.3298016612985252
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.9842627249028927,
+              "IC95": [
+                0.9128745014780273,
+                1.0901832515714083
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "AD_y_AR": {
+          "AMR": {
+            "base": {
+              "OR": 1.178036014860977,
+              "IC95": [
+                1.0228751471337236,
+                1.394353241132135
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 13816,
+              "fraccion_del_grupo_en_esos_estratos": 0.7263865546218488
+            },
+            "mas_homocigotos": {
+              "OR": 0.9298624819738485,
+              "IC95": [
+                0.7366765794319343,
+                1.141810778633047
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 9947,
+              "fraccion_del_grupo_en_esos_estratos": 0.5694117647058824
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7893328134654558,
+              "IC95": [
+                0.6861445321425818,
+                0.8790557557212387
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.528227480063747,
+              "IC95": [
+                1.3570284963382162,
+                1.7716933285448895
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 33107,
+              "fraccion_del_grupo_en_esos_estratos": 0.7005635566687539
+            },
+            "mas_homocigotos": {
+              "OR": 1.2271146948941438,
+              "IC95": [
+                1.0025523207086289,
+                1.5275628489221378
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 17125,
+              "fraccion_del_grupo_en_esos_estratos": 0.3498434564809017
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8029659922375936,
+              "IC95": [
+                0.6566064678278015,
+                0.956457015066454
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.796432536685972,
+              "IC95": [
+                1.5910262245431506,
+                2.0682754806217574
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20491,
+              "fraccion_del_grupo_en_esos_estratos": 0.7376395534290271
+            },
+            "mas_homocigotos": {
+              "OR": 1.1826346614652457,
+              "IC95": [
+                0.9713952668127639,
+                1.419975138487442
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 12379,
+              "fraccion_del_grupo_en_esos_estratos": 0.4480208786428882
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.6583240045556901,
+              "IC95": [
+                0.5685813962760828,
+                0.7457134149388865
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.465629652754499,
+              "IC95": [
+                1.2828011533293309,
+                1.6713919452629922
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20977,
+              "fraccion_del_grupo_en_esos_estratos": 0.7388438133874239
+            },
+            "mas_homocigotos": {
+              "OR": 1.2753487370535177,
+              "IC95": [
+                1.1144656298110285,
+                1.4512053618487177
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 17357,
+              "fraccion_del_grupo_en_esos_estratos": 0.5929440741813967
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8701712159389188,
+              "IC95": [
+                0.8208789941988907,
+                0.9197296135180387
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "sin_dato": {
+          "AMR": {
+            "base": {
+              "OR": 1.0273575219597655,
+              "IC95": [
+                0.8630735740138923,
+                1.2455148052143912
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 7661,
+              "fraccion_del_grupo_en_esos_estratos": 0.7460883886906395
+            },
+            "mas_homocigotos": {
+              "OR": 0.8748806048514234,
+              "IC95": [
+                0.6780088216415667,
+                1.113486338596336
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 6567,
+              "fraccion_del_grupo_en_esos_estratos": 0.6458962393631622
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8515833934641561,
+              "IC95": [
+                0.7096027227011489,
+                1.0007461875012336
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.0076929913864183,
+              "IC95": [
+                0.878640348057125,
+                1.1638345678459898
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 22072,
+              "fraccion_del_grupo_en_esos_estratos": 0.75591525827184
+            },
+            "mas_homocigotos": {
+              "OR": 0.7236167109768623,
+              "IC95": [
+                0.5933880836513827,
+                0.9177384036843572
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 13958,
+              "fraccion_del_grupo_en_esos_estratos": 0.464651273506308
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7180924320822017,
+              "IC95": [
+                0.6127579658180018,
+                0.8630612862747625
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.399443839396703,
+              "IC95": [
+                1.2090502242181862,
+                1.5848510175071466
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 11449,
+              "fraccion_del_grupo_en_esos_estratos": 0.8231970260223048
+            },
+            "mas_homocigotos": {
+              "OR": 0.8046403489060451,
+              "IC95": [
+                0.6206009653328662,
+                0.9840607573936233
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8080,
+              "fraccion_del_grupo_en_esos_estratos": 0.598810408921933
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5749715181517564,
+              "IC95": [
+                0.47672599012737754,
+                0.6773043670173006
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.0585080757953296,
+              "IC95": [
+                0.9082923310537956,
+                1.2708198100536996
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 10136,
+              "fraccion_del_grupo_en_esos_estratos": 0.7090325404932146
+            },
+            "mas_homocigotos": {
+              "OR": 0.9539797208949974,
+              "IC95": [
+                0.8207252913252113,
+                1.1172787417428571
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8715,
+              "fraccion_del_grupo_en_esos_estratos": 0.6283379541806509
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.9012493553043581,
+              "IC95": [
+                0.8299532410139169,
+                0.9733636856742242
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        }
+      },
+      "puntos_de_VUS": {
+        "todos": {
+          "AMR": {
+            "base": {
+              "puntos": 0.453798843188713,
+              "fraccion_del_grupo": 0.9921341767937406
+            },
+            "mas_homocigotos": {
+              "puntos": -2.812380174497542,
+              "fraccion_del_grupo": 0.8618278674879307
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.483473952004146,
+              "fraccion_del_grupo": 0.9927005639439694
+            },
+            "mas_homocigotos": {
+              "puntos": -1.4387620578795723,
+              "fraccion_del_grupo": 0.590276514462434
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 4.969940010989024,
+              "fraccion_del_grupo": 0.9819216280243893
+            },
+            "mas_homocigotos": {
+              "puntos": 0.04389161828096677,
+              "fraccion_del_grupo": 0.6849198027107849
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 0.9963056578236401,
+              "fraccion_del_grupo": 0.9907664409163244
+            },
+            "mas_homocigotos": {
+              "puntos": -0.5694661285280594,
+              "fraccion_del_grupo": 0.886680729802746
+            }
+          }
+        },
+        "solo_AR": {
+          "AMR": {
+            "base": {
+              "puntos": 0.07815915688594854,
+              "fraccion_del_grupo": 0.9873775843307944
+            },
+            "mas_homocigotos": {
+              "puntos": -4.188625741048852,
+              "fraccion_del_grupo": 0.8524483133841132
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.6727862600601178,
+              "fraccion_del_grupo": 0.9873621016002906
+            },
+            "mas_homocigotos": {
+              "puntos": -2.003064101778679,
+              "fraccion_del_grupo": 0.5435634667227501
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 3.9981269822332246,
+              "fraccion_del_grupo": 0.9731941585808096
+            },
+            "mas_homocigotos": {
+              "puntos": -3.0598816050610935,
+              "fraccion_del_grupo": 0.6544643732235617
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 0.38301811568881017,
+              "fraccion_del_grupo": 0.982350488720063
+            },
+            "mas_homocigotos": {
+              "puntos": -2.072479618552797,
+              "fraccion_del_grupo": 0.8629267614768148
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "base": {
+              "puntos": 1.791718119485547,
+              "fraccion_del_grupo": 0.9803622497616777
+            },
+            "mas_homocigotos": {
+              "puntos": 1.0359856230718432,
+              "fraccion_del_grupo": 0.7725452812202097
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 2.220270680210535,
+              "fraccion_del_grupo": 0.9859070464767616
+            },
+            "mas_homocigotos": {
+              "puntos": 0.9552585573801037,
+              "fraccion_del_grupo": 0.46604197901049477
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 6.736468182225774,
+              "fraccion_del_grupo": 0.9685992622718245
+            },
+            "mas_homocigotos": {
+              "puntos": 5.811185482278444,
+              "fraccion_del_grupo": 0.5403385983164665
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 1.7521315037790635,
+              "fraccion_del_grupo": 0.9798270893371758
+            },
+            "mas_homocigotos": {
+              "puntos": 1.6991019355369592,
+              "fraccion_del_grupo": 0.8344634683844719
+            }
+          }
+        },
+        "AD_y_AR": {
+          "AMR": {
+            "base": {
+              "puntos": 1.6913308639283142,
+              "fraccion_del_grupo": 0.9811764705882353
+            },
+            "mas_homocigotos": {
+              "puntos": -0.46759666751243767,
+              "fraccion_del_grupo": 0.7714285714285715
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.4812254061725056,
+              "fraccion_del_grupo": 0.9778334376956794
+            },
+            "mas_homocigotos": {
+              "puntos": 1.38538215879547,
+              "fraccion_del_grupo": 0.4403882279273638
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 6.598833809769586,
+              "fraccion_del_grupo": 0.961360011599246
+            },
+            "mas_homocigotos": {
+              "puntos": 3.588608344843061,
+              "fraccion_del_grupo": 0.5714803537770045
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 3.228976207218251,
+              "fraccion_del_grupo": 0.9757316719791365
+            },
+            "mas_homocigotos": {
+              "puntos": 2.1353803195209546,
+              "fraccion_del_grupo": 0.8492465951898001
+            }
+          }
+        },
+        "sin_dato": {
+          "AMR": {
+            "base": {
+              "puntos": 0.20638158763968129,
+              "fraccion_del_grupo": 0.9832555586055449
+            },
+            "mas_homocigotos": {
+              "puntos": -2.3586887819947,
+              "fraccion_del_grupo": 0.8358495745264891
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 0.8947169383463904,
+              "fraccion_del_grupo": 0.9867174482266127
+            },
+            "mas_homocigotos": {
+              "puntos": -2.443557267570673,
+              "fraccion_del_grupo": 0.5572958819328732
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 1.8696558864462087,
+              "fraccion_del_grupo": 0.9794795539033457
+            },
+            "mas_homocigotos": {
+              "puntos": -1.3091400794794539,
+              "fraccion_del_grupo": 0.7011152416356877
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 0.4568029632514625,
+              "fraccion_del_grupo": 0.9821975777031957
+            },
+            "mas_homocigotos": {
+              "puntos": -0.07270293421188789,
+              "fraccion_del_grupo": 0.8864730774843135
+            }
+          }
+        }
+      },
+      "sin_los_genes_con_mas_envios_del_grupo": {
+        "solo_AR": {
+          "AMR": {
+            "1": {
+              "base": 1.0501158106863844,
+              "mas_homocigotos": 0.7130051588415562,
+              "genes_quitados": [
+                "VPS13B"
+              ]
+            },
+            "5": {
+              "base": 1.0673798597631567,
+              "mas_homocigotos": 0.709573392080357,
+              "genes_quitados": [
+                "VPS13B",
+                "USH2A",
+                "ALMS1",
+                "ZNF469",
+                "CFTR"
+              ]
+            },
+            "10": {
+              "base": 1.052530530182895,
+              "mas_homocigotos": 0.6930279347326888,
+              "genes_quitados": [
+                "VPS13B",
+                "USH2A",
+                "ALMS1",
+                "ZNF469",
+                "CFTR",
+                "CDH23",
+                "SBF1",
+                "CNTNAP2",
+                "AKAP9",
+                "ERCC6"
+              ]
+            }
+          },
+          "AFR": {
+            "1": {
+              "base": 1.6009450841335768,
+              "mas_homocigotos": 0.9423016736471401,
+              "genes_quitados": [
+                "USH2A"
+              ]
+            },
+            "5": {
+              "base": 1.5741282835013228,
+              "mas_homocigotos": 0.9242888674637839,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "ZNF469",
+                "LAMA2",
+                "DNAH5"
+              ]
+            },
+            "10": {
+              "base": 1.5404863234346853,
+              "mas_homocigotos": 0.9025074129888015,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "ZNF469",
+                "LAMA2",
+                "DNAH5",
+                "HSPG2",
+                "DNAH11",
+                "ALMS1",
+                "DYNC2H1",
+                "VPS13B"
+              ]
+            }
+          },
+          "EAS": {
+            "1": {
+              "base": 1.576699374520022,
+              "mas_homocigotos": 0.6715704928143416,
+              "genes_quitados": [
+                "USH2A"
+              ]
+            },
+            "5": {
+              "base": 1.573088238941873,
+              "mas_homocigotos": 0.6624078340710914,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "ZNF469",
+                "DNAH11",
+                "CEP290"
+              ]
+            },
+            "10": {
+              "base": 1.5708749769969397,
+              "mas_homocigotos": 0.675479864514465,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "ZNF469",
+                "DNAH11",
+                "CEP290",
+                "PCNT",
+                "HSPG2",
+                "GAA",
+                "SACS",
+                "TNXB"
+              ]
+            }
+          },
+          "SAS": {
+            "1": {
+              "base": 1.1086653996015716,
+              "mas_homocigotos": 0.8831757506083431,
+              "genes_quitados": [
+                "USH2A"
+              ]
+            },
+            "5": {
+              "base": 1.0851274197838152,
+              "mas_homocigotos": 0.866004981767076,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "VPS13B",
+                "DNAH5",
+                "LAMA2"
+              ]
+            },
+            "10": {
+              "base": 1.0990459847178593,
+              "mas_homocigotos": 0.8781277601759587,
+              "genes_quitados": [
+                "USH2A",
+                "CDH23",
+                "VPS13B",
+                "DNAH5",
+                "LAMA2",
+                "DNAH11",
+                "ALMS1",
+                "SACS",
+                "OBSCN",
+                "HSPG2"
+              ]
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "1": {
+              "base": 1.497211231226187,
+              "mas_homocigotos": 1.2407214188819453,
+              "genes_quitados": [
+                "KMT2D"
+              ]
+            },
+            "5": {
+              "base": 1.5182020465664838,
+              "mas_homocigotos": 1.2544669151561851,
+              "genes_quitados": [
+                "KMT2D",
+                "FLNC",
+                "RYR2",
+                "NOTCH1",
+                "ANK2"
+              ]
+            },
+            "10": {
+              "base": 1.5970696094992392,
+              "mas_homocigotos": 1.332345549791318,
+              "genes_quitados": [
+                "KMT2D",
+                "FLNC",
+                "RYR2",
+                "NOTCH1",
+                "ANK2",
+                "PTCH1",
+                "CHD7",
+                "ACTG1",
+                "PKP2",
+                "SCN1A"
+              ]
+            }
+          },
+          "AFR": {
+            "1": {
+              "base": 1.835440648187622,
+              "mas_homocigotos": 1.5239964658850749,
+              "genes_quitados": [
+                "RYR2"
+              ]
+            },
+            "5": {
+              "base": 1.8056529278876683,
+              "mas_homocigotos": 1.4179366583784248,
+              "genes_quitados": [
+                "RYR2",
+                "NOTCH1",
+                "TSC2",
+                "MYH6",
+                "ANKRD11"
+              ]
+            },
+            "10": {
+              "base": 1.7572168044795848,
+              "mas_homocigotos": 1.3988828717734332,
+              "genes_quitados": [
+                "RYR2",
+                "NOTCH1",
+                "TSC2",
+                "MYH6",
+                "ANKRD11",
+                "COL5A1",
+                "APC",
+                "ANK2",
+                "FLNC",
+                "CHD7"
+              ]
+            }
+          },
+          "EAS": {
+            "1": {
+              "base": 3.280508701434068,
+              "mas_homocigotos": 2.688344568422085,
+              "genes_quitados": [
+                "TSC2"
+              ]
+            },
+            "5": {
+              "base": 3.2872070758974057,
+              "mas_homocigotos": 2.6499063025648453,
+              "genes_quitados": [
+                "TSC2",
+                "RYR2",
+                "APC",
+                "NOTCH1",
+                "PTCH1"
+              ]
+            },
+            "10": {
+              "base": 3.281217782083966,
+              "mas_homocigotos": 2.6422463001139964,
+              "genes_quitados": [
+                "TSC2",
+                "RYR2",
+                "APC",
+                "NOTCH1",
+                "PTCH1",
+                "MYH6",
+                "ANK2",
+                "CACNA1A",
+                "DYNC1H1",
+                "PKP2"
+              ]
+            }
+          },
+          "SAS": {
+            "1": {
+              "base": 1.4907877067760102,
+              "mas_homocigotos": 1.4790365592303192,
+              "genes_quitados": [
+                "TSC2"
+              ]
+            },
+            "5": {
+              "base": 1.50181270088319,
+              "mas_homocigotos": 1.4781216077935306,
+              "genes_quitados": [
+                "TSC2",
+                "APC",
+                "ANK2",
+                "FLNC",
+                "RYR2"
+              ]
+            },
+            "10": {
+              "base": 1.519049576341331,
+              "mas_homocigotos": 1.4721781879184506,
+              "genes_quitados": [
+                "TSC2",
+                "APC",
+                "ANK2",
+                "FLNC",
+                "RYR2",
+                "PKP2",
+                "KMT2D",
+                "TSC1",
+                "CDH1",
+                "PTCH1"
+              ]
+            }
+          }
+        }
+      },
+      "AR_frente_a_AD": {
+        "AMR": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.7065566997060592,
+            "IC95": [
+              0.5674795776428565,
+              0.8850700530035165
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.5796548408281929,
+            "IC95": [
+              0.4095965507675287,
+              0.8152926003264144
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.8203939486658893,
+            "IC95": [
+              0.6493733073154625,
+              1.0723220855264008
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "AFR": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.8861956395603677,
+            "IC95": [
+              0.7497087105818192,
+              1.0318585847020556
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.6081259324328502,
+            "IC95": [
+              0.44725714903664815,
+              0.8209896889506403
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.6862208583361288,
+            "IC95": [
+              0.5212446018866654,
+              0.8593922949730922
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "EAS": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.4718486833410573,
+            "IC95": [
+              0.3934282394890878,
+              0.5710799904750743
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.2371159364633446,
+            "IC95": [
+              0.16181205484689323,
+              0.3333763806139897
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.5025253748391932,
+            "IC95": [
+              0.3899677882797966,
+              0.6470344396286004
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "SAS": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.7433336856154324,
+            "IC95": [
+              0.6141956493811673,
+              0.8983934839053559
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.6002504377472118,
+            "IC95": [
+              0.5008329134569502,
+              0.7312498094715211
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.8075114169624145,
+            "IC95": [
+              0.7245587663396962,
+              0.8829839566326163
+            ],
+            "replicas_no_validas": 0
+          }
+        }
+      }
+    },
+    "con_supportive": {
+      "asignacion": {
+        "envios_por_simbolo_actual": 279137,
+        "envios_solo_por_simbolo_enviado": 20,
+        "genes_por_categoria": {
+          "solo_AR": 2107,
+          "solo_AD": 1389,
+          "AD_y_AR": 1098,
+          "sin_dato": 8652
+        }
+      },
+      "descripcion": {
+        "todos": {
+          "NFE": {
+            "envios": 58661,
+            "genes": 6412,
+            "VUS_%": 20.961115562298634,
+            "con_algun_homocigoto_%": 93.34992584511004,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 24028,
+            "genes": 4639,
+            "VUS_%": 28.52505410354586,
+            "con_algun_homocigoto_%": 49.617113367737645,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 131928,
+            "genes": 10348,
+            "VUS_%": 23.281638469468195,
+            "con_algun_homocigoto_%": 41.48247528955188,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 51498,
+            "genes": 6870,
+            "VUS_%": 30.263311196551324,
+            "con_algun_homocigoto_%": 46.397918365761775,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 54042,
+            "genes": 6778,
+            "VUS_%": 23.70193553162355,
+            "con_algun_homocigoto_%": 87.58003034676733,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "solo_AR": {
+          "NFE": {
+            "envios": 18274,
+            "genes": 1453,
+            "VUS_%": 27.656780124767426,
+            "con_algun_homocigoto_%": 92.86417861442486,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 7311,
+            "genes": 1189,
+            "VUS_%": 33.661605799480235,
+            "con_algun_homocigoto_%": 51.894405690056075,
+            "mediana_homocigotos": 1.0
+          },
+          "AFR": {
+            "envios": 41505,
+            "genes": 1961,
+            "VUS_%": 25.143958559209732,
+            "con_algun_homocigoto_%": 41.91784122394892,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 15916,
+            "genes": 1653,
+            "VUS_%": 32.753204322694145,
+            "con_algun_homocigoto_%": 46.36215129429505,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 16829,
+            "genes": 1658,
+            "VUS_%": 25.931427892328717,
+            "con_algun_homocigoto_%": 88.18111593083367,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "solo_AD": {
+          "NFE": {
+            "envios": 12897,
+            "genes": 955,
+            "VUS_%": 6.761262309064124,
+            "con_algun_homocigoto_%": 93.39381251453827,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 5213,
+            "genes": 738,
+            "VUS_%": 9.361212353731057,
+            "con_algun_homocigoto_%": 49.58756953769423,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 26572,
+            "genes": 1260,
+            "VUS_%": 7.0939334637964775,
+            "con_algun_homocigoto_%": 41.585127201565555,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 10574,
+            "genes": 1011,
+            "VUS_%": 13.883109513902022,
+            "con_algun_homocigoto_%": 48.90296954794779,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 11686,
+            "genes": 1043,
+            "VUS_%": 7.8213246619887045,
+            "con_algun_homocigoto_%": 87.77169262365223,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "AD_y_AR": {
+          "NFE": {
+            "envios": 20178,
+            "genes": 843,
+            "VUS_%": 21.141837644959857,
+            "con_algun_homocigoto_%": 93.51273664386956,
+            "mediana_homocigotos": 6.0
+          },
+          "AMR": {
+            "envios": 8329,
+            "genes": 738,
+            "VUS_%": 25.76539800696362,
+            "con_algun_homocigoto_%": 48.024972985952694,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 45083,
+            "genes": 1037,
+            "VUS_%": 19.317702903533483,
+            "con_algun_homocigoto_%": 41.51675797972628,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 19202,
+            "genes": 942,
+            "VUS_%": 27.44505780647849,
+            "con_algun_homocigoto_%": 46.786793042391416,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 19588,
+            "genes": 947,
+            "VUS_%": 22.084949969369003,
+            "con_algun_homocigoto_%": 88.35511537676129,
+            "mediana_homocigotos": 3.0
+          }
+        },
+        "sin_dato": {
+          "NFE": {
+            "envios": 7312,
+            "genes": 3161,
+            "VUS_%": 28.774617067833695,
+            "con_algun_homocigoto_%": 94.03719912472648,
+            "mediana_homocigotos": 8.0
+          },
+          "AMR": {
+            "envios": 3175,
+            "genes": 1974,
+            "VUS_%": 55.401574803149614,
+            "con_algun_homocigoto_%": 48.59842519685039,
+            "mediana_homocigotos": 0.0
+          },
+          "AFR": {
+            "envios": 18768,
+            "genes": 6090,
+            "VUS_%": 51.6037936913896,
+            "con_algun_homocigoto_%": 40.291986359761296,
+            "mediana_homocigotos": 0.0
+          },
+          "EAS": {
+            "envios": 5806,
+            "genes": 3264,
+            "VUS_%": 62.59042369962108,
+            "con_algun_homocigoto_%": 40.64760592490527,
+            "mediana_homocigotos": 0.0
+          },
+          "SAS": {
+            "envios": 5939,
+            "genes": 3130,
+            "VUS_%": 53.96531402593029,
+            "con_algun_homocigoto_%": 82.9432564404782,
+            "mediana_homocigotos": 2.0
+          }
+        }
+      },
+      "OR": {
+        "todos": {
+          "AMR": {
+            "base": {
+              "OR": 1.0689838656912647,
+              "IC95": [
+                0.9776842829830648,
+                1.1658748533906085
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 66234,
+              "fraccion_del_grupo_en_esos_estratos": 0.8572914932578658
+            },
+            "mas_homocigotos": {
+              "OR": 0.8283960373311885,
+              "IC95": [
+                0.7531266090445095,
+                0.9346610845512714
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 57408,
+              "fraccion_del_grupo_en_esos_estratos": 0.7096720492758448
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7749378301378771,
+              "IC95": [
+                0.7291642706568507,
+                0.825259126185664
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.4717954048510986,
+              "IC95": [
+                1.379750456644839,
+                1.5728519274133186
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 164188,
+              "fraccion_del_grupo_en_esos_estratos": 0.857187253653508
+            },
+            "mas_homocigotos": {
+              "OR": 1.0922508094429646,
+              "IC95": [
+                0.9903581066821281,
+                1.2131592496340065
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 107282,
+              "fraccion_del_grupo_en_esos_estratos": 0.5349584621914983
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.74212136132703,
+              "IC95": [
+                0.685682959560503,
+                0.8080149392971125
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.6683121485045402,
+              "IC95": [
+                1.5661109849919528,
+                1.7802720851313212
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 98634,
+              "fraccion_del_grupo_en_esos_estratos": 0.9146374616489961
+            },
+            "mas_homocigotos": {
+              "OR": 0.979835068151538,
+              "IC95": [
+                0.8857804234920839,
+                1.078712547015579
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 71135,
+              "fraccion_del_grupo_en_esos_estratos": 0.6266845314381141
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5873211850850892,
+              "IC95": [
+                0.5457013171471633,
+                0.6375797335101464
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.170066880102639,
+              "IC95": [
+                1.092173271749983,
+                1.2422800080773828
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 93815,
+              "fraccion_del_grupo_en_esos_estratos": 0.8320380444839199
+            },
+            "mas_homocigotos": {
+              "OR": 1.014313354355514,
+              "IC95": [
+                0.9446721095108532,
+                1.08151878411343
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 82649,
+              "fraccion_del_grupo_en_esos_estratos": 0.7064135302172384
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8668849376084705,
+              "IC95": [
+                0.8408962591406678,
+                0.8890200379199995
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "solo_AR": {
+          "AMR": {
+            "base": {
+              "OR": 1.0728010752721344,
+              "IC95": [
+                0.9576986330562254,
+                1.2133813023706066
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 19122,
+              "fraccion_del_grupo_en_esos_estratos": 0.7916837641909451
+            },
+            "mas_homocigotos": {
+              "OR": 0.7554983614366367,
+              "IC95": [
+                0.65458689270927,
+                0.8979173793605311
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 15669,
+              "fraccion_del_grupo_en_esos_estratos": 0.6335658596635207
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7042296832569743,
+              "IC95": [
+                0.645275873148908,
+                0.7914957166280977
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.6103536007065968,
+              "IC95": [
+                1.4713424788267515,
+                1.745207609030711
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 48820,
+              "fraccion_del_grupo_en_esos_estratos": 0.8077821949162751
+            },
+            "mas_homocigotos": {
+              "OR": 0.960859582105432,
+              "IC95": [
+                0.8243604087136924,
+                1.1309363235250813
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 28233,
+              "fraccion_del_grupo_en_esos_estratos": 0.45286110107216
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5966761472038331,
+              "IC95": [
+                0.5308222967751266,
+                0.6770287230959374
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.599256026733733,
+              "IC95": [
+                1.4097948122243273,
+                1.7543483062131584
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 28606,
+              "fraccion_del_grupo_en_esos_estratos": 0.8668007036943955
+            },
+            "mas_homocigotos": {
+              "OR": 0.6686112921940183,
+              "IC95": [
+                0.5570388392621747,
+                0.7990456301214095
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 17133,
+              "fraccion_del_grupo_en_esos_estratos": 0.5312264388037196
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.41807645618792355,
+              "IC95": [
+                0.3757436647817145,
+                0.49039738770643676
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.1052176845238266,
+              "IC95": [
+                0.9957626871938531,
+                1.202495456666826
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 27484,
+              "fraccion_del_grupo_en_esos_estratos": 0.7797254738843663
+            },
+            "mas_homocigotos": {
+              "OR": 0.8680083302328705,
+              "IC95": [
+                0.7721329160070548,
+                0.9588095440665256
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 23597,
+              "fraccion_del_grupo_en_esos_estratos": 0.6493552795769207
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7853731824847195,
+              "IC95": [
+                0.7399579127587278,
+                0.8298543241888989
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "base": {
+              "OR": 1.2583983283479596,
+              "IC95": [
+                1.0324570431815911,
+                1.532503538224887
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8532,
+              "fraccion_del_grupo_en_esos_estratos": 0.5240744293113371
+            },
+            "mas_homocigotos": {
+              "OR": 1.015575920127822,
+              "IC95": [
+                0.753675877214951,
+                1.3826636889333805
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 5673,
+              "fraccion_del_grupo_en_esos_estratos": 0.36197966621906774
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8070385165411673,
+              "IC95": [
+                0.6476652015971346,
+                0.9917828483992649
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.5423173861372623,
+              "IC95": [
+                1.323973648414028,
+                1.8200026357373809
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20479,
+              "fraccion_del_grupo_en_esos_estratos": 0.5041020623212404
+            },
+            "mas_homocigotos": {
+              "OR": 1.3969970943876497,
+              "IC95": [
+                1.0571637055140708,
+                1.8328159544856228
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 10660,
+              "fraccion_del_grupo_en_esos_estratos": 0.26998344121631795
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.9057779591569232,
+              "IC95": [
+                0.7299697432845421,
+                1.1605242989891829
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 2.868524862615991,
+              "IC95": [
+                2.411999389430972,
+                3.4583160832159554
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 14584,
+              "fraccion_del_grupo_en_esos_estratos": 0.6547191223756383
+            },
+            "mas_homocigotos": {
+              "OR": 2.357647865244175,
+              "IC95": [
+                1.7503096758221435,
+                3.1889471970004553
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 7841,
+              "fraccion_del_grupo_en_esos_estratos": 0.37270663892566674
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8219025381199191,
+              "IC95": [
+                0.6516753208565064,
+                1.057801656764289
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.3312639693213448,
+              "IC95": [
+                1.0944639230737556,
+                1.5635778313998918
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 11584,
+              "fraccion_del_grupo_en_esos_estratos": 0.4594386445319185
+            },
+            "mas_homocigotos": {
+              "OR": 1.2670676790613644,
+              "IC95": [
+                1.066502935701939,
+                1.5200837044738955
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8764,
+              "fraccion_del_grupo_en_esos_estratos": 0.3511894574704775
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.9517779405592216,
+              "IC95": [
+                0.8861066845928068,
+                1.0318140195090482
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "AD_y_AR": {
+          "AMR": {
+            "base": {
+              "OR": 1.1033951110579177,
+              "IC95": [
+                0.9779992780326745,
+                1.2658250155470723
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20821,
+              "fraccion_del_grupo_en_esos_estratos": 0.795893864809701
+            },
+            "mas_homocigotos": {
+              "OR": 0.8229609411542382,
+              "IC95": [
+                0.6862594321529966,
+                0.9841342839274057
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 16558,
+              "fraccion_del_grupo_en_esos_estratos": 0.6280465842237963
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7458442881491439,
+              "IC95": [
+                0.6663821887207271,
+                0.8175741941008124
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 1.502424807791314,
+              "IC95": [
+                1.3603190980643038,
+                1.677405971066969
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 50841,
+              "fraccion_del_grupo_en_esos_estratos": 0.7733957367522126
+            },
+            "mas_homocigotos": {
+              "OR": 1.1065598544493311,
+              "IC95": [
+                0.9602080708615242,
+                1.3424261884001492
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 28065,
+              "fraccion_del_grupo_en_esos_estratos": 0.4096666149102766
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7365159632022208,
+              "IC95": [
+                0.6279914921503627,
+                0.84331089020262
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.6969681922163984,
+              "IC95": [
+                1.5334015079824759,
+                1.8879278071179053
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 31126,
+              "fraccion_del_grupo_en_esos_estratos": 0.8145505676492032
+            },
+            "mas_homocigotos": {
+              "OR": 1.0305072833436997,
+              "IC95": [
+                0.9005935546222004,
+                1.1884215562025637
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 20539,
+              "fraccion_del_grupo_en_esos_estratos": 0.5205186959691699
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.6072637590205867,
+              "IC95": [
+                0.5413770907989757,
+                0.6693395344269276
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.342924546263147,
+              "IC95": [
+                1.2041703459727267,
+                1.4834102883821396
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 30651,
+              "fraccion_del_grupo_en_esos_estratos": 0.7778742086992035
+            },
+            "mas_homocigotos": {
+              "OR": 1.1621935067193354,
+              "IC95": [
+                1.0424003959775803,
+                1.2756028536313602
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 26122,
+              "fraccion_del_grupo_en_esos_estratos": 0.6422299366959363
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8654198107803466,
+              "IC95": [
+                0.8261801299324596,
+                0.9041322968157599
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        },
+        "sin_dato": {
+          "AMR": {
+            "base": {
+              "OR": 1.0855954615504109,
+              "IC95": [
+                0.8959931735365881,
+                1.3118906261087369
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 6098,
+              "fraccion_del_grupo_en_esos_estratos": 0.7130708661417323
+            },
+            "mas_homocigotos": {
+              "OR": 0.9427306140011079,
+              "IC95": [
+                0.7076622920108472,
+                1.1798022914009618
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 5485,
+              "fraccion_del_grupo_en_esos_estratos": 0.6352755905511811
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.8683995534162715,
+              "IC95": [
+                0.7222223546692189,
+                1.0266434913709743
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "AFR": {
+            "base": {
+              "OR": 0.9972329905956093,
+              "IC95": [
+                0.8690899801072968,
+                1.1437132910750412
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 19269,
+              "fraccion_del_grupo_en_esos_estratos": 0.7517583120204604
+            },
+            "mas_homocigotos": {
+              "OR": 0.7230012478454304,
+              "IC95": [
+                0.5743962001391032,
+                0.8995152876892801
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 12444,
+              "fraccion_del_grupo_en_esos_estratos": 0.4795929241261722
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.7250073500011359,
+              "IC95": [
+                0.6368271758689731,
+                0.8871054050052893
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "EAS": {
+            "base": {
+              "OR": 1.4066536833136238,
+              "IC95": [
+                1.2088694561434075,
+                1.6135962954288248
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 9750,
+              "fraccion_del_grupo_en_esos_estratos": 0.8294867378573889
+            },
+            "mas_homocigotos": {
+              "OR": 0.8005486836137354,
+              "IC95": [
+                0.626827673747554,
+                1.027728509941669
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 6900,
+              "fraccion_del_grupo_en_esos_estratos": 0.6128143300034448
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.5691156914528529,
+              "IC95": [
+                0.46880680845931494,
+                0.6936006376974158
+              ],
+              "replicas_no_validas": 0
+            }
+          },
+          "SAS": {
+            "base": {
+              "OR": 1.1907776702173418,
+              "IC95": [
+                1.0191491693056451,
+                1.4283857404138953
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 8833,
+              "fraccion_del_grupo_en_esos_estratos": 0.7284054554638828
+            },
+            "mas_homocigotos": {
+              "OR": 1.0610394662684062,
+              "IC95": [
+                0.8927687270965796,
+                1.2883526144253892
+              ],
+              "replicas_no_validas": 0,
+              "envios_en_estratos_con_los_dos_grupos": 7438,
+              "fraccion_del_grupo_en_esos_estratos": 0.6411853847449065
+            },
+            "cociente_con_entre_sin_homocigotos": {
+              "valor": 0.891047500138917,
+              "IC95": [
+                0.8311553147244841,
+                0.9614379449680766
+              ],
+              "replicas_no_validas": 0
+            }
+          }
+        }
+      },
+      "puntos_de_VUS": {
+        "todos": {
+          "AMR": {
+            "base": {
+              "puntos": 0.453798843188713,
+              "fraccion_del_grupo": 0.9921341767937406
+            },
+            "mas_homocigotos": {
+              "puntos": -2.812380174497542,
+              "fraccion_del_grupo": 0.8618278674879307
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.483473952004146,
+              "fraccion_del_grupo": 0.9927005639439694
+            },
+            "mas_homocigotos": {
+              "puntos": -1.4387620578795723,
+              "fraccion_del_grupo": 0.590276514462434
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 4.969940010989024,
+              "fraccion_del_grupo": 0.9819216280243893
+            },
+            "mas_homocigotos": {
+              "puntos": 0.04389161828096677,
+              "fraccion_del_grupo": 0.6849198027107849
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 0.9963056578236401,
+              "fraccion_del_grupo": 0.9907664409163244
+            },
+            "mas_homocigotos": {
+              "puntos": -0.5694661285280594,
+              "fraccion_del_grupo": 0.886680729802746
+            }
+          }
+        },
+        "solo_AR": {
+          "AMR": {
+            "base": {
+              "puntos": 0.3270264453530902,
+              "fraccion_del_grupo": 0.9857748598003009
+            },
+            "mas_homocigotos": {
+              "puntos": -2.9347046392729057,
+              "fraccion_del_grupo": 0.8444809191629052
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.6900845038199623,
+              "fraccion_del_grupo": 0.986290808336345
+            },
+            "mas_homocigotos": {
+              "puntos": -0.37346652500380717,
+              "fraccion_del_grupo": 0.5364172991205879
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 4.445989277848689,
+              "fraccion_del_grupo": 0.9737999497361146
+            },
+            "mas_homocigotos": {
+              "puntos": -2.0001250530653714,
+              "fraccion_del_grupo": 0.6487811007790902
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 0.21790637813727254,
+              "fraccion_del_grupo": 0.9810446253490998
+            },
+            "mas_homocigotos": {
+              "puntos": -2.110552329231746,
+              "fraccion_del_grupo": 0.8556658149622676
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "base": {
+              "puntos": 1.0172721151921706,
+              "fraccion_del_grupo": 0.9808171877997315
+            },
+            "mas_homocigotos": {
+              "puntos": 0.1910924613318779,
+              "fraccion_del_grupo": 0.7903318626510647
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 1.8531161562581735,
+              "fraccion_del_grupo": 0.9860003010687942
+            },
+            "mas_homocigotos": {
+              "puntos": 0.47095595264849965,
+              "fraccion_del_grupo": 0.48332831552009636
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 6.234560572636766,
+              "fraccion_del_grupo": 0.9690750898430112
+            },
+            "mas_homocigotos": {
+              "puntos": 5.247071777286045,
+              "fraccion_del_grupo": 0.5725364100624173
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 1.2151204055918123,
+              "fraccion_del_grupo": 0.9809173369844258
+            },
+            "mas_homocigotos": {
+              "puntos": 0.9195298688323861,
+              "fraccion_del_grupo": 0.8419476296423071
+            }
+          }
+        },
+        "AD_y_AR": {
+          "AMR": {
+            "base": {
+              "puntos": 0.8671852529372331,
+              "fraccion_del_grupo": 0.985712570536679
+            },
+            "mas_homocigotos": {
+              "puntos": -3.253576622103366,
+              "fraccion_del_grupo": 0.7963741145395605
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 3.364984430633944,
+              "fraccion_del_grupo": 0.9823214959075482
+            },
+            "mas_homocigotos": {
+              "puntos": -2.2095691094776218,
+              "fraccion_del_grupo": 0.474857485083069
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 5.201047274517132,
+              "fraccion_del_grupo": 0.9719820851994584
+            },
+            "mas_homocigotos": {
+              "puntos": 0.8297174174562383,
+              "fraccion_del_grupo": 0.5950421831059265
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 2.3904406873303223,
+              "fraccion_del_grupo": 0.9806003675719829
+            },
+            "mas_homocigotos": {
+              "puntos": 0.9151498563350902,
+              "fraccion_del_grupo": 0.8583826832754747
+            }
+          }
+        },
+        "sin_dato": {
+          "AMR": {
+            "base": {
+              "puntos": 0.4830092494809368,
+              "fraccion_del_grupo": 0.9798425196850393
+            },
+            "mas_homocigotos": {
+              "puntos": -1.8457350592199884,
+              "fraccion_del_grupo": 0.834015748031496
+            }
+          },
+          "AFR": {
+            "base": {
+              "puntos": 0.8755913967104845,
+              "fraccion_del_grupo": 0.9874254049445865
+            },
+            "mas_homocigotos": {
+              "puntos": -1.7892764024043495,
+              "fraccion_del_grupo": 0.5537084398976982
+            }
+          },
+          "EAS": {
+            "base": {
+              "puntos": 1.9541650493110851,
+              "fraccion_del_grupo": 0.9762314846710299
+            },
+            "mas_homocigotos": {
+              "puntos": -0.9221765925407355,
+              "fraccion_del_grupo": 0.706338270754392
+            }
+          },
+          "SAS": {
+            "base": {
+              "puntos": 1.0551341555081084,
+              "fraccion_del_grupo": 0.9813099848459337
+            },
+            "mas_homocigotos": {
+              "puntos": 0.5493096376893103,
+              "fraccion_del_grupo": 0.881798282539148
+            }
+          }
+        }
+      },
+      "sin_los_genes_con_mas_envios_del_grupo": {
+        "solo_AR": {
+          "AMR": {
+            "1": {
+              "base": 1.0653136104575254,
+              "mas_homocigotos": 0.7490522673513514,
+              "genes_quitados": [
+                "VPS13B"
+              ]
+            },
+            "5": {
+              "base": 1.051398106307555,
+              "mas_homocigotos": 0.7193886810827722,
+              "genes_quitados": [
+                "VPS13B",
+                "ZNF469",
+                "CFTR",
+                "CDH23",
+                "SBF1"
+              ]
+            },
+            "10": {
+              "base": 1.0280987441117757,
+              "mas_homocigotos": 0.700301375745125,
+              "genes_quitados": [
+                "VPS13B",
+                "ZNF469",
+                "CFTR",
+                "CDH23",
+                "SBF1",
+                "CNTNAP2",
+                "AKAP9",
+                "MYO15A",
+                "ERCC6",
+                "HSPG2"
+              ]
+            }
+          },
+          "AFR": {
+            "1": {
+              "base": 1.6048128897824796,
+              "mas_homocigotos": 0.9606014879273697,
+              "genes_quitados": [
+                "CDH23"
+              ]
+            },
+            "5": {
+              "base": 1.5707385639272504,
+              "mas_homocigotos": 0.936903089372595,
+              "genes_quitados": [
+                "CDH23",
+                "ZNF469",
+                "LAMA2",
+                "HSPG2",
+                "DYNC2H1"
+              ]
+            },
+            "10": {
+              "base": 1.5507001685177684,
+              "mas_homocigotos": 0.9241835099190783,
+              "genes_quitados": [
+                "CDH23",
+                "ZNF469",
+                "LAMA2",
+                "HSPG2",
+                "DYNC2H1",
+                "VPS13B",
+                "DYSF",
+                "OTOG",
+                "SACS",
+                "CUBN"
+              ]
+            }
+          },
+          "EAS": {
+            "1": {
+              "base": 1.6036672746587177,
+              "mas_homocigotos": 0.6656654652860342,
+              "genes_quitados": [
+                "CDH23"
+              ]
+            },
+            "5": {
+              "base": 1.5674459023062586,
+              "mas_homocigotos": 0.6566634972254876,
+              "genes_quitados": [
+                "CDH23",
+                "ZNF469",
+                "PCNT",
+                "HSPG2",
+                "GAA"
+              ]
+            },
+            "10": {
+              "base": 1.5508214100187223,
+              "mas_homocigotos": 0.6383033324511005,
+              "genes_quitados": [
+                "CDH23",
+                "ZNF469",
+                "PCNT",
+                "HSPG2",
+                "GAA",
+                "SACS",
+                "VPS13B",
+                "NBN",
+                "CPLANE1",
+                "CFTR"
+              ]
+            }
+          },
+          "SAS": {
+            "1": {
+              "base": 1.0998909924336655,
+              "mas_homocigotos": 0.8631882412434467,
+              "genes_quitados": [
+                "CDH23"
+              ]
+            },
+            "5": {
+              "base": 1.0834029158625555,
+              "mas_homocigotos": 0.8563208827138272,
+              "genes_quitados": [
+                "CDH23",
+                "VPS13B",
+                "LAMA2",
+                "SACS",
+                "HSPG2"
+              ]
+            },
+            "10": {
+              "base": 1.0543821328565137,
+              "mas_homocigotos": 0.8432767797238137,
+              "genes_quitados": [
+                "CDH23",
+                "VPS13B",
+                "LAMA2",
+                "SACS",
+                "HSPG2",
+                "CFTR",
+                "DYSF",
+                "FAT1",
+                "ZNF469",
+                "NPHP4"
+              ]
+            }
+          }
+        },
+        "solo_AD": {
+          "AMR": {
+            "1": {
+              "base": 1.2607321329316126,
+              "mas_homocigotos": 1.0122862681053308,
+              "genes_quitados": [
+                "KMT2D"
+              ]
+            },
+            "5": {
+              "base": 1.271044323383704,
+              "mas_homocigotos": 1.0132921254580258,
+              "genes_quitados": [
+                "KMT2D",
+                "FLNC",
+                "RYR2",
+                "NOTCH1",
+                "ANK2"
+              ]
+            },
+            "10": {
+              "base": 1.3134141551035894,
+              "mas_homocigotos": 1.0576138424244286,
+              "genes_quitados": [
+                "KMT2D",
+                "FLNC",
+                "RYR2",
+                "NOTCH1",
+                "ANK2",
+                "PTCH1",
+                "SYNE2",
+                "PKP2",
+                "ACTG1",
+                "SCN1A"
+              ]
+            }
+          },
+          "AFR": {
+            "1": {
+              "base": 1.5527894425675004,
+              "mas_homocigotos": 1.3558529607424317,
+              "genes_quitados": [
+                "RYR2"
+              ]
+            },
+            "5": {
+              "base": 1.5205007271384126,
+              "mas_homocigotos": 1.260678917383858,
+              "genes_quitados": [
+                "RYR2",
+                "NOTCH1",
+                "TSC2",
+                "MYH6",
+                "ANKRD11"
+              ]
+            },
+            "10": {
+              "base": 1.481513394348517,
+              "mas_homocigotos": 1.2190691832600977,
+              "genes_quitados": [
+                "RYR2",
+                "NOTCH1",
+                "TSC2",
+                "MYH6",
+                "ANKRD11",
+                "COL5A1",
+                "ANK2",
+                "SYNE2",
+                "FLNC",
+                "DYNC1H1"
+              ]
+            }
+          },
+          "EAS": {
+            "1": {
+              "base": 2.824176199252646,
+              "mas_homocigotos": 2.246288909145613,
+              "genes_quitados": [
+                "TSC2"
+              ]
+            },
+            "5": {
+              "base": 2.868733618622562,
+              "mas_homocigotos": 2.243547483719069,
+              "genes_quitados": [
+                "TSC2",
+                "RYR2",
+                "NOTCH1",
+                "SYNE2",
+                "PTCH1"
+              ]
+            },
+            "10": {
+              "base": 2.8665627414803088,
+              "mas_homocigotos": 2.240577954311217,
+              "genes_quitados": [
+                "TSC2",
+                "RYR2",
+                "NOTCH1",
+                "SYNE2",
+                "PTCH1",
+                "MYH6",
+                "CACNA1A",
+                "ANK2",
+                "PKP2",
+                "DYNC1H1"
+              ]
+            }
+          },
+          "SAS": {
+            "1": {
+              "base": 1.3076207267014914,
+              "mas_homocigotos": 1.2538619170408531,
+              "genes_quitados": [
+                "TSC2"
+              ]
+            },
+            "5": {
+              "base": 1.3188963214056997,
+              "mas_homocigotos": 1.2350904078548552,
+              "genes_quitados": [
+                "TSC2",
+                "ANK2",
+                "FLNC",
+                "RYR2",
+                "PKP2"
+              ]
+            },
+            "10": {
+              "base": 1.3262159942913512,
+              "mas_homocigotos": 1.2323516701645085,
+              "genes_quitados": [
+                "TSC2",
+                "ANK2",
+                "FLNC",
+                "RYR2",
+                "PKP2",
+                "SYNE2",
+                "KMT2D",
+                "TSC1",
+                "CDH1",
+                "PTCH1"
+              ]
+            }
+          }
+        }
+      },
+      "AR_frente_a_AD": {
+        "AMR": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.8525131121880307,
+            "IC95": [
+              0.6770817690318056,
+              1.084293901422314
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.7439112590829728,
+            "IC95": [
+              0.5439049170028001,
+              1.0112510203387823
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.8726097563164463,
+            "IC95": [
+              0.7077635972875028,
+              1.1024382900242156
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "AFR": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 1.0441129790669943,
+            "IC95": [
+              0.8569922172871972,
+              1.2294274316645306
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.6878035652082789,
+            "IC95": [
+              0.5135392583532729,
+              0.8891526143222024
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.6587443878179651,
+            "IC95": [
+              0.5147249560469621,
+              0.8331288355983111
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "EAS": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.5575186213569261,
+            "IC95": [
+              0.4544453751703145,
+              0.6678571548959316
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.2835925169532355,
+            "IC95": [
+              0.19696875918658396,
+              0.3991409956041862
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.5086691387329971,
+            "IC95": [
+              0.38958498652691104,
+              0.6715905743107226
+            ],
+            "replicas_no_validas": 0
+          }
+        },
+        "SAS": {
+          "OR_AR_entre_OR_AD_base": {
+            "valor": 0.8302017556196968,
+            "IC95": [
+              0.6945683553037849,
+              1.0083884743603706
+            ],
+            "replicas_no_validas": 0
+          },
+          "OR_AR_entre_OR_AD_mas_homocigotos": {
+            "valor": 0.685052854379401,
+            "IC95": [
+              0.5614487999370426,
+              0.834965047940844
+            ],
+            "replicas_no_validas": 0
+          },
+          "cociente_AR_entre_cociente_AD": {
+            "valor": 0.8251643046310464,
+            "IC95": [
+              0.744354292885549,
+              0.9062011468885552
+            ],
+            "replicas_no_validas": 0
+          }
+        }
+      }
+    }
+  }
+}

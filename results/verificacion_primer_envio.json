@@ -1,0 +1,2669 @@
+{
+  "lectura_completa": true,
+  "fecha_de_corte": "2026-11-01",
+  "envios_leidos_de_la_API": 285046,
+  "variantes_leidas_de_la_API": 61252,
+  "coherencia_con_la_tabla_local": {
+    "variantes_comparadas": 61033,
+    "con_el_mismo_numero_de_envios_VUS_o_B/LB": 61017,
+    "envios_API": 269501,
+    "envios_local": 269497,
+    "laboratorios_de_la_API_que_no_estan_en_la_tabla_local_%": 2.42
+  },
+  "primer_envio_de_cada_variante": {
+    "nota": "Variantes con un solo envío (tabla local) más el primer envío de las que tienen varios (API).",
+    "variantes": 110485,
+    "primer_envio_que_no_es_VUS_ni_B/LB_(excluido)": 1354,
+    "AMR": {
+      "OR": 0.96,
+      "IC95_analitico": [
+        0.869,
+        1.059
+      ],
+      "IC95_por_genes": [
+        0.863,
+        1.071
+      ],
+      "envios_grupo": 8882,
+      "envios_NFE": 14187,
+      "%VUS_grupo": 36.9,
+      "%VUS_NFE": 29.4
+    },
+    "AFR": {
+      "OR": 1.313,
+      "IC95_analitico": [
+        1.223,
+        1.411
+      ],
+      "IC95_por_genes": [
+        1.221,
+        1.408
+      ],
+      "envios_grupo": 48110,
+      "envios_NFE": 14187,
+      "%VUS_grupo": 33.4,
+      "%VUS_NFE": 29.4
+    },
+    "EAS": {
+      "OR": 1.521,
+      "IC95_analitico": [
+        1.411,
+        1.639
+      ],
+      "IC95_por_genes": [
+        1.391,
+        1.652
+      ],
+      "envios_grupo": 21695,
+      "envios_NFE": 14187,
+      "%VUS_grupo": 38.6,
+      "%VUS_NFE": 29.4
+    },
+    "SAS": {
+      "OR": 1.091,
+      "IC95_analitico": [
+        1.008,
+        1.18
+      ],
+      "IC95_por_genes": [
+        0.984,
+        1.186
+      ],
+      "envios_grupo": 21016,
+      "envios_NFE": 14187,
+      "%VUS_grupo": 32.1,
+      "%VUS_NFE": 29.4
+    }
+  },
+  "variantes_con_un_solo_envio": {
+    "AMR": {
+      "OR": 0.987,
+      "IC95_analitico": [
+        0.81,
+        1.203
+      ],
+      "IC95_por_genes": [
+        0.823,
+        1.193
+      ],
+      "envios_grupo": 4068,
+      "envios_NFE": 5191,
+      "%VUS_grupo": 48.3,
+      "%VUS_NFE": 38.0
+    },
+    "AFR": {
+      "OR": 0.972,
+      "IC95_analitico": [
+        0.837,
+        1.129
+      ],
+      "IC95_por_genes": [
+        0.85,
+        1.149
+      ],
+      "envios_grupo": 21428,
+      "envios_NFE": 5191,
+      "%VUS_grupo": 49.1,
+      "%VUS_NFE": 38.0
+    },
+    "EAS": {
+      "OR": 1.254,
+      "IC95_analitico": [
+        1.077,
+        1.461
+      ],
+      "IC95_por_genes": [
+        1.09,
+        1.469
+      ],
+      "envios_grupo": 10376,
+      "envios_NFE": 5191,
+      "%VUS_grupo": 47.2,
+      "%VUS_NFE": 38.0
+    },
+    "SAS": {
+      "OR": 0.954,
+      "IC95_analitico": [
+        0.813,
+        1.12
+      ],
+      "IC95_por_genes": [
+        0.807,
+        1.111
+      ],
+      "envios_grupo": 9597,
+      "envios_NFE": 5191,
+      "%VUS_grupo": 42.6,
+      "%VUS_NFE": 38.0
+    }
+  },
+  "primer_envio_de_las_variantes_con_varios": {
+    "AMR": {
+      "OR": 0.948,
+      "IC95_analitico": [
+        0.844,
+        1.065
+      ],
+      "IC95_por_genes": [
+        0.835,
+        1.072
+      ],
+      "envios_grupo": 4814,
+      "envios_NFE": 8996,
+      "%VUS_grupo": 27.3,
+      "%VUS_NFE": 24.5
+    },
+    "AFR": {
+      "OR": 1.415,
+      "IC95_analitico": [
+        1.302,
+        1.538
+      ],
+      "IC95_por_genes": [
+        1.28,
+        1.57
+      ],
+      "envios_grupo": 26682,
+      "envios_NFE": 8996,
+      "%VUS_grupo": 20.9,
+      "%VUS_NFE": 24.5
+    },
+    "EAS": {
+      "OR": 1.536,
+      "IC95_analitico": [
+        1.407,
+        1.677
+      ],
+      "IC95_por_genes": [
+        1.381,
+        1.669
+      ],
+      "envios_grupo": 11319,
+      "envios_NFE": 8996,
+      "%VUS_grupo": 30.8,
+      "%VUS_NFE": 24.5
+    },
+    "SAS": {
+      "OR": 1.122,
+      "IC95_analitico": [
+        1.023,
+        1.23
+      ],
+      "IC95_por_genes": [
+        1.008,
+        1.219
+      ],
+      "envios_grupo": 11419,
+      "envios_NFE": 8996,
+      "%VUS_grupo": 23.3,
+      "%VUS_NFE": 24.5
+    }
+  },
+  "primer_envio_evaluado_antes_de_que_existiera_el_segundo": {
+    "fraccion_de_los_primeros_envios": 0.601,
+    "AMR": {
+      "OR": 1.147,
+      "IC95_analitico": [
+        0.988,
+        1.332
+      ],
+      "IC95_por_genes": [
+        0.982,
+        1.342
+      ],
+      "envios_grupo": 2646,
+      "envios_NFE": 5414,
+      "%VUS_grupo": 37.0,
+      "%VUS_NFE": 29.0
+    },
+    "AFR": {
+      "OR": 1.563,
+      "IC95_analitico": [
+        1.408,
+        1.735
+      ],
+      "IC95_por_genes": [
+        1.425,
+        1.787
+      ],
+      "envios_grupo": 15475,
+      "envios_NFE": 5414,
+      "%VUS_grupo": 27.1,
+      "%VUS_NFE": 29.0
+    },
+    "EAS": {
+      "OR": 1.811,
+      "IC95_analitico": [
+        1.623,
+        2.02
+      ],
+      "IC95_por_genes": [
+        1.602,
+        2.068
+      ],
+      "envios_grupo": 7357,
+      "envios_NFE": 5414,
+      "%VUS_grupo": 39.7,
+      "%VUS_NFE": 29.0
+    },
+    "SAS": {
+      "OR": 1.318,
+      "IC95_analitico": [
+        1.177,
+        1.476
+      ],
+      "IC95_por_genes": [
+        1.187,
+        1.518
+      ],
+      "envios_grupo": 7079,
+      "envios_NFE": 5414,
+      "%VUS_grupo": 31.0,
+      "%VUS_NFE": 29.0
+    }
+  },
+  "primer_envio_reevaluado_despues_de_existir_otros": {
+    "AMR": {
+      "OR": 0.625,
+      "IC95_analitico": [
+        0.512,
+        0.762
+      ],
+      "IC95_por_genes": [
+        0.496,
+        0.733
+      ],
+      "envios_grupo": 2168,
+      "envios_NFE": 3582,
+      "%VUS_grupo": 15.5,
+      "%VUS_NFE": 17.6
+    },
+    "AFR": {
+      "OR": 1.009,
+      "IC95_analitico": [
+        0.871,
+        1.168
+      ],
+      "IC95_por_genes": [
+        0.849,
+        1.141
+      ],
+      "envios_grupo": 11207,
+      "envios_NFE": 3582,
+      "%VUS_grupo": 12.3,
+      "%VUS_NFE": 17.6
+    },
+    "EAS": {
+      "OR": 0.89,
+      "IC95_analitico": [
+        0.756,
+        1.048
+      ],
+      "IC95_por_genes": [
+        0.76,
+        1.073
+      ],
+      "envios_grupo": 3962,
+      "envios_NFE": 3582,
+      "%VUS_grupo": 14.3,
+      "%VUS_NFE": 17.6
+    },
+    "SAS": {
+      "OR": 0.621,
+      "IC95_analitico": [
+        0.52,
+        0.741
+      ],
+      "IC95_por_genes": [
+        0.504,
+        0.734
+      ],
+      "envios_grupo": 4340,
+      "envios_NFE": 3582,
+      "%VUS_grupo": 10.7,
+      "%VUS_NFE": 17.6
+    }
+  },
+  "envios_posteriores_al_primero": {
+    "AMR": {
+      "OR": 1.096,
+      "IC95_analitico": [
+        1.032,
+        1.164
+      ],
+      "IC95_por_genes": [
+        0.996,
+        1.196
+      ],
+      "envios_grupo": 15146,
+      "envios_NFE": 44476,
+      "%VUS_grupo": 23.6,
+      "%VUS_NFE": 18.2
+    },
+    "AFR": {
+      "OR": 1.478,
+      "IC95_analitico": [
+        1.417,
+        1.541
+      ],
+      "IC95_por_genes": [
+        1.389,
+        1.612
+      ],
+      "envios_grupo": 83818,
+      "envios_NFE": 44476,
+      "%VUS_grupo": 17.4,
+      "%VUS_NFE": 18.2
+    },
+    "EAS": {
+      "OR": 1.637,
+      "IC95_analitico": [
+        1.559,
+        1.719
+      ],
+      "IC95_por_genes": [
+        1.493,
+        1.757
+      ],
+      "envios_grupo": 29805,
+      "envios_NFE": 44476,
+      "%VUS_grupo": 24.1,
+      "%VUS_NFE": 18.2
+    },
+    "SAS": {
+      "OR": 1.175,
+      "IC95_analitico": [
+        1.118,
+        1.236
+      ],
+      "IC95_por_genes": [
+        1.089,
+        1.28
+      ],
+      "envios_grupo": 33026,
+      "envios_NFE": 44476,
+      "%VUS_grupo": 18.3,
+      "%VUS_NFE": 18.2
+    }
+  },
+  "primer_envio_por_periodo_de_creacion": {
+    "hasta_2018": {
+      "envios": 25467,
+      "AMR": {
+        "OR": 1.146,
+        "IC95_analitico": [
+          0.987,
+          1.33
+        ],
+        "IC95_por_genes": [
+          0.985,
+          1.33
+        ],
+        "envios_grupo": 1980,
+        "envios_NFE": 4419,
+        "%VUS_grupo": 37.2,
+        "%VUS_NFE": 34.1
+      },
+      "AFR": {
+        "OR": 1.528,
+        "IC95_analitico": [
+          1.377,
+          1.695
+        ],
+        "IC95_por_genes": [
+          1.365,
+          1.731
+        ],
+        "envios_grupo": 10538,
+        "envios_NFE": 4419,
+        "%VUS_grupo": 28.9,
+        "%VUS_NFE": 34.1
+      },
+      "EAS": {
+        "OR": 1.555,
+        "IC95_analitico": [
+          1.385,
+          1.745
+        ],
+        "IC95_por_genes": [
+          1.345,
+          1.76
+        ],
+        "envios_grupo": 4397,
+        "envios_NFE": 4419,
+        "%VUS_grupo": 37.9,
+        "%VUS_NFE": 34.1
+      },
+      "SAS": {
+        "OR": 1.358,
+        "IC95_analitico": [
+          1.206,
+          1.53
+        ],
+        "IC95_por_genes": [
+          1.201,
+          1.552
+        ],
+        "envios_grupo": 4133,
+        "envios_NFE": 4419,
+        "%VUS_grupo": 33.4,
+        "%VUS_NFE": 34.1
+      }
+    },
+    "2019-2021": {
+      "envios": 22930,
+      "AMR": {
+        "OR": 0.976,
+        "IC95_analitico": [
+          0.731,
+          1.304
+        ],
+        "IC95_por_genes": [
+          0.74,
+          1.3
+        ],
+        "envios_grupo": 1756,
+        "envios_NFE": 2984,
+        "%VUS_grupo": 15.9,
+        "%VUS_NFE": 11.1
+      },
+      "AFR": {
+        "OR": 1.553,
+        "IC95_analitico": [
+          1.243,
+          1.94
+        ],
+        "IC95_por_genes": [
+          1.223,
+          1.896
+        ],
+        "envios_grupo": 10127,
+        "envios_NFE": 2984,
+        "%VUS_grupo": 11.6,
+        "%VUS_NFE": 11.1
+      },
+      "EAS": {
+        "OR": 1.425,
+        "IC95_analitico": [
+          1.148,
+          1.77
+        ],
+        "IC95_por_genes": [
+          1.145,
+          1.781
+        ],
+        "envios_grupo": 4205,
+        "envios_NFE": 2984,
+        "%VUS_grupo": 27.2,
+        "%VUS_NFE": 11.1
+      },
+      "SAS": {
+        "OR": 0.982,
+        "IC95_analitico": [
+          0.778,
+          1.239
+        ],
+        "IC95_por_genes": [
+          0.827,
+          1.283
+        ],
+        "envios_grupo": 3858,
+        "envios_NFE": 2984,
+        "%VUS_grupo": 16.2,
+        "%VUS_NFE": 11.1
+      }
+    },
+    "desde_2022": {
+      "envios": 14833,
+      "AMR": {
+        "OR": 0.518,
+        "IC95_analitico": [
+          0.383,
+          0.701
+        ],
+        "IC95_por_genes": [
+          0.376,
+          0.695
+        ],
+        "envios_grupo": 1078,
+        "envios_NFE": 1593,
+        "%VUS_grupo": 27.6,
+        "%VUS_NFE": 22.7
+      },
+      "AFR": {
+        "OR": 0.834,
+        "IC95_analitico": [
+          0.667,
+          1.042
+        ],
+        "IC95_por_genes": [
+          0.629,
+          1.03
+        ],
+        "envios_grupo": 6017,
+        "envios_NFE": 1593,
+        "%VUS_grupo": 22.5,
+        "%VUS_NFE": 22.7
+      },
+      "EAS": {
+        "OR": 0.903,
+        "IC95_analitico": [
+          0.721,
+          1.131
+        ],
+        "IC95_por_genes": [
+          0.723,
+          1.153
+        ],
+        "envios_grupo": 2717,
+        "envios_NFE": 1593,
+        "%VUS_grupo": 25.1,
+        "%VUS_NFE": 22.7
+      },
+      "SAS": {
+        "OR": 0.555,
+        "IC95_analitico": [
+          0.437,
+          0.705
+        ],
+        "IC95_por_genes": [
+          0.407,
+          0.677
+        ],
+        "envios_grupo": 3428,
+        "envios_NFE": 1593,
+        "%VUS_grupo": 19.0,
+        "%VUS_NFE": 22.7
+      }
+    }
+  },
+  "anio_mediano_del_primer_envio_por_grupo": {
+    "afr": 2019.0,
+    "amr": 2019.0,
+    "eas": 2019.0,
+    "nfe": 2019.0,
+    "sas": 2019.0
+  },
+  "envios_por_variante_con_varios_por_grupo": {
+    "afr": 4.26,
+    "amr": 4.28,
+    "eas": 3.88,
+    "nfe": 6.12,
+    "sas": 4.01
+  },
+  "envios_posteriores_que_repiten_la_clase_del_primero_%": {
+    "afr": 79.6,
+    "amr": 75.8,
+    "eas": 74.5,
+    "nfe": 77.9,
+    "sas": 77.6
+  },
+  "por_anio_de_entrada_de_la_variante_en_ClinVar": {
+    "variantes_con_un_solo_envio_sin_fecha_(excluidas)": 197,
+    "hasta_2018": {
+      "variantes": 27179,
+      "primer_envio": {
+        "AMR": {
+          "OR": 1.124,
+          "IC95_analitico": [
+            0.972,
+            1.299
+          ],
+          "IC95_por_genes": [
+            0.943,
+            1.315
+          ],
+          "envios_grupo": 2347,
+          "envios_NFE": 4869,
+          "%VUS_grupo": 33.4,
+          "%VUS_NFE": 33.0
+        },
+        "AFR": {
+          "OR": 1.476,
+          "IC95_analitico": [
+            1.334,
+            1.633
+          ],
+          "IC95_por_genes": [
+            1.314,
+            1.687
+          ],
+          "envios_grupo": 12584,
+          "envios_NFE": 4869,
+          "%VUS_grupo": 25.5,
+          "%VUS_NFE": 33.0
+        },
+        "EAS": {
+          "OR": 1.559,
+          "IC95_analitico": [
+            1.396,
+            1.742
+          ],
+          "IC95_por_genes": [
+            1.375,
+            1.74
+          ],
+          "envios_grupo": 5301,
+          "envios_NFE": 4869,
+          "%VUS_grupo": 37.2,
+          "%VUS_NFE": 33.0
+        },
+        "SAS": {
+          "OR": 1.333,
+          "IC95_analitico": [
+            1.188,
+            1.495
+          ],
+          "IC95_por_genes": [
+            1.199,
+            1.514
+          ],
+          "envios_grupo": 4687,
+          "envios_NFE": 4869,
+          "%VUS_grupo": 32.7,
+          "%VUS_NFE": 33.0
+        }
+      },
+      "todos_los_envios_de_esas_variantes": {
+        "AMR": {
+          "OR": 1.045,
+          "IC95_analitico": [
+            0.98,
+            1.115
+          ],
+          "IC95_por_genes": [
+            0.93,
+            1.164
+          ],
+          "envios_grupo": 11946,
+          "envios_NFE": 38643,
+          "%VUS_grupo": 24.7,
+          "%VUS_NFE": 21.2
+        },
+        "AFR": {
+          "OR": 1.375,
+          "IC95_analitico": [
+            1.316,
+            1.436
+          ],
+          "IC95_por_genes": [
+            1.269,
+            1.514
+          ],
+          "envios_grupo": 64115,
+          "envios_NFE": 38643,
+          "%VUS_grupo": 17.6,
+          "%VUS_NFE": 21.2
+        },
+        "EAS": {
+          "OR": 1.47,
+          "IC95_analitico": [
+            1.396,
+            1.548
+          ],
+          "IC95_por_genes": [
+            1.353,
+            1.608
+          ],
+          "envios_grupo": 22879,
+          "envios_NFE": 38643,
+          "%VUS_grupo": 26.0,
+          "%VUS_NFE": 21.2
+        },
+        "SAS": {
+          "OR": 1.155,
+          "IC95_analitico": [
+            1.096,
+            1.218
+          ],
+          "IC95_por_genes": [
+            1.039,
+            1.269
+          ],
+          "envios_grupo": 23796,
+          "envios_NFE": 38643,
+          "%VUS_grupo": 20.5,
+          "%VUS_NFE": 21.2
+        }
+      },
+      "solo_variantes_con_un_envio": {
+        "AMR": {
+          "OR": 1.054,
+          "IC95_analitico": [
+            0.431,
+            2.576
+          ],
+          "IC95_por_genes": [
+            0.406,
+            2.829
+          ],
+          "envios_grupo": 367,
+          "envios_NFE": 450,
+          "%VUS_grupo": 13.1,
+          "%VUS_NFE": 22.0
+        },
+        "AFR": {
+          "OR": 0.779,
+          "IC95_analitico": [
+            0.457,
+            1.328
+          ],
+          "IC95_por_genes": [
+            0.477,
+            1.377
+          ],
+          "envios_grupo": 2046,
+          "envios_NFE": 450,
+          "%VUS_grupo": 8.0,
+          "%VUS_NFE": 22.0
+        },
+        "EAS": {
+          "OR": 1.089,
+          "IC95_analitico": [
+            0.669,
+            1.774
+          ],
+          "IC95_por_genes": [
+            0.741,
+            1.757
+          ],
+          "envios_grupo": 904,
+          "envios_NFE": 450,
+          "%VUS_grupo": 33.8,
+          "%VUS_NFE": 22.0
+        },
+        "SAS": {
+          "OR": 0.841,
+          "IC95_analitico": [
+            0.489,
+            1.447
+          ],
+          "IC95_por_genes": [
+            0.51,
+            1.585
+          ],
+          "envios_grupo": 554,
+          "envios_NFE": 450,
+          "%VUS_grupo": 27.3,
+          "%VUS_NFE": 22.0
+        }
+      },
+      "primer_envio_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 1.146,
+          "IC95_analitico": [
+            0.987,
+            1.33
+          ],
+          "IC95_por_genes": [
+            0.985,
+            1.33
+          ],
+          "envios_grupo": 1980,
+          "envios_NFE": 4419,
+          "%VUS_grupo": 37.2,
+          "%VUS_NFE": 34.1
+        },
+        "AFR": {
+          "OR": 1.528,
+          "IC95_analitico": [
+            1.377,
+            1.695
+          ],
+          "IC95_por_genes": [
+            1.365,
+            1.731
+          ],
+          "envios_grupo": 10538,
+          "envios_NFE": 4419,
+          "%VUS_grupo": 28.9,
+          "%VUS_NFE": 34.1
+        },
+        "EAS": {
+          "OR": 1.555,
+          "IC95_analitico": [
+            1.385,
+            1.745
+          ],
+          "IC95_por_genes": [
+            1.345,
+            1.76
+          ],
+          "envios_grupo": 4397,
+          "envios_NFE": 4419,
+          "%VUS_grupo": 37.9,
+          "%VUS_NFE": 34.1
+        },
+        "SAS": {
+          "OR": 1.358,
+          "IC95_analitico": [
+            1.206,
+            1.53
+          ],
+          "IC95_por_genes": [
+            1.201,
+            1.552
+          ],
+          "envios_grupo": 4133,
+          "envios_NFE": 4419,
+          "%VUS_grupo": 33.4,
+          "%VUS_NFE": 34.1
+        }
+      },
+      "primer_envio_a_ciegas_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 1.338,
+          "IC95_analitico": [
+            1.109,
+            1.614
+          ],
+          "IC95_por_genes": [
+            1.087,
+            1.68
+          ],
+          "envios_grupo": 1168,
+          "envios_NFE": 2713,
+          "%VUS_grupo": 48.4,
+          "%VUS_NFE": 40.1
+        },
+        "AFR": {
+          "OR": 1.736,
+          "IC95_analitico": [
+            1.527,
+            1.973
+          ],
+          "IC95_por_genes": [
+            1.503,
+            1.999
+          ],
+          "envios_grupo": 6808,
+          "envios_NFE": 2713,
+          "%VUS_grupo": 36.2,
+          "%VUS_NFE": 40.1
+        },
+        "EAS": {
+          "OR": 1.801,
+          "IC95_analitico": [
+            1.563,
+            2.075
+          ],
+          "IC95_por_genes": [
+            1.508,
+            2.168
+          ],
+          "envios_grupo": 3093,
+          "envios_NFE": 2713,
+          "%VUS_grupo": 45.9,
+          "%VUS_NFE": 40.1
+        },
+        "SAS": {
+          "OR": 1.585,
+          "IC95_analitico": [
+            1.375,
+            1.828
+          ],
+          "IC95_por_genes": [
+            1.351,
+            1.804
+          ],
+          "envios_grupo": 2902,
+          "envios_NFE": 2713,
+          "%VUS_grupo": 41.0,
+          "%VUS_NFE": 40.1
+        }
+      }
+    },
+    "2019-2021": {
+      "variantes": 30645,
+      "primer_envio": {
+        "AMR": {
+          "OR": 1.077,
+          "IC95_analitico": [
+            0.841,
+            1.38
+          ],
+          "IC95_por_genes": [
+            0.861,
+            1.388
+          ],
+          "envios_grupo": 2546,
+          "envios_NFE": 4214,
+          "%VUS_grupo": 26.0,
+          "%VUS_NFE": 24.6
+        },
+        "AFR": {
+          "OR": 1.254,
+          "IC95_analitico": [
+            1.049,
+            1.5
+          ],
+          "IC95_por_genes": [
+            1.043,
+            1.511
+          ],
+          "envios_grupo": 13945,
+          "envios_NFE": 4214,
+          "%VUS_grupo": 17.4,
+          "%VUS_NFE": 24.6
+        },
+        "EAS": {
+          "OR": 1.31,
+          "IC95_analitico": [
+            1.084,
+            1.583
+          ],
+          "IC95_por_genes": [
+            1.087,
+            1.576
+          ],
+          "envios_grupo": 5432,
+          "envios_NFE": 4214,
+          "%VUS_grupo": 28.0,
+          "%VUS_NFE": 24.6
+        },
+        "SAS": {
+          "OR": 1.025,
+          "IC95_analitico": [
+            0.837,
+            1.256
+          ],
+          "IC95_por_genes": [
+            0.811,
+            1.28
+          ],
+          "envios_grupo": 5080,
+          "envios_NFE": 4214,
+          "%VUS_grupo": 20.6,
+          "%VUS_NFE": 24.6
+        }
+      },
+      "todos_los_envios_de_esas_variantes": {
+        "AMR": {
+          "OR": 0.931,
+          "IC95_analitico": [
+            0.827,
+            1.048
+          ],
+          "IC95_por_genes": [
+            0.789,
+            1.093
+          ],
+          "envios_grupo": 6528,
+          "envios_NFE": 12438,
+          "%VUS_grupo": 24.7,
+          "%VUS_NFE": 17.4
+        },
+        "AFR": {
+          "OR": 1.269,
+          "IC95_analitico": [
+            1.164,
+            1.384
+          ],
+          "IC95_por_genes": [
+            1.129,
+            1.432
+          ],
+          "envios_grupo": 37313,
+          "envios_NFE": 12438,
+          "%VUS_grupo": 18.3,
+          "%VUS_NFE": 17.4
+        },
+        "EAS": {
+          "OR": 1.469,
+          "IC95_analitico": [
+            1.338,
+            1.612
+          ],
+          "IC95_por_genes": [
+            1.284,
+            1.67
+          ],
+          "envios_grupo": 13969,
+          "envios_NFE": 12438,
+          "%VUS_grupo": 26.9,
+          "%VUS_NFE": 17.4
+        },
+        "SAS": {
+          "OR": 0.955,
+          "IC95_analitico": [
+            0.865,
+            1.054
+          ],
+          "IC95_por_genes": [
+            0.821,
+            1.104
+          ],
+          "envios_grupo": 14058,
+          "envios_NFE": 12438,
+          "%VUS_grupo": 19.9,
+          "%VUS_NFE": 17.4
+        }
+      },
+      "solo_variantes_con_un_envio": {
+        "AMR": {
+          "OR": 1.418,
+          "IC95_analitico": [
+            0.863,
+            2.331
+          ],
+          "IC95_por_genes": [
+            0.854,
+            2.473
+          ],
+          "envios_grupo": 790,
+          "envios_NFE": 1230,
+          "%VUS_grupo": 48.5,
+          "%VUS_NFE": 57.2
+        },
+        "AFR": {
+          "OR": 0.824,
+          "IC95_analitico": [
+            0.598,
+            1.135
+          ],
+          "IC95_por_genes": [
+            0.597,
+            1.101
+          ],
+          "envios_grupo": 3818,
+          "envios_NFE": 1230,
+          "%VUS_grupo": 33.1,
+          "%VUS_NFE": 57.2
+        },
+        "EAS": {
+          "OR": 0.886,
+          "IC95_analitico": [
+            0.596,
+            1.318
+          ],
+          "IC95_por_genes": [
+            0.596,
+            1.297
+          ],
+          "envios_grupo": 1227,
+          "envios_NFE": 1230,
+          "%VUS_grupo": 30.9,
+          "%VUS_NFE": 57.2
+        },
+        "SAS": {
+          "OR": 1.13,
+          "IC95_analitico": [
+            0.731,
+            1.746
+          ],
+          "IC95_por_genes": [
+            0.688,
+            1.651
+          ],
+          "envios_grupo": 1222,
+          "envios_NFE": 1230,
+          "%VUS_grupo": 34.3,
+          "%VUS_NFE": 57.2
+        }
+      },
+      "primer_envio_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 0.976,
+          "IC95_analitico": [
+            0.731,
+            1.304
+          ],
+          "IC95_por_genes": [
+            0.74,
+            1.3
+          ],
+          "envios_grupo": 1756,
+          "envios_NFE": 2984,
+          "%VUS_grupo": 15.9,
+          "%VUS_NFE": 11.1
+        },
+        "AFR": {
+          "OR": 1.553,
+          "IC95_analitico": [
+            1.243,
+            1.94
+          ],
+          "IC95_por_genes": [
+            1.223,
+            1.896
+          ],
+          "envios_grupo": 10127,
+          "envios_NFE": 2984,
+          "%VUS_grupo": 11.6,
+          "%VUS_NFE": 11.1
+        },
+        "EAS": {
+          "OR": 1.425,
+          "IC95_analitico": [
+            1.148,
+            1.77
+          ],
+          "IC95_por_genes": [
+            1.145,
+            1.781
+          ],
+          "envios_grupo": 4205,
+          "envios_NFE": 2984,
+          "%VUS_grupo": 27.2,
+          "%VUS_NFE": 11.1
+        },
+        "SAS": {
+          "OR": 0.982,
+          "IC95_analitico": [
+            0.778,
+            1.239
+          ],
+          "IC95_por_genes": [
+            0.827,
+            1.283
+          ],
+          "envios_grupo": 3858,
+          "envios_NFE": 2984,
+          "%VUS_grupo": 16.2,
+          "%VUS_NFE": 11.1
+        }
+      },
+      "primer_envio_a_ciegas_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 1.281,
+          "IC95_analitico": [
+            0.857,
+            1.916
+          ],
+          "IC95_por_genes": [
+            0.855,
+            1.874
+          ],
+          "envios_grupo": 849,
+          "envios_NFE": 1749,
+          "%VUS_grupo": 23.0,
+          "%VUS_NFE": 13.2
+        },
+        "AFR": {
+          "OR": 1.482,
+          "IC95_analitico": [
+            1.103,
+            1.993
+          ],
+          "IC95_por_genes": [
+            1.11,
+            1.935
+          ],
+          "envios_grupo": 5045,
+          "envios_NFE": 1749,
+          "%VUS_grupo": 15.1,
+          "%VUS_NFE": 13.2
+        },
+        "EAS": {
+          "OR": 1.429,
+          "IC95_analitico": [
+            1.081,
+            1.89
+          ],
+          "IC95_por_genes": [
+            1.102,
+            1.896
+          ],
+          "envios_grupo": 2428,
+          "envios_NFE": 1749,
+          "%VUS_grupo": 39.9,
+          "%VUS_NFE": 13.2
+        },
+        "SAS": {
+          "OR": 1.107,
+          "IC95_analitico": [
+            0.821,
+            1.492
+          ],
+          "IC95_por_genes": [
+            0.808,
+            1.545
+          ],
+          "envios_grupo": 1940,
+          "envios_NFE": 1749,
+          "%VUS_grupo": 25.1,
+          "%VUS_NFE": 13.2
+        }
+      }
+    },
+    "2022-2023": {
+      "variantes": 20093,
+      "primer_envio": {
+        "AMR": {
+          "OR": 0.789,
+          "IC95_analitico": [
+            0.618,
+            1.008
+          ],
+          "IC95_por_genes": [
+            0.605,
+            0.961
+          ],
+          "envios_grupo": 1519,
+          "envios_NFE": 2615,
+          "%VUS_grupo": 40.5,
+          "%VUS_NFE": 21.0
+        },
+        "AFR": {
+          "OR": 0.898,
+          "IC95_analitico": [
+            0.742,
+            1.086
+          ],
+          "IC95_por_genes": [
+            0.713,
+            1.13
+          ],
+          "envios_grupo": 7332,
+          "envios_NFE": 2615,
+          "%VUS_grupo": 31.9,
+          "%VUS_NFE": 21.0
+        },
+        "EAS": {
+          "OR": 1.365,
+          "IC95_analitico": [
+            1.129,
+            1.651
+          ],
+          "IC95_por_genes": [
+            1.118,
+            1.59
+          ],
+          "envios_grupo": 4276,
+          "envios_NFE": 2615,
+          "%VUS_grupo": 43.5,
+          "%VUS_NFE": 21.0
+        },
+        "SAS": {
+          "OR": 0.83,
+          "IC95_analitico": [
+            0.679,
+            1.014
+          ],
+          "IC95_por_genes": [
+            0.654,
+            1.033
+          ],
+          "envios_grupo": 4572,
+          "envios_NFE": 2615,
+          "%VUS_grupo": 31.0,
+          "%VUS_NFE": 21.0
+        }
+      },
+      "todos_los_envios_de_esas_variantes": {
+        "AMR": {
+          "OR": 0.864,
+          "IC95_analitico": [
+            0.724,
+            1.031
+          ],
+          "IC95_por_genes": [
+            0.705,
+            1.024
+          ],
+          "envios_grupo": 2816,
+          "envios_NFE": 4662,
+          "%VUS_grupo": 35.7,
+          "%VUS_NFE": 19.4
+        },
+        "AFR": {
+          "OR": 1.112,
+          "IC95_analitico": [
+            0.975,
+            1.268
+          ],
+          "IC95_por_genes": [
+            0.961,
+            1.318
+          ],
+          "envios_grupo": 14365,
+          "envios_NFE": 4662,
+          "%VUS_grupo": 27.9,
+          "%VUS_NFE": 19.4
+        },
+        "EAS": {
+          "OR": 1.478,
+          "IC95_analitico": [
+            1.286,
+            1.698
+          ],
+          "IC95_por_genes": [
+            1.243,
+            1.759
+          ],
+          "envios_grupo": 7109,
+          "envios_NFE": 4662,
+          "%VUS_grupo": 37.0,
+          "%VUS_NFE": 19.4
+        },
+        "SAS": {
+          "OR": 0.923,
+          "IC95_analitico": [
+            0.8,
+            1.065
+          ],
+          "IC95_por_genes": [
+            0.777,
+            1.085
+          ],
+          "envios_grupo": 8437,
+          "envios_NFE": 4662,
+          "%VUS_grupo": 26.0,
+          "%VUS_NFE": 19.4
+        }
+      },
+      "solo_variantes_con_un_envio": {
+        "AMR": {
+          "OR": 1.469,
+          "IC95_analitico": [
+            0.978,
+            2.205
+          ],
+          "IC95_por_genes": [
+            1.002,
+            2.112
+          ],
+          "envios_grupo": 660,
+          "envios_NFE": 1378,
+          "%VUS_grupo": 53.8,
+          "%VUS_NFE": 17.1
+        },
+        "AFR": {
+          "OR": 1.087,
+          "IC95_analitico": [
+            0.789,
+            1.497
+          ],
+          "IC95_por_genes": [
+            0.741,
+            1.528
+          ],
+          "envios_grupo": 2879,
+          "envios_NFE": 1378,
+          "%VUS_grupo": 43.2,
+          "%VUS_NFE": 17.1
+        },
+        "EAS": {
+          "OR": 2.007,
+          "IC95_analitico": [
+            1.446,
+            2.785
+          ],
+          "IC95_por_genes": [
+            1.442,
+            2.726
+          ],
+          "envios_grupo": 2283,
+          "envios_NFE": 1378,
+          "%VUS_grupo": 59.0,
+          "%VUS_NFE": 17.1
+        },
+        "SAS": {
+          "OR": 1.382,
+          "IC95_analitico": [
+            0.993,
+            1.924
+          ],
+          "IC95_por_genes": [
+            0.956,
+            1.827
+          ],
+          "envios_grupo": 2015,
+          "envios_NFE": 1378,
+          "%VUS_grupo": 44.8,
+          "%VUS_NFE": 17.1
+        }
+      },
+      "primer_envio_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 0.507,
+          "IC95_analitico": [
+            0.366,
+            0.702
+          ],
+          "IC95_por_genes": [
+            0.342,
+            0.686
+          ],
+          "envios_grupo": 859,
+          "envios_NFE": 1237,
+          "%VUS_grupo": 30.3,
+          "%VUS_NFE": 25.4
+        },
+        "AFR": {
+          "OR": 0.756,
+          "IC95_analitico": [
+            0.593,
+            0.962
+          ],
+          "IC95_por_genes": [
+            0.571,
+            0.954
+          ],
+          "envios_grupo": 4453,
+          "envios_NFE": 1237,
+          "%VUS_grupo": 24.6,
+          "%VUS_NFE": 25.4
+        },
+        "EAS": {
+          "OR": 0.805,
+          "IC95_analitico": [
+            0.629,
+            1.031
+          ],
+          "IC95_por_genes": [
+            0.617,
+            1.013
+          ],
+          "envios_grupo": 1993,
+          "envios_NFE": 1237,
+          "%VUS_grupo": 25.8,
+          "%VUS_NFE": 25.4
+        },
+        "SAS": {
+          "OR": 0.533,
+          "IC95_analitico": [
+            0.411,
+            0.692
+          ],
+          "IC95_por_genes": [
+            0.386,
+            0.676
+          ],
+          "envios_grupo": 2557,
+          "envios_NFE": 1237,
+          "%VUS_grupo": 20.1,
+          "%VUS_NFE": 25.4
+        }
+      },
+      "primer_envio_a_ciegas_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 0.784,
+          "IC95_analitico": [
+            0.497,
+            1.238
+          ],
+          "IC95_por_genes": [
+            0.5,
+            1.227
+          ],
+          "envios_grupo": 428,
+          "envios_NFE": 619,
+          "%VUS_grupo": 43.0,
+          "%VUS_NFE": 33.6
+        },
+        "AFR": {
+          "OR": 0.809,
+          "IC95_analitico": [
+            0.578,
+            1.133
+          ],
+          "IC95_por_genes": [
+            0.52,
+            1.215
+          ],
+          "envios_grupo": 2232,
+          "envios_NFE": 619,
+          "%VUS_grupo": 33.0,
+          "%VUS_NFE": 33.6
+        },
+        "EAS": {
+          "OR": 0.635,
+          "IC95_analitico": [
+            0.436,
+            0.925
+          ],
+          "IC95_por_genes": [
+            0.405,
+            0.861
+          ],
+          "envios_grupo": 1209,
+          "envios_NFE": 619,
+          "%VUS_grupo": 31.8,
+          "%VUS_NFE": 33.6
+        },
+        "SAS": {
+          "OR": 0.561,
+          "IC95_analitico": [
+            0.396,
+            0.796
+          ],
+          "IC95_por_genes": [
+            0.331,
+            0.768
+          ],
+          "envios_grupo": 1500,
+          "envios_NFE": 619,
+          "%VUS_grupo": 26.4,
+          "%VUS_NFE": 33.6
+        }
+      }
+    },
+    "desde_2024": {
+      "variantes": 32371,
+      "primer_envio": {
+        "AMR": {
+          "OR": 0.682,
+          "IC95_analitico": [
+            0.511,
+            0.912
+          ],
+          "IC95_por_genes": [
+            0.518,
+            0.886
+          ],
+          "envios_grupo": 2459,
+          "envios_NFE": 2462,
+          "%VUS_grupo": 49.3,
+          "%VUS_NFE": 39.6
+        },
+        "AFR": {
+          "OR": 0.88,
+          "IC95_analitico": [
+            0.7,
+            1.106
+          ],
+          "IC95_por_genes": [
+            0.689,
+            1.088
+          ],
+          "envios_grupo": 14196,
+          "envios_NFE": 2462,
+          "%VUS_grupo": 57.0,
+          "%VUS_NFE": 39.6
+        },
+        "EAS": {
+          "OR": 0.967,
+          "IC95_analitico": [
+            0.766,
+            1.22
+          ],
+          "IC95_por_genes": [
+            0.755,
+            1.202
+          ],
+          "envios_grupo": 6624,
+          "envios_NFE": 2462,
+          "%VUS_grupo": 45.1,
+          "%VUS_NFE": 39.6
+        },
+        "SAS": {
+          "OR": 0.751,
+          "IC95_analitico": [
+            0.593,
+            0.953
+          ],
+          "IC95_por_genes": [
+            0.572,
+            0.935
+          ],
+          "envios_grupo": 6633,
+          "envios_NFE": 2462,
+          "%VUS_grupo": 41.1,
+          "%VUS_NFE": 39.6
+        }
+      },
+      "todos_los_envios_de_esas_variantes": {
+        "AMR": {
+          "OR": 0.732,
+          "IC95_analitico": [
+            0.565,
+            0.949
+          ],
+          "IC95_por_genes": [
+            0.553,
+            0.956
+          ],
+          "envios_grupo": 2727,
+          "envios_NFE": 2893,
+          "%VUS_grupo": 46.7,
+          "%VUS_NFE": 35.7
+        },
+        "AFR": {
+          "OR": 0.989,
+          "IC95_analitico": [
+            0.809,
+            1.208
+          ],
+          "IC95_por_genes": [
+            0.813,
+            1.21
+          ],
+          "envios_grupo": 16082,
+          "envios_NFE": 2893,
+          "%VUS_grupo": 53.4,
+          "%VUS_NFE": 35.7
+        },
+        "EAS": {
+          "OR": 1.115,
+          "IC95_analitico": [
+            0.909,
+            1.367
+          ],
+          "IC95_por_genes": [
+            0.899,
+            1.481
+          ],
+          "envios_grupo": 7481,
+          "envios_NFE": 2893,
+          "%VUS_grupo": 42.9,
+          "%VUS_NFE": 35.7
+        },
+        "SAS": {
+          "OR": 0.762,
+          "IC95_analitico": [
+            0.616,
+            0.942
+          ],
+          "IC95_por_genes": [
+            0.6,
+            0.954
+          ],
+          "envios_grupo": 7707,
+          "envios_NFE": 2893,
+          "%VUS_grupo": 37.8,
+          "%VUS_NFE": 35.7
+        }
+      },
+      "solo_variantes_con_un_envio": {
+        "AMR": {
+          "OR": 0.65,
+          "IC95_analitico": [
+            0.477,
+            0.886
+          ],
+          "IC95_por_genes": [
+            0.447,
+            0.872
+          ],
+          "envios_grupo": 2240,
+          "envios_NFE": 2106,
+          "%VUS_grupo": 52.5,
+          "%VUS_NFE": 44.0
+        },
+        "AFR": {
+          "OR": 0.781,
+          "IC95_analitico": [
+            0.609,
+            1.002
+          ],
+          "IC95_por_genes": [
+            0.597,
+            0.96
+          ],
+          "envios_grupo": 12632,
+          "envios_NFE": 2106,
+          "%VUS_grupo": 62.0,
+          "%VUS_NFE": 44.0
+        },
+        "EAS": {
+          "OR": 0.866,
+          "IC95_analitico": [
+            0.673,
+            1.115
+          ],
+          "IC95_por_genes": [
+            0.641,
+            1.149
+          ],
+          "envios_grupo": 5900,
+          "envios_NFE": 2106,
+          "%VUS_grupo": 47.8,
+          "%VUS_NFE": 44.0
+        },
+        "SAS": {
+          "OR": 0.701,
+          "IC95_analitico": [
+            0.543,
+            0.906
+          ],
+          "IC95_por_genes": [
+            0.524,
+            0.898
+          ],
+          "envios_grupo": 5762,
+          "envios_NFE": 2106,
+          "%VUS_grupo": 44.9,
+          "%VUS_NFE": 44.0
+        }
+      },
+      "primer_envio_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 0.878,
+          "IC95_analitico": [
+            0.348,
+            2.215
+          ],
+          "IC95_por_genes": [
+            0.249,
+            2.956
+          ],
+          "envios_grupo": 219,
+          "envios_NFE": 356,
+          "%VUS_grupo": 16.9,
+          "%VUS_NFE": 13.5
+        },
+        "AFR": {
+          "OR": 1.822,
+          "IC95_analitico": [
+            0.91,
+            3.65
+          ],
+          "IC95_por_genes": [
+            0.971,
+            4.12
+          ],
+          "envios_grupo": 1564,
+          "envios_NFE": 356,
+          "%VUS_grupo": 16.8,
+          "%VUS_NFE": 13.5
+        },
+        "EAS": {
+          "OR": 2.017,
+          "IC95_analitico": [
+            0.968,
+            4.201
+          ],
+          "IC95_por_genes": [
+            0.988,
+            4.11
+          ],
+          "envios_grupo": 724,
+          "envios_NFE": 356,
+          "%VUS_grupo": 23.1,
+          "%VUS_NFE": 13.5
+        },
+        "SAS": {
+          "OR": 1.132,
+          "IC95_analitico": [
+            0.537,
+            2.388
+          ],
+          "IC95_por_genes": [
+            0.58,
+            2.948
+          ],
+          "envios_grupo": 871,
+          "envios_NFE": 356,
+          "%VUS_grupo": 15.7,
+          "%VUS_NFE": 13.5
+        }
+      },
+      "primer_envio_a_ciegas_de_las_que_tienen_varios": {
+        "AMR": {
+          "OR": 0.77,
+          "IC95_analitico": [
+            0.291,
+            2.037
+          ],
+          "IC95_por_genes": [
+            0.152,
+            2.412
+          ],
+          "envios_grupo": 201,
+          "envios_NFE": 333,
+          "%VUS_grupo": 16.9,
+          "%VUS_NFE": 12.9
+        },
+        "AFR": {
+          "OR": 1.874,
+          "IC95_analitico": [
+            0.883,
+            3.978
+          ],
+          "IC95_por_genes": [
+            0.952,
+            3.511
+          ],
+          "envios_grupo": 1390,
+          "envios_NFE": 333,
+          "%VUS_grupo": 16.8,
+          "%VUS_NFE": 12.9
+        },
+        "EAS": {
+          "OR": 1.809,
+          "IC95_analitico": [
+            0.828,
+            3.953
+          ],
+          "IC95_por_genes": [
+            0.919,
+            3.644
+          ],
+          "envios_grupo": 627,
+          "envios_NFE": 333,
+          "%VUS_grupo": 23.9,
+          "%VUS_NFE": 12.9
+        },
+        "SAS": {
+          "OR": 0.987,
+          "IC95_analitico": [
+            0.448,
+            2.175
+          ],
+          "IC95_por_genes": [
+            0.411,
+            2.242
+          ],
+          "envios_grupo": 737,
+          "envios_NFE": 333,
+          "%VUS_grupo": 16.6,
+          "%VUS_NFE": 12.9
+        }
+      }
+    }
+  },
+  "variantes_que_entraron_hasta_2021__envios_posteriores": {
+    "creados_hasta_2021": {
+      "envios": 69292,
+      "AMR": {
+        "OR": 1.105,
+        "IC95_analitico": [
+          1.001,
+          1.219
+        ],
+        "IC95_por_genes": [
+          0.979,
+          1.266
+        ],
+        "envios_grupo": 4899,
+        "envios_NFE": 19852,
+        "%VUS_grupo": 26.6,
+        "%VUS_NFE": 21.7
+      },
+      "AFR": {
+        "OR": 1.427,
+        "IC95_analitico": [
+          1.336,
+          1.524
+        ],
+        "IC95_por_genes": [
+          1.283,
+          1.598
+        ],
+        "envios_grupo": 25053,
+        "envios_NFE": 19852,
+        "%VUS_grupo": 18.8,
+        "%VUS_NFE": 21.7
+      },
+      "EAS": {
+        "OR": 1.463,
+        "IC95_analitico": [
+          1.353,
+          1.581
+        ],
+        "IC95_por_genes": [
+          1.303,
+          1.647
+        ],
+        "envios_grupo": 9554,
+        "envios_NFE": 19852,
+        "%VUS_grupo": 27.2,
+        "%VUS_NFE": 21.7
+      },
+      "SAS": {
+        "OR": 1.256,
+        "IC95_analitico": [
+          1.161,
+          1.36
+        ],
+        "IC95_por_genes": [
+          1.124,
+          1.434
+        ],
+        "envios_grupo": 9934,
+        "envios_NFE": 19852,
+        "%VUS_grupo": 21.5,
+        "%VUS_NFE": 21.7
+      }
+    },
+    "creados_en_2022-2023": {
+      "envios": 35384,
+      "AMR": {
+        "OR": 0.882,
+        "IC95_analitico": [
+          0.759,
+          1.025
+        ],
+        "IC95_por_genes": [
+          0.745,
+          1.058
+        ],
+        "envios_grupo": 2652,
+        "envios_NFE": 7110,
+        "%VUS_grupo": 30.1,
+        "%VUS_NFE": 21.7
+      },
+      "AFR": {
+        "OR": 1.386,
+        "IC95_analitico": [
+          1.247,
+          1.54
+        ],
+        "IC95_por_genes": [
+          1.231,
+          1.561
+        ],
+        "envios_grupo": 13978,
+        "envios_NFE": 7110,
+        "%VUS_grupo": 24.0,
+        "%VUS_NFE": 21.7
+      },
+      "EAS": {
+        "OR": 1.385,
+        "IC95_analitico": [
+          1.227,
+          1.563
+        ],
+        "IC95_por_genes": [
+          1.19,
+          1.587
+        ],
+        "envios_grupo": 5423,
+        "envios_NFE": 7110,
+        "%VUS_grupo": 28.0,
+        "%VUS_NFE": 21.7
+      },
+      "SAS": {
+        "OR": 0.904,
+        "IC95_analitico": [
+          0.799,
+          1.024
+        ],
+        "IC95_por_genes": [
+          0.779,
+          1.022
+        ],
+        "envios_grupo": 6221,
+        "envios_NFE": 7110,
+        "%VUS_grupo": 21.5,
+        "%VUS_NFE": 21.7
+      }
+    },
+    "creados_desde_2024": {
+      "envios": 80004,
+      "AMR": {
+        "OR": 1.189,
+        "IC95_analitico": [
+          1.062,
+          1.33
+        ],
+        "IC95_por_genes": [
+          1.034,
+          1.351
+        ],
+        "envios_grupo": 6030,
+        "envios_NFE": 15036,
+        "%VUS_grupo": 17.0,
+        "%VUS_NFE": 12.4
+      },
+      "AFR": {
+        "OR": 1.497,
+        "IC95_analitico": [
+          1.382,
+          1.622
+        ],
+        "IC95_por_genes": [
+          1.333,
+          1.658
+        ],
+        "envios_grupo": 35868,
+        "envios_NFE": 15036,
+        "%VUS_grupo": 12.3,
+        "%VUS_NFE": 12.4
+      },
+      "EAS": {
+        "OR": 1.822,
+        "IC95_analitico": [
+          1.656,
+          2.004
+        ],
+        "IC95_por_genes": [
+          1.647,
+          2.068
+        ],
+        "envios_grupo": 11138,
+        "envios_NFE": 15036,
+        "%VUS_grupo": 18.7,
+        "%VUS_NFE": 12.4
+      },
+      "SAS": {
+        "OR": 1.124,
+        "IC95_analitico": [
+          1.019,
+          1.241
+        ],
+        "IC95_por_genes": [
+          0.991,
+          1.284
+        ],
+        "envios_grupo": 11932,
+        "envios_NFE": 15036,
+        "%VUS_grupo": 13.5,
+        "%VUS_NFE": 12.4
+      }
+    }
+  },
+  "evaluaciones_recientes_segun_la_entrada_de_la_variante": {
+    "envios_sin_anio_de_entrada": 197,
+    "evaluados_en_2021-2023": {
+      "envios": 60944,
+      "todas_las_variantes": {
+        "AMR": {
+          "OR": 1.03,
+          "IC95_analitico": [
+            0.918,
+            1.156
+          ],
+          "IC95_por_genes": [
+            0.896,
+            1.196
+          ],
+          "envios_grupo": 5157,
+          "envios_NFE": 10043,
+          "%VUS_grupo": 37.4,
+          "%VUS_NFE": 30.6
+        },
+        "AFR": {
+          "OR": 1.287,
+          "IC95_analitico": [
+            1.185,
+            1.397
+          ],
+          "IC95_por_genes": [
+            1.19,
+            1.398
+          ],
+          "envios_grupo": 24322,
+          "envios_NFE": 10043,
+          "%VUS_grupo": 29.1,
+          "%VUS_NFE": 30.6
+        },
+        "EAS": {
+          "OR": 1.451,
+          "IC95_analitico": [
+            1.321,
+            1.593
+          ],
+          "IC95_por_genes": [
+            1.306,
+            1.598
+          ],
+          "envios_grupo": 10659,
+          "envios_NFE": 10043,
+          "%VUS_grupo": 39.2,
+          "%VUS_NFE": 30.6
+        },
+        "SAS": {
+          "OR": 0.962,
+          "IC95_analitico": [
+            0.876,
+            1.058
+          ],
+          "IC95_por_genes": [
+            0.851,
+            1.063
+          ],
+          "envios_grupo": 10763,
+          "envios_NFE": 10043,
+          "%VUS_grupo": 31.9,
+          "%VUS_NFE": 30.6
+        }
+      },
+      "variante_que_entro_hasta_2018": {
+        "envios": 25474,
+        "AMR": {
+          "OR": 0.976,
+          "IC95_analitico": [
+            0.819,
+            1.163
+          ],
+          "IC95_por_genes": [
+            0.798,
+            1.165
+          ],
+          "envios_grupo": 2112,
+          "envios_NFE": 5274,
+          "%VUS_grupo": 25.9,
+          "%VUS_NFE": 27.7
+        },
+        "AFR": {
+          "OR": 1.329,
+          "IC95_analitico": [
+            1.18,
+            1.497
+          ],
+          "IC95_por_genes": [
+            1.156,
+            1.541
+          ],
+          "envios_grupo": 10560,
+          "envios_NFE": 5274,
+          "%VUS_grupo": 18.9,
+          "%VUS_NFE": 27.7
+        },
+        "EAS": {
+          "OR": 1.359,
+          "IC95_analitico": [
+            1.176,
+            1.571
+          ],
+          "IC95_por_genes": [
+            1.153,
+            1.619
+          ],
+          "envios_grupo": 3649,
+          "envios_NFE": 5274,
+          "%VUS_grupo": 26.9,
+          "%VUS_NFE": 27.7
+        },
+        "SAS": {
+          "OR": 1.026,
+          "IC95_analitico": [
+            0.889,
+            1.185
+          ],
+          "IC95_por_genes": [
+            0.859,
+            1.22
+          ],
+          "envios_grupo": 3879,
+          "envios_NFE": 5274,
+          "%VUS_grupo": 23.0,
+          "%VUS_NFE": 27.7
+        }
+      },
+      "variante_que_entro_en_2019-2021": {
+        "envios": 17490,
+        "AMR": {
+          "OR": 0.822,
+          "IC95_analitico": [
+            0.651,
+            1.036
+          ],
+          "IC95_por_genes": [
+            0.637,
+            1.021
+          ],
+          "envios_grupo": 1671,
+          "envios_NFE": 2401,
+          "%VUS_grupo": 44.7,
+          "%VUS_NFE": 44.9
+        },
+        "AFR": {
+          "OR": 1.0,
+          "IC95_analitico": [
+            0.845,
+            1.183
+          ],
+          "IC95_por_genes": [
+            0.843,
+            1.18
+          ],
+          "envios_grupo": 7476,
+          "envios_NFE": 2401,
+          "%VUS_grupo": 36.3,
+          "%VUS_NFE": 44.9
+        },
+        "EAS": {
+          "OR": 0.934,
+          "IC95_analitico": [
+            0.77,
+            1.132
+          ],
+          "IC95_por_genes": [
+            0.754,
+            1.159
+          ],
+          "envios_grupo": 3050,
+          "envios_NFE": 2401,
+          "%VUS_grupo": 38.6,
+          "%VUS_NFE": 44.9
+        },
+        "SAS": {
+          "OR": 0.67,
+          "IC95_analitico": [
+            0.547,
+            0.821
+          ],
+          "IC95_por_genes": [
+            0.523,
+            0.821
+          ],
+          "envios_grupo": 2892,
+          "envios_NFE": 2401,
+          "%VUS_grupo": 34.6,
+          "%VUS_NFE": 44.9
+        }
+      },
+      "variante_que_entro_en_2022-2023": {
+        "envios": 16602,
+        "AMR": {
+          "OR": 1.068,
+          "IC95_analitico": [
+            0.806,
+            1.416
+          ],
+          "IC95_por_genes": [
+            0.805,
+            1.421
+          ],
+          "envios_grupo": 1283,
+          "envios_NFE": 2221,
+          "%VUS_grupo": 48.2,
+          "%VUS_NFE": 22.7
+        },
+        "AFR": {
+          "OR": 1.071,
+          "IC95_analitico": [
+            0.866,
+            1.324
+          ],
+          "IC95_por_genes": [
+            0.85,
+            1.344
+          ],
+          "envios_grupo": 5757,
+          "envios_NFE": 2221,
+          "%VUS_grupo": 39.9,
+          "%VUS_NFE": 22.7
+        },
+        "EAS": {
+          "OR": 1.487,
+          "IC95_analitico": [
+            1.19,
+            1.858
+          ],
+          "IC95_por_genes": [
+            1.2,
+            1.813
+          ],
+          "envios_grupo": 3658,
+          "envios_NFE": 2221,
+          "%VUS_grupo": 52.9,
+          "%VUS_NFE": 22.7
+        },
+        "SAS": {
+          "OR": 0.935,
+          "IC95_analitico": [
+            0.748,
+            1.169
+          ],
+          "IC95_por_genes": [
+            0.749,
+            1.131
+          ],
+          "envios_grupo": 3683,
+          "envios_NFE": 2221,
+          "%VUS_grupo": 39.8,
+          "%VUS_NFE": 22.7
+        }
+      },
+      "variante_que_entro_desde_2024": {
+        "envios": 1378,
+        "AFR": {
+          "OR": 1.204,
+          "IC95_analitico": [
+            0.383,
+            3.783
+          ],
+          "IC95_por_genes": [
+            0.326,
+            3.352
+          ],
+          "envios_grupo": 529,
+          "envios_NFE": 147,
+          "%VUS_grupo": 14.7,
+          "%VUS_NFE": 24.5
+        },
+        "EAS": {
+          "OR": 0.902,
+          "IC95_analitico": [
+            0.303,
+            2.685
+          ],
+          "IC95_por_genes": [
+            0.219,
+            3.502
+          ],
+          "envios_grupo": 302,
+          "envios_NFE": 147,
+          "%VUS_grupo": 29.8,
+          "%VUS_NFE": 24.5
+        },
+        "SAS": {
+          "OR": 3.507,
+          "IC95_analitico": [
+            0.788,
+            15.613
+          ],
+          "IC95_por_genes": [
+            0.549,
+            17.418
+          ],
+          "envios_grupo": 309,
+          "envios_NFE": 147,
+          "%VUS_grupo": 22.7,
+          "%VUS_NFE": 24.5
+        }
+      }
+    },
+    "evaluados_desde_2024": {
+      "envios": 148954,
+      "todas_las_variantes": {
+        "AMR": {
+          "OR": 0.946,
+          "IC95_analitico": [
+            0.866,
+            1.033
+          ],
+          "IC95_por_genes": [
+            0.84,
+            1.061
+          ],
+          "envios_grupo": 11288,
+          "envios_NFE": 23340,
+          "%VUS_grupo": 25.2,
+          "%VUS_NFE": 14.9
+        },
+        "AFR": {
+          "OR": 1.383,
+          "IC95_analitico": [
+            1.296,
+            1.476
+          ],
+          "IC95_por_genes": [
+            1.279,
+            1.507
+          ],
+          "envios_grupo": 63113,
+          "envios_NFE": 23340,
+          "%VUS_grupo": 24.5,
+          "%VUS_NFE": 14.9
+        },
+        "EAS": {
+          "OR": 1.553,
+          "IC95_analitico": [
+            1.444,
+            1.669
+          ],
+          "IC95_por_genes": [
+            1.412,
+            1.682
+          ],
+          "envios_grupo": 24354,
+          "envios_NFE": 23340,
+          "%VUS_grupo": 24.3,
+          "%VUS_NFE": 14.9
+        },
+        "SAS": {
+          "OR": 0.952,
+          "IC95_analitico": [
+            0.883,
+            1.027
+          ],
+          "IC95_por_genes": [
+            0.848,
+            1.058
+          ],
+          "envios_grupo": 26859,
+          "envios_NFE": 23340,
+          "%VUS_grupo": 19.1,
+          "%VUS_NFE": 14.9
+        }
+      },
+      "variante_que_entro_hasta_2018": {
+        "envios": 59910,
+        "AMR": {
+          "OR": 1.009,
+          "IC95_analitico": [
+            0.889,
+            1.145
+          ],
+          "IC95_por_genes": [
+            0.865,
+            1.182
+          ],
+          "envios_grupo": 4579,
+          "envios_NFE": 13859,
+          "%VUS_grupo": 16.8,
+          "%VUS_NFE": 12.2
+        },
+        "AFR": {
+          "OR": 1.299,
+          "IC95_analitico": [
+            1.187,
+            1.421
+          ],
+          "IC95_por_genes": [
+            1.133,
+            1.471
+          ],
+          "envios_grupo": 24415,
+          "envios_NFE": 13859,
+          "%VUS_grupo": 12.2,
+          "%VUS_NFE": 12.2
+        },
+        "EAS": {
+          "OR": 1.529,
+          "IC95_analitico": [
+            1.371,
+            1.705
+          ],
+          "IC95_por_genes": [
+            1.336,
+            1.746
+          ],
+          "envios_grupo": 8125,
+          "envios_NFE": 13859,
+          "%VUS_grupo": 15.0,
+          "%VUS_NFE": 12.2
+        },
+        "SAS": {
+          "OR": 0.922,
+          "IC95_analitico": [
+            0.823,
+            1.033
+          ],
+          "IC95_por_genes": [
+            0.802,
+            1.065
+          ],
+          "envios_grupo": 8932,
+          "envios_NFE": 13859,
+          "%VUS_grupo": 10.2,
+          "%VUS_NFE": 12.2
+        }
+      },
+      "variante_que_entro_en_2019-2021": {
+        "envios": 36784,
+        "AMR": {
+          "OR": 0.96,
+          "IC95_analitico": [
+            0.784,
+            1.175
+          ],
+          "IC95_por_genes": [
+            0.734,
+            1.236
+          ],
+          "envios_grupo": 2819,
+          "envios_NFE": 4799,
+          "%VUS_grupo": 16.8,
+          "%VUS_NFE": 9.7
+        },
+        "AFR": {
+          "OR": 1.516,
+          "IC95_analitico": [
+            1.299,
+            1.768
+          ],
+          "IC95_por_genes": [
+            1.254,
+            1.869
+          ],
+          "envios_grupo": 16401,
+          "envios_NFE": 4799,
+          "%VUS_grupo": 14.8,
+          "%VUS_NFE": 9.7
+        },
+        "EAS": {
+          "OR": 1.637,
+          "IC95_analitico": [
+            1.391,
+            1.926
+          ],
+          "IC95_por_genes": [
+            1.322,
+            1.976
+          ],
+          "envios_grupo": 6179,
+          "envios_NFE": 4799,
+          "%VUS_grupo": 15.7,
+          "%VUS_NFE": 9.7
+        },
+        "SAS": {
+          "OR": 1.056,
+          "IC95_analitico": [
+            0.885,
+            1.259
+          ],
+          "IC95_por_genes": [
+            0.836,
+            1.271
+          ],
+          "envios_grupo": 6586,
+          "envios_NFE": 4799,
+          "%VUS_grupo": 11.8,
+          "%VUS_NFE": 9.7
+        }
+      },
+      "variante_que_entro_en_2022-2023": {
+        "envios": 17770,
+        "AMR": {
+          "OR": 0.591,
+          "IC95_analitico": [
+            0.453,
+            0.773
+          ],
+          "IC95_por_genes": [
+            0.439,
+            0.76
+          ],
+          "envios_grupo": 1316,
+          "envios_NFE": 2012,
+          "%VUS_grupo": 25.8,
+          "%VUS_NFE": 16.7
+        },
+        "AFR": {
+          "OR": 1.078,
+          "IC95_analitico": [
+            0.889,
+            1.307
+          ],
+          "IC95_por_genes": [
+            0.861,
+            1.326
+          ],
+          "envios_grupo": 7275,
+          "envios_NFE": 2012,
+          "%VUS_grupo": 21.3,
+          "%VUS_NFE": 16.7
+        },
+        "EAS": {
+          "OR": 0.983,
+          "IC95_analitico": [
+            0.804,
+            1.201
+          ],
+          "IC95_por_genes": [
+            0.801,
+            1.213
+          ],
+          "envios_grupo": 3028,
+          "envios_NFE": 2012,
+          "%VUS_grupo": 20.4,
+          "%VUS_NFE": 16.7
+        },
+        "SAS": {
+          "OR": 0.63,
+          "IC95_analitico": [
+            0.508,
+            0.781
+          ],
+          "IC95_por_genes": [
+            0.518,
+            0.809
+          ],
+          "envios_grupo": 4139,
+          "envios_NFE": 2012,
+          "%VUS_grupo": 14.7,
+          "%VUS_NFE": 16.7
+        }
+      },
+      "variante_que_entro_desde_2024": {
+        "envios": 34490,
+        "AMR": {
+          "OR": 0.703,
+          "IC95_analitico": [
+            0.537,
+            0.921
+          ],
+          "IC95_por_genes": [
+            0.513,
+            0.911
+          ],
+          "envios_grupo": 2574,
+          "envios_NFE": 2670,
+          "%VUS_grupo": 48.8,
+          "%VUS_NFE": 37.2
+        },
+        "AFR": {
+          "OR": 0.965,
+          "IC95_analitico": [
+            0.784,
+            1.188
+          ],
+          "IC95_por_genes": [
+            0.793,
+            1.201
+          ],
+          "envios_grupo": 15022,
+          "envios_NFE": 2670,
+          "%VUS_grupo": 56.7,
+          "%VUS_NFE": 37.2
+        },
+        "EAS": {
+          "OR": 1.069,
+          "IC95_analitico": [
+            0.865,
+            1.322
+          ],
+          "IC95_por_genes": [
+            0.82,
+            1.264
+          ],
+          "envios_grupo": 7022,
+          "envios_NFE": 2670,
+          "%VUS_grupo": 44.4,
+          "%VUS_NFE": 37.2
+        },
+        "SAS": {
+          "OR": 0.717,
+          "IC95_analitico": [
+            0.576,
+            0.892
+          ],
+          "IC95_por_genes": [
+            0.544,
+            0.897
+          ],
+          "envios_grupo": 7202,
+          "envios_NFE": 2670,
+          "%VUS_grupo": 39.3,
+          "%VUS_NFE": 37.2
+        }
+      }
+    }
+  }
+}

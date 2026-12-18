@@ -1,0 +1,96 @@
+{
+  "fecha": "2026-12-02",
+  "fuente": "NCBI E-utilities, efetch db=clinvar rettype=vcv",
+  "fecha_de_corte_de_los_datos_locales": "2026-11-01",
+  "semilla": 20261202,
+  "variantes_en_la_muestra": 150,
+  "recuentos": {
+    "registros_comparados": 150,
+    "posicion_y_alelos_iguales": 150,
+    "gen_coincide": 150,
+    "clase_agregada_igual": 150,
+    "consecuencia_compatible": 149,
+    "envios_locales": 474,
+    "envios_en_la_API_anteriores_al_corte": 486,
+    "envios_en_la_API_posteriores_al_corte": 0,
+    "variantes_con_envios_identicos": 145,
+    "variantes_con_diferencias_sin_explicar": 4,
+    "envios_que_difieren": 12,
+    "variantes_con_diferencias_y_registro_modificado_tras_el_corte": 1
+  },
+  "ejemplos_de_diferencias": [
+    {
+      "id": "1564825",
+      "campo": "envios",
+      "solo_en_API": [
+        [
+          "Dr. Peter K. Rogan Lab, Western University",
+          "otra"
+        ]
+      ],
+      "solo_en_local": [],
+      "actualizado": "2026-09-27",
+      "envios_modificados_tras_el_corte": 0
+    },
+    {
+      "id": "343472",
+      "campo": "envios",
+      "solo_en_API": [
+        [
+          "Dr. Peter K. Rogan Lab, Western University",
+          "otra"
+        ]
+      ],
+      "solo_en_local": [],
+      "actualizado": "2026-11-07",
+      "envios_modificados_tras_el_corte": 1
+    },
+    {
+      "id": "2654243",
+      "campo": "consecuencia",
+      "local": "LoF",
+      "api": [
+        "stop lost"
+      ]
+    },
+    {
+      "id": "3056494",
+      "campo": "envios",
+      "solo_en_API": [
+        [
+          "Dr. Peter K. Rogan Lab, Western University",
+          "otra"
+        ]
+      ],
+      "solo_en_local": [],
+      "actualizado": "2025-11-02",
+      "envios_modificados_tras_el_corte": 0
+    },
+    {
+      "id": "2516025",
+      "campo": "envios",
+      "solo_en_API": [
+        [
+          "Dr. Peter K. Rogan Lab, Western University",
+          "otra"
+        ]
+      ],
+      "solo_en_local": [],
+      "actualizado": "2025-11-02",
+      "envios_modificados_tras_el_corte": 0
+    },
+    {
+      "id": "784209",
+      "campo": "envios",
+      "solo_en_API": [
+        [
+          "Dr. Peter K. Rogan Lab, Western University",
+          "otra"
+        ]
+      ],
+      "solo_en_local": [],
+      "actualizado": "2026-09-13",
+      "envios_modificados_tras_el_corte": 0
+    }
+  ]
+}

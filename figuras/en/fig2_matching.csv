@@ -1,0 +1,13 @@
+﻿figure,panel,row,series,OR,CI95_lower,CI95_upper,%_group_submissions_with_NFE_match,effective_sample_size_of_group,source
+2,,AMR,Laboratory × consequence × AF sub-band,1.07,0.99,1.15,,,results/genoma_envios_laboratorio_max8.json
+2,,AFR,Laboratory × consequence × AF sub-band,1.47,1.38,1.57,,,results/genoma_envios_laboratorio_max8.json
+2,,EAS,Laboratory × consequence × AF sub-band,1.67,1.57,1.78,,,results/genoma_envios_laboratorio_max8.json
+2,,SAS,Laboratory × consequence × AF sub-band,1.17,1.09,1.24,,,results/genoma_envios_laboratorio_max8.json
+2,,AMR,+ fine AF and observed homozygotes (exact matching),0.8808,0.7798,0.9679,73.1855,,results/precision_completa/verificacion_emparejamiento.json
+2,,AFR,+ fine AF and observed homozygotes (exact matching),1.2124,1.0953,1.3525,41.4522,,results/precision_completa/verificacion_emparejamiento.json
+2,,EAS,+ fine AF and observed homozygotes (exact matching),1.0296,0.9032,1.1436,50.9884,,results/precision_completa/verificacion_emparejamiento.json
+2,,SAS,+ fine AF and observed homozygotes (exact matching),1.0183,0.9465,1.0853,68.2414,,results/precision_completa/verificacion_emparejamiento.json
+2,,AMR,+ observed homozygotes (overlap weighting),0.9587,0.8843,1.04,,14211.0883,results/precision_completa/verificacion_emparejamiento.json
+2,,AFR,+ observed homozygotes (overlap weighting),1.1451,1.0499,1.238,,20953.1686,results/precision_completa/verificacion_emparejamiento.json
+2,,EAS,+ observed homozygotes (overlap weighting),1.0302,0.9429,1.122,,15847.289,results/precision_completa/verificacion_emparejamiento.json
+2,,SAS,+ observed homozygotes (overlap weighting),1.0237,0.9634,1.0876,,33756.2229,results/precision_completa/verificacion_emparejamiento.json

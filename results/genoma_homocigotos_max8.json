@@ -1,0 +1,351 @@
+{
+  "banda": "AF máxima 0,1-1 %",
+  "definicion": "máximo entre 8 grupos",
+  "bootstrap_por_gen": 500,
+  "n_envios": 320157,
+  "coherencia_del_dato": {
+    "variantes_en_banda": 111693,
+    "envios_sin_dato": 0,
+    "suma_por_grupo_mayor_que_total": 0,
+    "dos_por_homocigotos_mayor_que_alelos": 0,
+    "variantes_sin_recuento_de_alelos": 0
+  },
+  "por_grupo": {
+    "afr": {
+      "envios": 131928,
+      "homocigotos_mediana": 0.0,
+      "homocigotos_media": 0.86,
+      "reparto_por_tramo": {
+        "0": 0.585,
+        "1-2": 0.331,
+        "3-9": 0.08,
+        ">=10": 0.004
+      },
+      "frac_vus_por_tramo": {
+        "0": 0.2877,
+        "1-2": 0.1667,
+        "3-9": 0.1095,
+        ">=10": 0.1519
+      },
+      "fraccion_con_homocigotos_en_el_propio_grupo": 0.347
+    },
+    "amr": {
+      "envios": 24028,
+      "homocigotos_mediana": 0.0,
+      "homocigotos_media": 1.88,
+      "reparto_por_tramo": {
+        "0": 0.504,
+        "1-2": 0.329,
+        "3-9": 0.137,
+        ">=10": 0.03
+      },
+      "frac_vus_por_tramo": {
+        "0": 0.3459,
+        "1-2": 0.2575,
+        "3-9": 0.1683,
+        ">=10": 0.107
+      },
+      "fraccion_con_homocigotos_en_el_propio_grupo": 0.353
+    },
+    "eas": {
+      "envios": 51498,
+      "homocigotos_mediana": 0.0,
+      "homocigotos_media": 1.08,
+      "reparto_por_tramo": {
+        "0": 0.536,
+        "1-2": 0.341,
+        "3-9": 0.117,
+        ">=10": 0.006
+      },
+      "frac_vus_por_tramo": {
+        "0": 0.3611,
+        "1-2": 0.263,
+        "3-9": 0.1596,
+        ">=10": 0.1277
+      },
+      "fraccion_con_homocigotos_en_el_propio_grupo": 0.383
+    },
+    "nfe": {
+      "envios": 58661,
+      "homocigotos_mediana": 6.0,
+      "homocigotos_media": 13.33,
+      "reparto_por_tramo": {
+        "0": 0.067,
+        "1-2": 0.208,
+        "3-9": 0.336,
+        ">=10": 0.389
+      },
+      "frac_vus_por_tramo": {
+        "0": 0.395,
+        "1-2": 0.3485,
+        "3-9": 0.236,
+        ">=10": 0.0811
+      },
+      "fraccion_con_homocigotos_en_el_propio_grupo": 0.917
+    },
+    "sas": {
+      "envios": 54042,
+      "homocigotos_mediana": 3.0,
+      "homocigotos_media": 4.61,
+      "reparto_por_tramo": {
+        "0": 0.124,
+        "1-2": 0.34,
+        "3-9": 0.414,
+        ">=10": 0.122
+      },
+      "frac_vus_por_tramo": {
+        "0": 0.3982,
+        "1-2": 0.3245,
+        "3-9": 0.1668,
+        ">=10": 0.067
+      },
+      "fraccion_con_homocigotos_en_el_propio_grupo": 0.862
+    }
+  },
+  "entre_grupos": {
+    "AMR_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.07,
+        "IC95": [
+          0.99,
+          1.15
+        ],
+        "estratos_informativos": 463,
+        "envios_en_estratos": 66234
+      },
+      "mas_homocigotos_4_tramos": {
+        "OR": 0.83,
+        "IC95": [
+          0.75,
+          0.93
+        ],
+        "estratos_informativos": 631,
+        "envios_en_estratos": 57408
+      },
+      "mas_homocigotos_7_tramos": {
+        "OR": 0.82,
+        "IC95": [
+          0.74,
+          0.91
+        ],
+        "estratos_informativos": 774,
+        "envios_en_estratos": 53011
+      },
+      "mas_decada_de_alelos": {
+        "OR": 0.92,
+        "IC95": [
+          0.76,
+          1.08
+        ],
+        "estratos_informativos": 342,
+        "envios_en_estratos": 47199
+      },
+      "mas_decada_de_alelos_y_homocigotos_4_tramos": {
+        "OR": 0.81,
+        "IC95": [
+          0.68,
+          0.97
+        ],
+        "estratos_informativos": 497,
+        "envios_en_estratos": 42135
+      }
+    },
+    "AFR_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.47,
+        "IC95": [
+          1.39,
+          1.58
+        ],
+        "estratos_informativos": 679,
+        "envios_en_estratos": 164188
+      },
+      "mas_homocigotos_4_tramos": {
+        "OR": 1.09,
+        "IC95": [
+          1.0,
+          1.21
+        ],
+        "estratos_informativos": 635,
+        "envios_en_estratos": 107282
+      },
+      "mas_homocigotos_7_tramos": {
+        "OR": 1.08,
+        "IC95": [
+          0.99,
+          1.21
+        ],
+        "estratos_informativos": 738,
+        "envios_en_estratos": 98944
+      },
+      "mas_decada_de_alelos": {
+        "OR": 0.87,
+        "IC95": [
+          0.6,
+          1.23
+        ],
+        "estratos_informativos": 194,
+        "envios_en_estratos": 39490
+      },
+      "mas_decada_de_alelos_y_homocigotos_4_tramos": {
+        "OR": 0.49,
+        "IC95": [
+          0.31,
+          0.77
+        ],
+        "estratos_informativos": 191,
+        "envios_en_estratos": 24943
+      }
+    },
+    "EAS_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.67,
+        "IC95": [
+          1.57,
+          1.78
+        ],
+        "estratos_informativos": 580,
+        "envios_en_estratos": 98634
+      },
+      "mas_homocigotos_4_tramos": {
+        "OR": 0.98,
+        "IC95": [
+          0.88,
+          1.08
+        ],
+        "estratos_informativos": 608,
+        "envios_en_estratos": 71135
+      },
+      "mas_homocigotos_7_tramos": {
+        "OR": 0.95,
+        "IC95": [
+          0.84,
+          1.06
+        ],
+        "estratos_informativos": 708,
+        "envios_en_estratos": 63226
+      },
+      "mas_decada_de_alelos": {
+        "OR": 1.12,
+        "IC95": [
+          0.79,
+          1.78
+        ],
+        "estratos_informativos": 167,
+        "envios_en_estratos": 36461
+      },
+      "mas_decada_de_alelos_y_homocigotos_4_tramos": {
+        "OR": 0.58,
+        "IC95": [
+          0.37,
+          0.96
+        ],
+        "estratos_informativos": 172,
+        "envios_en_estratos": 23642
+      }
+    },
+    "SAS_vs_NFE": {
+      "laboratorio_x_cons_x_subbanda": {
+        "OR": 1.17,
+        "IC95": [
+          1.1,
+          1.25
+        ],
+        "estratos_informativos": 583,
+        "envios_en_estratos": 93815
+      },
+      "mas_homocigotos_4_tramos": {
+        "OR": 1.01,
+        "IC95": [
+          0.95,
+          1.08
+        ],
+        "estratos_informativos": 827,
+        "envios_en_estratos": 82649
+      },
+      "mas_homocigotos_7_tramos": {
+        "OR": 0.99,
+        "IC95": [
+          0.92,
+          1.06
+        ],
+        "estratos_informativos": 1045,
+        "envios_en_estratos": 76907
+      },
+      "mas_decada_de_alelos": {
+        "OR": 0.96,
+        "IC95": [
+          0.81,
+          1.12
+        ],
+        "estratos_informativos": 361,
+        "envios_en_estratos": 56118
+      },
+      "mas_decada_de_alelos_y_homocigotos_4_tramos": {
+        "OR": 0.87,
+        "IC95": [
+          0.73,
+          1.04
+        ],
+        "estratos_informativos": 499,
+        "envios_en_estratos": 47612
+      }
+    }
+  },
+  "dentro_de_grupo_sin_vs_con_homocigotos": {
+    "nfe": {
+      "OR": 1.3,
+      "IC95": [
+        1.09,
+        1.58
+      ],
+      "estratos_informativos": 265,
+      "envios_en_estratos": 25863
+    },
+    "afr": {
+      "OR": 1.08,
+      "IC95": [
+        1.01,
+        1.17
+      ],
+      "estratos_informativos": 939,
+      "envios_en_estratos": 100474
+    },
+    "amr": {
+      "OR": 1.32,
+      "IC95": [
+        1.13,
+        1.49
+      ],
+      "estratos_informativos": 430,
+      "envios_en_estratos": 13487
+    },
+    "eas": {
+      "OR": 1.11,
+      "IC95": [
+        1.02,
+        1.21
+      ],
+      "estratos_informativos": 652,
+      "envios_en_estratos": 39822
+    },
+    "sas": {
+      "OR": 1.39,
+      "IC95": [
+        1.22,
+        1.58
+      ],
+      "estratos_informativos": 385,
+      "envios_en_estratos": 29465
+    },
+    "todos_estratificando_por_grupo": {
+      "OR": 1.17,
+      "IC95": [
+        1.11,
+        1.22
+      ],
+      "estratos_informativos": 2671,
+      "envios_en_estratos": 209111
+    }
+  }
+}

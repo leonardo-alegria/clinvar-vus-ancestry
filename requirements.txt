@@ -1,0 +1,11 @@
+# Versions used for the preprint (Python 3.10.9)
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+pyarrow==25.0.1
+requests==2.32.5
+matplotlib==3.10.9
+# Only for building the manuscript PDF (docs/en/generar_pdf.py), which also needs Microsoft Edge installed
+markdown==3.10.3
+playwright==1.44.0

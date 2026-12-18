@@ -1,0 +1,32 @@
+﻿figure,panel,row,series,%_submissions_with_any_homozygote,OR,CI95_lower,CI95_upper,%_group_submissions_in_cells_with_NFE,group_submissions,source
+3,a,NFE,gnomAD v2.1.1 (2018–2019),52.4812,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,NFE,gnomAD v2.1.1 + v3.1 (2020),64.3289,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,NFE,gnomAD v4.1 (later; v4 Nov. 2023),93.3499,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,SAS,gnomAD v2.1.1 (2018–2019),56.9557,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,SAS,gnomAD v2.1.1 + v3.1 (2020),61.0858,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,SAS,gnomAD v4.1 (later; v4 Nov. 2023),87.58,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AMR,gnomAD v2.1.1 (2018–2019),34.8344,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AMR,gnomAD v2.1.1 + v3.1 (2020),41.976,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AMR,gnomAD v4.1 (later; v4 Nov. 2023),49.6171,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,EAS,gnomAD v2.1.1 (2018–2019),21.4008,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,EAS,gnomAD v2.1.1 + v3.1 (2020),26.3777,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,EAS,gnomAD v4.1 (later; v4 Nov. 2023),46.3979,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AFR,gnomAD v2.1.1 (2018–2019),19.4182,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AFR,gnomAD v2.1.1 + v3.1 (2020),40.4766,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,a,AFR,gnomAD v4.1 (later; v4 Nov. 2023),41.4825,,,,,,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AMR,No homozygote count,,1.0758,0.9852,1.1966,98.1276,11429.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AFR,No homozygote count,,1.3663,1.2857,1.4685,98.264,59967.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,EAS,No homozygote count,,1.6207,1.4972,1.7219,97.3678,25302.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,SAS,No homozygote count,,1.1863,1.1118,1.2865,98.0518,24176.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AMR,gnomAD v2.1.1 (2018–2019),,1.0444,0.95,1.1492,96.6576,11429.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AFR,gnomAD v2.1.1 (2018–2019),,1.1121,1.0356,1.1904,95.8794,59967.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,EAS,gnomAD v2.1.1 (2018–2019),,1.2496,1.138,1.3313,94.7277,25302.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,SAS,gnomAD v2.1.1 (2018–2019),,1.2395,1.146,1.333,96.207,24176.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AMR,gnomAD v2.1.1 + v3.1 (2020),,0.984,0.9,1.0899,95.5377,11429.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AFR,gnomAD v2.1.1 + v3.1 (2020),,1.1242,1.0458,1.1984,94.2702,59967.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,EAS,gnomAD v2.1.1 + v3.1 (2020),,1.1195,1.0342,1.195,92.8938,25302.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,SAS,gnomAD v2.1.1 + v3.1 (2020),,1.1469,1.0665,1.237,95.6568,24176.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AMR,gnomAD v4.1 (later; v4 Nov. 2023),,0.8419,0.7471,0.9831,78.957,11429.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,AFR,gnomAD v4.1 (later; v4 Nov. 2023),,1.0414,0.9304,1.1501,50.898,59967.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,EAS,gnomAD v4.1 (later; v4 Nov. 2023),,0.9623,0.8397,1.0705,59.521,25302.0,results/precision_completa/verificacion_gnomad_v2.json
+3,b,SAS,gnomAD v4.1 (later; v4 Nov. 2023),,1.0177,0.9522,1.1073,84.8941,24176.0,results/precision_completa/verificacion_gnomad_v2.json

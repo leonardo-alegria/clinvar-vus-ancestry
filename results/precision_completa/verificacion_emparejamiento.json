@@ -1,0 +1,1527 @@
+{
+  "nota": "Banda de AF máxima de 0,1-1 %, definición corregida. DEM = diferencia estandarizada de medias (grupo menos NFE); por debajo de 0,1 en valor absoluto se considera equilibrado.",
+  "envios": 320157,
+  "AN_del_propio_grupo_cuantiles_5_50_95": {
+    "afr": [
+      31366.0,
+      33468.0,
+      33480.0
+    ],
+    "amr": [
+      35700.0,
+      44712.0,
+      44724.0
+    ],
+    "eas": [
+      35738.0,
+      39690.0,
+      39700.0
+    ],
+    "nfe": [
+      1072364.0,
+      1111790.0,
+      1112010.0
+    ],
+    "sas": [
+      79180.0,
+      86240.0,
+      86258.0
+    ]
+  },
+  "AMR": {
+    "envios_grupo": 24028,
+    "envios_NFE": 58661,
+    "DEM_antes": {
+      "log10 de la AF máxima": -0.49781967361146945,
+      "log(1 + homocigotos)": -1.523225385470762,
+      "sin homocigotos": 1.1071354483980353,
+      "log10 del número de alelos": -2.571893959188014,
+      "log10 de la AF global": -2.571770105040797,
+      "log10 del AN del propio grupo": -46.66730033891557,
+      "log del número de envíos de la variante": -0.5911856850449244,
+      "año de evaluación": 0.14583098288170954,
+      "es missense": 0.06795645311451642
+    },
+    "emparejamiento_exacto": {
+      "sub-banda habitual (4 tramos por década)": {
+        "OR_Mantel-Haenszel": 1.0689838656912645,
+        "IC95_analitico": [
+          1.0170172929335841,
+          1.1236057764682126
+        ],
+        "IC95_por_genes": [
+          0.9852227130652794,
+          1.1483735480823638
+        ],
+        "casillas_con_los_dos_grupos": 768,
+        "soporte_comun_%_de_los_envios_del_grupo": 99.21341767937406,
+        "soporte_comun_%_de_los_envios_NFE": 96.31612144354852,
+        "tamano_efectivo_NFE": 36799.837826385716,
+        "%VUS_grupo_emparejado": 28.31914090356139,
+        "%VUS_NFE_emparejado": 27.865342060372672,
+        "OR_de_las_tasas_emparejadas": 1.0227193448778102,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9646422373987835,
+          1.0756752457364553
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.024242276669697166,
+          "log(1 + homocigotos)": -1.0423963106433896,
+          "sin homocigotos": 1.0111314670106637,
+          "log10 del número de alelos": -2.2870532204318943,
+          "log10 de la AF global": -2.28656566198732,
+          "log10 del AN del propio grupo": -46.67657387319065,
+          "log del número de envíos de la variante": -0.41427668117842675,
+          "año de evaluación": 0.05291885259523782,
+          "es missense": 0.0
+        }
+      },
+      "AF máxima en 16 tramos por década": {
+        "OR_Mantel-Haenszel": 1.0429234932093039,
+        "IC95_analitico": [
+          0.9911695187596655,
+          1.0973798044647447
+        ],
+        "IC95_por_genes": [
+          0.9604732745787565,
+          1.121279505785337
+        ],
+        "casillas_con_los_dos_grupos": 1738,
+        "soporte_comun_%_de_los_envios_del_grupo": 98.2395538538372,
+        "soporte_comun_%_de_los_envios_NFE": 91.52759073319582,
+        "tamano_efectivo_NFE": 33709.5989358477,
+        "%VUS_grupo_emparejado": 28.176233848760855,
+        "%VUS_NFE_emparejado": 27.998494781845086,
+        "OR_de_las_tasas_emparejadas": 1.0088385299489675,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9523273751003962,
+          1.069072584056625
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.0016128133603820064,
+          "log(1 + homocigotos)": -1.0213472189811659,
+          "sin homocigotos": 1.0047850825546805,
+          "log10 del número de alelos": -2.2751272396103115,
+          "log10 de la AF global": -2.2745460410142884,
+          "log10 del AN del propio grupo": -46.67869858566474,
+          "log del número de envíos de la variante": -0.4105247550530314,
+          "año de evaluación": 0.04922661569292549,
+          "es missense": 0.0
+        }
+      },
+      "sub-banda + homocigotos en 4 tramos (fila del informe)": {
+        "OR_Mantel-Haenszel": 0.8283960373311885,
+        "IC95_analitico": [
+          0.778008411555315,
+          0.8820470119264584
+        ],
+        "IC95_por_genes": [
+          0.7393603280761178,
+          0.9212117835544331
+        ],
+        "casillas_con_los_dos_grupos": 1044,
+        "soporte_comun_%_de_los_envios_del_grupo": 86.18278674879308,
+        "soporte_comun_%_de_los_envios_NFE": 89.83992772029117,
+        "tamano_efectivo_NFE": 4019.8330331816733,
+        "%VUS_grupo_emparejado": 29.954606915201854,
+        "%VUS_NFE_emparejado": 32.766987089699384,
+        "OR_de_las_tasas_emparejadas": 0.8774656247288566,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.7889763008198858,
+          0.9714734694775559
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.09161599021056968,
+          "log(1 + homocigotos)": -0.07697025616575895,
+          "sin homocigotos": 2.8106293571358434e-16,
+          "log10 del número de alelos": -2.1235048721958805,
+          "log10 de la AF global": -2.1252645927533083,
+          "log10 del AN del propio grupo": -46.64290475592175,
+          "log del número de envíos de la variante": -0.3819393584519763,
+          "año de evaluación": 0.019348625439383663,
+          "es missense": 2.2365032594398334e-16
+        }
+      },
+      "AF fina + homocigotos en 12 clases": {
+        "OR_Mantel-Haenszel": 0.8808059559013091,
+        "IC95_analitico": [
+          0.8224176394114494,
+          0.9433396060259869
+        ],
+        "IC95_por_genes": [
+          0.7797617077106364,
+          0.9678676366107345
+        ],
+        "casillas_con_los_dos_grupos": 2631,
+        "soporte_comun_%_de_los_envios_del_grupo": 73.18545030797404,
+        "soporte_comun_%_de_los_envios_NFE": 59.813163771500655,
+        "tamano_efectivo_NFE": 4604.534304126562,
+        "%VUS_grupo_emparejado": 32.340062553312485,
+        "%VUS_NFE_emparejado": 34.406118341744715,
+        "OR_de_las_tasas_emparejadas": 0.9112486896944613,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.8160123195686039,
+          1.012377981265357
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.007581173253279621,
+          "log(1 + homocigotos)": -0.0014673638396422702,
+          "sin homocigotos": -2.8106293571358434e-16,
+          "log10 del número de alelos": -2.1309404910679883,
+          "log10 de la AF global": -2.1319116098210285,
+          "log10 del AN del propio grupo": -46.65700866384038,
+          "log del número de envíos de la variante": -0.3920752071847132,
+          "año de evaluación": 0.0328675116773139,
+          "es missense": -2.2365032594398334e-16
+        }
+      },
+      "AF fina + alelos en cuartos de década": {
+        "OR_Mantel-Haenszel": 0.9976912028492787,
+        "IC95_analitico": [
+          0.8742251395776287,
+          1.138594271864282
+        ],
+        "IC95_por_genes": [
+          0.788418879796735,
+          1.2726228771457626
+        ],
+        "casillas_con_los_dos_grupos": 903,
+        "soporte_comun_%_de_los_envios_del_grupo": 12.07757616114533,
+        "soporte_comun_%_de_los_envios_NFE": 69.34419801912685,
+        "tamano_efectivo_NFE": 1894.734191398423,
+        "%VUS_grupo_emparejado": 24.74155754651964,
+        "%VUS_NFE_emparejado": 25.60504587076517,
+        "OR_de_las_tasas_emparejadas": 0.9551899234887768,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.789905944174082,
+          1.16983774926172
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.025854304001293266,
+          "log(1 + homocigotos)": -0.18470154857166685,
+          "sin homocigotos": -0.023047879900982542,
+          "log10 del número de alelos": -0.14974384466114576,
+          "log10 de la AF global": -0.18866090577406186,
+          "log10 del AN del propio grupo": -46.1341722799255,
+          "log del número de envíos de la variante": 0.0015747762156214185,
+          "año de evaluación": 0.014680830731813801,
+          "es missense": 0.0
+        }
+      },
+      "AF fina + homocigotos + alelos": {
+        "OR_Mantel-Haenszel": 0.9705163697963997,
+        "IC95_analitico": [
+          0.8399069274846472,
+          1.121436189202046
+        ],
+        "IC95_por_genes": [
+          0.7701331114363108,
+          1.1854147246539477
+        ],
+        "casillas_con_los_dos_grupos": 1419,
+        "soporte_comun_%_de_los_envios_del_grupo": 9.82603629099384,
+        "soporte_comun_%_de_los_envios_NFE": 42.38250285538944,
+        "tamano_efectivo_NFE": 2692.108509312794,
+        "%VUS_grupo_emparejado": 25.794155019059723,
+        "%VUS_NFE_emparejado": 26.53789985051888,
+        "OR_de_las_tasas_emparejadas": 0.9622324080587772,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.7712269828686605,
+          1.1759974390339714
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.025613593056708867,
+          "log(1 + homocigotos)": -0.004194303644191135,
+          "sin homocigotos": -7.026573392839608e-17,
+          "log10 del número de alelos": -0.13492038756496222,
+          "log10 de la AF global": -0.15793586527104275,
+          "log10 del AN del propio grupo": -46.38183618393176,
+          "log del número de envíos de la variante": -0.026118961112514112,
+          "año de evaluación": 0.006387518082076098,
+          "es missense": 0.0
+        }
+      }
+    },
+    "ponderacion_de_solapamiento": {
+      "laboratorio + consecuencia + AF máxima": {
+        "OR": 1.0389501943351291,
+        "IC95_por_genes": [
+          0.9722665506480739,
+          1.1073696485213613
+        ],
+        "%VUS_grupo_ponderado": 25.803108186086742,
+        "%VUS_NFE_ponderado": 25.078348100227426,
+        "tamano_efectivo_grupo": 22598.8201280048,
+        "tamano_efectivo_NFE": 44987.13798029376,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 98.04246989233584,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 90.72245785365506,
+        "puntuacion_mediana_grupo": 0.3698469031385578,
+        "puntuacion_mediana_NFE": 0.2550651099978016,
+        "iteraciones": 7,
+        "DEM_despues": {
+          "log10 de la AF máxima": -7.261568626042862e-08,
+          "log(1 + homocigotos)": -1.0846396149015,
+          "sin homocigotos": 0.9481717898427477,
+          "log10 del número de alelos": -2.2469475654299935,
+          "log10 de la AF global": -2.24648946640078,
+          "log10 del AN del propio grupo": -46.60860346550791,
+          "log del número de envíos de la variante": -0.4064547499573051,
+          "año de evaluación": 0.05807560400669428,
+          "es missense": -2.817241182572605e-07
+        }
+      },
+      "+ homocigotos observados": {
+        "OR": 0.9586811585201863,
+        "IC95_por_genes": [
+          0.884272418695274,
+          1.0400214757010016
+        ],
+        "%VUS_grupo_ponderado": 29.70857398338838,
+        "%VUS_NFE_ponderado": 30.597227714658782,
+        "tamano_efectivo_grupo": 14211.088293961735,
+        "tamano_efectivo_NFE": 19902.35575203698,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 72.19456147070088,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 36.851766047688635,
+        "puntuacion_mediana_grupo": 0.7386339311164295,
+        "puntuacion_mediana_NFE": 0.05330425552694719,
+        "iteraciones": 8,
+        "DEM_despues": {
+          "log10 de la AF máxima": -4.852715380210222e-07,
+          "log(1 + homocigotos)": -7.259208632361986e-07,
+          "sin homocigotos": 7.622254975968706e-07,
+          "log10 del número de alelos": -1.7171207343402541,
+          "log10 de la AF global": -1.7192678448978445,
+          "log10 del AN del propio grupo": -46.55839882960481,
+          "log del número de envíos de la variante": -0.3290902071293862,
+          "año de evaluación": 0.045557898710341695,
+          "es missense": -7.658889470582729e-07
+        }
+      },
+      "+ número de alelos": {
+        "OR": 0.90999668755343,
+        "IC95_por_genes": [
+          0.7049624679706413,
+          1.1416263515301812
+        ],
+        "%VUS_grupo_ponderado": 22.186348839252254,
+        "%VUS_NFE_ponderado": 23.857183425894796,
+        "tamano_efectivo_grupo": 1811.4645342649471,
+        "tamano_efectivo_NFE": 8029.28618632686,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 5.374696795608324,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 1.3828990982642477,
+        "puntuacion_mediana_grupo": 0.9999999999999902,
+        "puntuacion_mediana_NFE": 0.016229329965375097,
+        "iteraciones": 16,
+        "DEM_despues": {
+          "log10 de la AF máxima": 4.799951681773192e-06,
+          "log(1 + homocigotos)": -0.05348703747233009,
+          "sin homocigotos": 0.007817385895584826,
+          "log10 del número de alelos": -2.433404042205862e-05,
+          "log10 de la AF global": -0.07372933607821128,
+          "log10 del AN del propio grupo": -45.52610853417463,
+          "log del número de envíos de la variante": 0.002184144001586277,
+          "año de evaluación": 0.016134708372072756,
+          "es missense": 3.741460787181408e-05
+        }
+      },
+      "+ homocigotos + número de alelos": {
+        "OR": 0.908550820379952,
+        "IC95_por_genes": [
+          0.7026065941319324,
+          1.1363220284393152
+        ],
+        "%VUS_grupo_ponderado": 22.208842984265242,
+        "%VUS_NFE_ponderado": 23.909769005507737,
+        "tamano_efectivo_grupo": 1801.8698393359762,
+        "tamano_efectivo_NFE": 8086.808754180992,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 5.285331290693221,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 1.3811170117974125,
+        "puntuacion_mediana_grupo": 0.999999999999994,
+        "puntuacion_mediana_NFE": 0.01608610738623563,
+        "iteraciones": 16,
+        "DEM_despues": {
+          "log10 de la AF máxima": 5.021404810384405e-06,
+          "log(1 + homocigotos)": -3.3705574993065104e-06,
+          "sin homocigotos": -9.209287043408356e-06,
+          "log10 del número de alelos": -2.4364676635844542e-05,
+          "log10 de la AF global": -0.07285405184746838,
+          "log10 del AN del propio grupo": -45.53748306621083,
+          "log del número de envíos de la variante": -0.004082984169254131,
+          "año de evaluación": 0.016529972536814142,
+          "es missense": 3.7677640088267985e-05
+        }
+      }
+    },
+    "por_numero_de_homocigotos__AF_fina_y_clase_exacta": {
+      "sin homocigotos": {
+        "envios_grupo": 12106,
+        "envios_NFE": 3901,
+        "OR": 0.8662448552144209,
+        "IC95_analitico": [
+          0.7719740680160302,
+          0.9720276629420034
+        ],
+        "IC95_por_genes": [
+          0.7205376941871682,
+          1.0896396107367192
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 13238
+      },
+      "1 o 2": {
+        "envios_grupo": 7908,
+        "envios_NFE": 12190,
+        "OR": 0.889181999520214,
+        "IC95_analitico": [
+          0.8031218522589046,
+          0.9844640960110291
+        ],
+        "IC95_por_genes": [
+          0.7671019693970477,
+          1.0543935779764833
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 15788
+      },
+      "3 o más": {
+        "envios_grupo": 4014,
+        "envios_NFE": 42570,
+        "OR": 0.8883110858482346,
+        "IC95_analitico": [
+          0.7594536690969876,
+          1.0390318953612119
+        ],
+        "IC95_por_genes": [
+          0.6950014361788756,
+          1.0879799526973668
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 23646
+      }
+    },
+    "ponderacion_laboratorios": 45,
+    "ponderacion_%_de_envios_conservados": {
+      "grupo": 97.79840186449142,
+      "NFE": 95.65810333952712
+    }
+  },
+  "AFR": {
+    "envios_grupo": 131928,
+    "envios_NFE": 58661,
+    "DEM_antes": {
+      "log10 de la AF máxima": 0.1847512547073709,
+      "log(1 + homocigotos)": -1.8448657371303234,
+      "sin homocigotos": 1.3285736256816367,
+      "log10 del número de alelos": -4.29760887262892,
+      "log10 de la AF global": -4.29800030396485,
+      "log10 del AN del propio grupo": -82.95758624136347,
+      "log del número de envíos de la variante": -0.6096509080499845,
+      "año de evaluación": 0.12306728804372918,
+      "es missense": -0.0909545126120795
+    },
+    "emparejamiento_exacto": {
+      "sub-banda habitual (4 tramos por década)": {
+        "OR_Mantel-Haenszel": 1.4717954048510988,
+        "IC95_analitico": [
+          1.4209127572973048,
+          1.5245001514808476
+        ],
+        "IC95_por_genes": [
+          1.3834776883670985,
+          1.5655141135961104
+        ],
+        "casillas_con_los_dos_grupos": 1106,
+        "soporte_comun_%_de_los_envios_del_grupo": 99.27005639439695,
+        "soporte_comun_%_de_los_envios_NFE": 98.35495473994648,
+        "tamano_efectivo_NFE": 37607.53824532426,
+        "%VUS_grupo_emparejado": 23.125262474706982,
+        "%VUS_NFE_emparejado": 19.641788522702836,
+        "OR_de_las_tasas_emparejadas": 1.2307001572932164,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          1.1743112285490178,
+          1.2903968622813513
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.018637152653696462,
+          "log(1 + homocigotos)": -2.0452343330964715,
+          "sin homocigotos": 1.3546127480782475,
+          "log10 del número de alelos": -4.4544305089366665,
+          "log10 de la AF global": -4.455967581012713,
+          "log10 del AN del propio grupo": -82.94141386710085,
+          "log del número de envíos de la variante": -0.46102870835070964,
+          "año de evaluación": 0.10102363395153983,
+          "es missense": 0.0
+        }
+      },
+      "AF máxima en 16 tramos por década": {
+        "OR_Mantel-Haenszel": 1.5018066934917447,
+        "IC95_analitico": [
+          1.4489054255384675,
+          1.5566394499340133
+        ],
+        "IC95_por_genes": [
+          1.4079046759738958,
+          1.598029459316788
+        ],
+        "casillas_con_los_dos_grupos": 2585,
+        "soporte_comun_%_de_los_envios_del_grupo": 98.13686253107757,
+        "soporte_comun_%_de_los_envios_NFE": 96.49852542575135,
+        "tamano_efectivo_NFE": 35680.36162726405,
+        "%VUS_grupo_emparejado": 23.013053216961456,
+        "%VUS_NFE_emparejado": 19.400510964953302,
+        "OR_de_las_tasas_emparejadas": 1.2418703708729073,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          1.186550299296502,
+          1.3010397867783652
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00029278811139500877,
+          "log(1 + homocigotos)": -2.0662438151863234,
+          "sin homocigotos": 1.3593483001821127,
+          "log10 del número de alelos": -4.471500983432024,
+          "log10 de la AF global": -4.47308956523177,
+          "log10 del AN del propio grupo": -82.9408249415828,
+          "log del número de envíos de la variante": -0.4620086272352234,
+          "año de evaluación": 0.10275291456820172,
+          "es missense": 1.1120763541050063e-16
+        }
+      },
+      "sub-banda + homocigotos en 4 tramos (fila del informe)": {
+        "OR_Mantel-Haenszel": 1.0922508094429646,
+        "IC95_analitico": [
+          1.0291718740736056,
+          1.159195913513167
+        ],
+        "IC95_por_genes": [
+          0.988183473470558,
+          1.1894348560540728
+        ],
+        "casillas_con_los_dos_grupos": 996,
+        "soporte_comun_%_de_los_envios_del_grupo": 59.027651446243404,
+        "soporte_comun_%_de_los_envios_NFE": 79.10707284226316,
+        "tamano_efectivo_NFE": 605.0615608772331,
+        "%VUS_grupo_emparejado": 28.801653953822843,
+        "%VUS_NFE_emparejado": 30.240416011702415,
+        "OR_de_las_tasas_emparejadas": 0.93317617824203,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.8077121664598234,
+          1.0793660787345107
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.1570436676250164,
+          "log(1 + homocigotos)": -0.07321961640169504,
+          "sin homocigotos": 0.0,
+          "log10 del número de alelos": -4.234696465653111,
+          "log10 de la AF global": -4.252792252585516,
+          "log10 del AN del propio grupo": -82.64598684734464,
+          "log del número de envíos de la variante": -0.36353532733129024,
+          "año de evaluación": 0.08925324689742281,
+          "es missense": 0.0
+        }
+      },
+      "AF fina + homocigotos en 12 clases": {
+        "OR_Mantel-Haenszel": 1.2123715636962584,
+        "IC95_analitico": [
+          1.1321421062355723,
+          1.2982864963362386
+        ],
+        "IC95_por_genes": [
+          1.0952565516294557,
+          1.3524946470594967
+        ],
+        "casillas_con_los_dos_grupos": 2110,
+        "soporte_comun_%_de_los_envios_del_grupo": 41.45215572130253,
+        "soporte_comun_%_de_los_envios_NFE": 42.20862242375684,
+        "tamano_efectivo_NFE": 1308.1900089805783,
+        "%VUS_grupo_emparejado": 35.542267815020026,
+        "%VUS_NFE_emparejado": 34.564863905566284,
+        "OR_de_las_tasas_emparejadas": 1.0438696529642033,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9084865390957335,
+          1.1899322988872596
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.008778820324201997,
+          "log(1 + homocigotos)": -0.0009292715913248331,
+          "sin homocigotos": 0.0,
+          "log10 del número de alelos": -4.357303140981285,
+          "log10 de la AF global": -4.362222181361809,
+          "log10 del AN del propio grupo": -82.88404490977119,
+          "log del número de envíos de la variante": -0.44639608864918806,
+          "año de evaluación": 0.08721226747537052,
+          "es missense": -2.2241527082100125e-16
+        }
+      },
+      "AF fina + alelos en cuartos de década": {
+        "OR_Mantel-Haenszel": 0.44631839112774213,
+        "IC95_analitico": [
+          0.27679875637389373,
+          0.719656796397528
+        ],
+        "IC95_por_genes": [
+          0.13109624732063438,
+          1.0436162898610446
+        ],
+        "casillas_con_los_dos_grupos": 227,
+        "soporte_comun_%_de_los_envios_del_grupo": 0.21830089139530653,
+        "soporte_comun_%_de_los_envios_NFE": 29.37897410545337,
+        "tamano_efectivo_NFE": 794.2526260239938,
+        "%VUS_grupo_emparejado": 11.458333333333332,
+        "%VUS_NFE_emparejado": 17.562168314869997,
+        "OR_de_las_tasas_emparejadas": 0.6074662926368924,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.26962848597567723,
+          1.0891349829137926
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.03677552723190107,
+          "log(1 + homocigotos)": -0.28126429294895866,
+          "sin homocigotos": -0.07808134144958824,
+          "log10 del número de alelos": -0.2310858778736571,
+          "log10 de la AF global": -0.32954327297302166,
+          "log10 del AN del propio grupo": -81.23747020854886,
+          "log del número de envíos de la variante": 0.1476354351942678,
+          "año de evaluación": 0.031103912761972826,
+          "es missense": 4.448305416420025e-16
+        }
+      },
+      "AF fina + homocigotos + alelos": {
+        "OR_Mantel-Haenszel": 0.6117885685094888,
+        "IC95_analitico": [
+          0.35243363515769044,
+          1.0620020770475609
+        ],
+        "IC95_por_genes": [
+          0.17187211646333103,
+          1.7339330330979104
+        ],
+        "casillas_con_los_dos_grupos": 166,
+        "soporte_comun_%_de_los_envios_del_grupo": 0.14250197077193621,
+        "soporte_comun_%_de_los_envios_NFE": 8.557644772506436,
+        "tamano_efectivo_NFE": 498.6551455716157,
+        "%VUS_grupo_emparejado": 13.829787234042554,
+        "%VUS_NFE_emparejado": 19.24215601043835,
+        "OR_de_las_tasas_emparejadas": 0.6735802083760141,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.22191177570127052,
+          1.4373517187220768
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.028697818914409243,
+          "log(1 + homocigotos)": -0.05189056424013308,
+          "sin homocigotos": 0.0,
+          "log10 del número de alelos": -0.1881056062594351,
+          "log10 de la AF global": -0.23854232643176937,
+          "log10 del AN del propio grupo": -82.10233363658008,
+          "log del número de envíos de la variante": -0.02160516604013036,
+          "año de evaluación": -0.00805441386086115,
+          "es missense": 0.0
+        }
+      }
+    },
+    "ponderacion_de_solapamiento": {
+      "laboratorio + consecuencia + AF máxima": {
+        "OR": 1.2881259999337384,
+        "IC95_por_genes": [
+          1.2246340657334105,
+          1.3545894456143226
+        ],
+        "%VUS_grupo_ponderado": 23.860476330725465,
+        "%VUS_NFE_ponderado": 19.567747614226533,
+        "tamano_efectivo_grupo": 109170.98139033443,
+        "tamano_efectivo_NFE": 53125.88823324136,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 98.64469369617848,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 99.60874045868195,
+        "puntuacion_mediana_grupo": 0.7502500971632464,
+        "puntuacion_mediana_NFE": 0.6705834299709178,
+        "iteraciones": 6,
+        "DEM_despues": {
+          "log10 de la AF máxima": 1.2330741740745318e-09,
+          "log(1 + homocigotos)": -1.9511315237587668,
+          "sin homocigotos": 1.4072032238590086,
+          "log10 del número de alelos": -4.432245511078721,
+          "log10 de la AF global": -4.433088980301716,
+          "log10 del AN del propio grupo": -82.99686894083797,
+          "log del número de envíos de la variante": -0.44764517005570265,
+          "año de evaluación": 0.07934382322811445,
+          "es missense": 8.198956934891963e-09
+        }
+      },
+      "+ homocigotos observados": {
+        "OR": 1.1451399722513957,
+        "IC95_por_genes": [
+          1.0499327759281998,
+          1.2380478393393348
+        ],
+        "%VUS_grupo_ponderado": 35.39574472416289,
+        "%VUS_NFE_ponderado": 32.36133264906977,
+        "tamano_efectivo_grupo": 20953.16862810686,
+        "tamano_efectivo_NFE": 14339.292443285121,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 15.689834819650025,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 25.00043667359522,
+        "puntuacion_mediana_grupo": 0.9942743222878074,
+        "puntuacion_mediana_NFE": 0.023210372428612278,
+        "iteraciones": 10,
+        "DEM_despues": {
+          "log10 de la AF máxima": 1.6641504071224326e-06,
+          "log(1 + homocigotos)": 2.882454591127522e-07,
+          "sin homocigotos": -1.8335876943198572e-06,
+          "log10 del número de alelos": -4.014604462834436,
+          "log10 de la AF global": -4.015999177678894,
+          "log10 del AN del propio grupo": -82.99368241211396,
+          "log del número de envíos de la variante": -0.49650192160514506,
+          "año de evaluación": 0.07504779528740592,
+          "es missense": 1.6142979195991965e-06
+        }
+      },
+      "+ número de alelos": {
+        "OR": 0.48228120768895266,
+        "IC95_por_genes": [
+          0.18708392986738412,
+          0.9291201528361459
+        ],
+        "%VUS_grupo_ponderado": 11.019234663404822,
+        "%VUS_NFE_ponderado": 20.431345556857043,
+        "tamano_efectivo_grupo": 284.9081471696982,
+        "tamano_efectivo_NFE": 1040.6214983723037,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 0.15093009714688485,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 0.27947110094146826,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.0016109385725801032,
+        "iteraciones": 30,
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00010197091046624709,
+          "log(1 + homocigotos)": -0.12539508209527114,
+          "sin homocigotos": -0.13579336315702625,
+          "log10 del número de alelos": -0.0023742035365640107,
+          "log10 de la AF global": -0.2480192451871269,
+          "log10 del AN del propio grupo": -78.40955044315574,
+          "log del número de envíos de la variante": 0.24873910391633583,
+          "año de evaluación": -0.004149651760969811,
+          "es missense": 0.00097324051249481
+        }
+      },
+      "+ homocigotos + número de alelos": {
+        "OR": 0.5201012303000695,
+        "IC95_por_genes": [
+          0.2096621510159197,
+          1.006805847307914
+        ],
+        "%VUS_grupo_ponderado": 11.976430228731408,
+        "%VUS_NFE_ponderado": 20.735679490100495,
+        "tamano_efectivo_grupo": 271.6477582312626,
+        "tamano_efectivo_NFE": 1030.219395557429,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 0.1310103888939965,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 0.2829644897032366,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.001334867002573817,
+        "iteraciones": 34,
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00015367554699098921,
+          "log(1 + homocigotos)": -0.0010884847970783773,
+          "sin homocigotos": -0.00012218484884539698,
+          "log10 del número de alelos": -0.0026430897663372423,
+          "log10 de la AF global": -0.23973309845037974,
+          "log10 del AN del propio grupo": -78.56514637368005,
+          "log del número de envíos de la variante": 0.2213653960802621,
+          "año de evaluación": 0.005891815047101691,
+          "es missense": 0.0010869086202865298
+        }
+      }
+    },
+    "por_numero_de_homocigotos__AF_fina_y_clase_exacta": {
+      "sin homocigotos": {
+        "envios_grupo": 77201,
+        "envios_NFE": 3901,
+        "OR": 1.1434121997027662,
+        "IC95_analitico": [
+          1.0326432397521605,
+          1.2660630584701247
+        ],
+        "IC95_por_genes": [
+          0.9644875785348771,
+          1.3359113775672053
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 46179
+      },
+      "1 o 2": {
+        "envios_grupo": 43604,
+        "envios_NFE": 12190,
+        "OR": 1.2822299241744588,
+        "IC95_analitico": [
+          1.159485798957058,
+          1.4179678439591903
+        ],
+        "IC95_por_genes": [
+          1.118892286387237,
+          1.5351923056873553
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 20909
+      },
+      "3 o más": {
+        "envios_grupo": 11123,
+        "envios_NFE": 42570,
+        "OR": 1.2160672402104922,
+        "IC95_analitico": [
+          0.9597570133613775,
+          1.5408270136353175
+        ],
+        "IC95_por_genes": [
+          0.9392193103543601,
+          1.8348589997269378
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 12359
+      }
+    },
+    "ponderacion_laboratorios": 63,
+    "ponderacion_%_de_envios_conservados": {
+      "grupo": 98.93578315444788,
+      "NFE": 97.5963587391964
+    }
+  },
+  "EAS": {
+    "envios_grupo": 51498,
+    "envios_NFE": 58661,
+    "DEM_antes": {
+      "log10 de la AF máxima": -0.06344177129406588,
+      "log(1 + homocigotos)": -1.718048783034661,
+      "sin homocigotos": 1.191082950003206,
+      "log10 del número de alelos": -4.371300719936747,
+      "log10 de la AF global": -4.368496820742099,
+      "log10 del AN del propio grupo": -63.01742797481198,
+      "log del número de envíos de la variante": -0.7524540009300891,
+      "año de evaluación": 0.10367766120287847,
+      "es missense": 0.00832932574799567
+    },
+    "emparejamiento_exacto": {
+      "sub-banda habitual (4 tramos por década)": {
+        "OR_Mantel-Haenszel": 1.66831214850454,
+        "IC95_analitico": [
+          1.6038711706048876,
+          1.7353422618090624
+        ],
+        "IC95_por_genes": [
+          1.5611241786125714,
+          1.773439838428924
+        ],
+        "casillas_con_los_dos_grupos": 965,
+        "soporte_comun_%_de_los_envios_del_grupo": 98.19216280243893,
+        "soporte_comun_%_de_los_envios_NFE": 97.60999642010876,
+        "tamano_efectivo_NFE": 30296.730793054314,
+        "%VUS_grupo_emparejado": 29.65768188739692,
+        "%VUS_NFE_emparejado": 24.687741876407895,
+        "OR_de_las_tasas_emparejadas": 1.2861891089221285,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          1.223220709163519,
+          1.3443881266483142
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.0004066672768091199,
+          "log(1 + homocigotos)": -1.6400829451626542,
+          "sin homocigotos": 1.1744740630354868,
+          "log10 del número de alelos": -4.3092524091260955,
+          "log10 de la AF global": -4.307041480969205,
+          "log10 del AN del propio grupo": -63.01202968900522,
+          "log del número de envíos de la variante": -0.6400168122857615,
+          "año de evaluación": 0.09070951779293586,
+          "es missense": 0.0
+        }
+      },
+      "AF máxima en 16 tramos por década": {
+        "OR_Mantel-Haenszel": 1.6809946093896764,
+        "IC95_analitico": [
+          1.614955157929168,
+          1.7497345749343016
+        ],
+        "IC95_por_genes": [
+          1.555647186336182,
+          1.7819961036802596
+        ],
+        "casillas_con_los_dos_grupos": 2135,
+        "soporte_comun_%_de_los_envios_del_grupo": 96.52607868266729,
+        "soporte_comun_%_de_los_envios_NFE": 94.0999982952899,
+        "tamano_efectivo_NFE": 34323.26204040219,
+        "%VUS_grupo_emparejado": 29.60832042487276,
+        "%VUS_NFE_emparejado": 24.414123384234383,
+        "OR_de_las_tasas_emparejadas": 1.302242795596635,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          1.239202983046652,
+          1.3627833996225938
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.0030603323744280955,
+          "log(1 + homocigotos)": -1.6432219070703846,
+          "sin homocigotos": 1.1745948696412216,
+          "log10 del número de alelos": -4.31198290719568,
+          "log10 de la AF global": -4.309804500942872,
+          "log10 del AN del propio grupo": -63.01182751473899,
+          "log del número de envíos de la variante": -0.6385141560658816,
+          "año de evaluación": 0.09071630909454649,
+          "es missense": -2.2285637699980223e-16
+        }
+      },
+      "sub-banda + homocigotos en 4 tramos (fila del informe)": {
+        "OR_Mantel-Haenszel": 0.9798350681515383,
+        "IC95_analitico": [
+          0.9209890732840067,
+          1.0424409893986544
+        ],
+        "IC95_por_genes": [
+          0.8717335022412732,
+          1.0857697990923922
+        ],
+        "casillas_con_los_dos_grupos": 989,
+        "soporte_comun_%_de_los_envios_del_grupo": 68.49198027107849,
+        "soporte_comun_%_de_los_envios_NFE": 85.21675389100083,
+        "tamano_efectivo_NFE": 995.5853684772693,
+        "%VUS_grupo_emparejado": 32.552733046042185,
+        "%VUS_NFE_emparejado": 32.50884142776122,
+        "OR_de_las_tasas_emparejadas": 1.002001777231616,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.8957451214647122,
+          1.1493357636219848
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.14029393933183662,
+          "log(1 + homocigotos)": -0.0850735508185091,
+          "sin homocigotos": 0.0,
+          "log10 del número de alelos": -4.091716580733572,
+          "log10 de la AF global": -4.101654859779898,
+          "log10 del AN del propio grupo": -62.83156219205748,
+          "log del número de envíos de la variante": -0.5656099955574821,
+          "año de evaluación": 0.042644793126988524,
+          "es missense": 0.0
+        }
+      },
+      "AF fina + homocigotos en 12 clases": {
+        "OR_Mantel-Haenszel": 1.029616405260906,
+        "IC95_analitico": [
+          0.959035681437698,
+          1.1053915537252703
+        ],
+        "IC95_por_genes": [
+          0.9032206739042856,
+          1.143571679758408
+        ],
+        "casillas_con_los_dos_grupos": 1978,
+        "soporte_comun_%_de_los_envios_del_grupo": 50.98838789855916,
+        "soporte_comun_%_de_los_envios_NFE": 39.75383985953189,
+        "tamano_efectivo_NFE": 1870.5721488793822,
+        "%VUS_grupo_emparejado": 36.571711478406584,
+        "%VUS_NFE_emparejado": 35.479541086891395,
+        "OR_de_las_tasas_emparejadas": 1.0485321366689384,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9457701953956422,
+          1.1830869683031668
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00726807115752082,
+          "log(1 + homocigotos)": -0.0006153573744207938,
+          "sin homocigotos": -2.8164242304520296e-16,
+          "log10 del número de alelos": -4.192526690581002,
+          "log10 de la AF global": -4.193902198889825,
+          "log10 del AN del propio grupo": -62.970427140908754,
+          "log del número de envíos de la variante": -0.6083746710475535,
+          "año de evaluación": 0.03380545565710944,
+          "es missense": -2.2285637699980223e-16
+        }
+      },
+      "AF fina + alelos en cuartos de década": {
+        "OR_Mantel-Haenszel": 0.6088837801504527,
+        "IC95_analitico": [
+          0.37901763291911245,
+          0.9781588652616217
+        ],
+        "IC95_por_genes": [
+          0.4173998524944949,
+          1.1537037449559788
+        ],
+        "casillas_con_los_dos_grupos": 154,
+        "soporte_comun_%_de_los_envios_del_grupo": 0.37088818983261485,
+        "soporte_comun_%_de_los_envios_NFE": 19.805322104976046,
+        "tamano_efectivo_NFE": 836.4361958665835,
+        "%VUS_grupo_emparejado": 23.036649214659686,
+        "%VUS_NFE_emparejado": 27.016775862117655,
+        "OR_de_las_tasas_emparejadas": 0.8085834853521979,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.47389073898347456,
+          1.1679175274442126
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.006298957383318685,
+          "log(1 + homocigotos)": -0.5270293567576013,
+          "sin homocigotos": 0.4386044022426174,
+          "log10 del número de alelos": -0.3284432729709032,
+          "log10 de la AF global": -0.3834390179212668,
+          "log10 del AN del propio grupo": -62.18788689561633,
+          "log del número de envíos de la variante": 0.2828063587345827,
+          "año de evaluación": -0.08839437035361428,
+          "es missense": 2.2285637699980223e-16
+        }
+      },
+      "AF fina + homocigotos + alelos": {
+        "OR_Mantel-Haenszel": 0.5491111288657464,
+        "IC95_analitico": [
+          0.3233323796047324,
+          0.9325482100271568
+        ],
+        "IC95_por_genes": [
+          0.3258147248610794,
+          1.054928968825763
+        ],
+        "casillas_con_los_dos_grupos": 145,
+        "soporte_comun_%_de_los_envios_del_grupo": 0.32234261524719404,
+        "soporte_comun_%_de_los_envios_NFE": 5.6033821448662655,
+        "tamano_efectivo_NFE": 544.8838764687505,
+        "%VUS_grupo_emparejado": 22.89156626506024,
+        "%VUS_NFE_emparejado": 28.666748528070592,
+        "OR_de_las_tasas_emparejadas": 0.7387325078040289,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.3740278131124729,
+          1.0832731955676653
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.008025624686803,
+          "log(1 + homocigotos)": -0.026516879979991664,
+          "sin homocigotos": -1.4082121152260148e-16,
+          "log10 del número de alelos": -0.3178888950492466,
+          "log10 de la AF global": -0.3510949711483759,
+          "log10 del AN del propio grupo": -62.53778599263941,
+          "log del número de envíos de la variante": 0.2584539408423227,
+          "año de evaluación": -0.13948475841833496,
+          "es missense": 0.0
+        }
+      }
+    },
+    "ponderacion_de_solapamiento": {
+      "laboratorio + consecuencia + AF máxima": {
+        "OR": 1.355610047515484,
+        "IC95_por_genes": [
+          1.2909207543022327,
+          1.4303155750862055
+        ],
+        "%VUS_grupo_ponderado": 28.279598694490243,
+        "%VUS_NFE_ponderado": 22.532737670685286,
+        "tamano_efectivo_grupo": 46096.0220703914,
+        "tamano_efectivo_NFE": 46768.09533333985,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 99.67483591256699,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 96.62968981841306,
+        "puntuacion_mediana_grupo": 0.5758656762224383,
+        "puntuacion_mediana_NFE": 0.4713528246856742,
+        "iteraciones": 6,
+        "DEM_despues": {
+          "log10 de la AF máxima": -2.8067345719346594e-09,
+          "log(1 + homocigotos)": -1.641116873373237,
+          "sin homocigotos": 1.1496792666952,
+          "log10 del número de alelos": -4.280912443010708,
+          "log10 de la AF global": -4.278593978756426,
+          "log10 del AN del propio grupo": -62.67239078000962,
+          "log del número de envíos de la variante": -0.6137449658635455,
+          "año de evaluación": 0.08021455260763018,
+          "es missense": -1.3680936127357844e-07
+        }
+      },
+      "+ homocigotos observados": {
+        "OR": 1.0301601166650305,
+        "IC95_por_genes": [
+          0.9429159966774314,
+          1.1219662627173574
+        ],
+        "%VUS_grupo_ponderado": 33.63754031174554,
+        "%VUS_NFE_ponderado": 32.977495887741675,
+        "tamano_efectivo_grupo": 15847.288972931019,
+        "tamano_efectivo_NFE": 14448.159058928328,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 39.643925252403605,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 27.584257754539678,
+        "puntuacion_mediana_grupo": 0.9431531593141446,
+        "puntuacion_mediana_NFE": 0.0227754743910338,
+        "iteraciones": 10,
+        "DEM_despues": {
+          "log10 de la AF máxima": -3.4390615445959705e-07,
+          "log(1 + homocigotos)": -4.4366774933188306e-07,
+          "sin homocigotos": 4.848530564798933e-07,
+          "log10 del número de alelos": -3.9082320112403925,
+          "log10 de la AF global": -3.908524920635306,
+          "log10 del AN del propio grupo": -62.621517551869864,
+          "log del número de envíos de la variante": -0.5585510915623766,
+          "año de evaluación": 0.02662967779334244,
+          "es missense": -3.9742762000075796e-07
+        }
+      },
+      "+ número de alelos": {
+        "OR": 0.6778261077005614,
+        "IC95_por_genes": [
+          0.28481455483972434,
+          1.1478245082545173
+        ],
+        "%VUS_grupo_ponderado": 19.67198290843631,
+        "%VUS_NFE_ponderado": 26.540574841780046,
+        "tamano_efectivo_grupo": 157.83402195392677,
+        "tamano_efectivo_NFE": 600.5744222022632,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 0.2187832440135686,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 0.14131279587366635,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.0007038560556136592,
+        "iteraciones": 19,
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00027609106561193614,
+          "log(1 + homocigotos)": -0.312697576389663,
+          "sin homocigotos": 0.22976699529265243,
+          "log10 del número de alelos": -0.0011865537129108895,
+          "log10 de la AF global": -0.24760117833900633,
+          "log10 del AN del propio grupo": -59.02715863960535,
+          "log del número de envíos de la variante": 0.3287868516502547,
+          "año de evaluación": -0.10356544426505336,
+          "es missense": 0.0008329495677077775
+        }
+      },
+      "+ homocigotos + número de alelos": {
+        "OR": 0.6565549290945721,
+        "IC95_por_genes": [
+          0.26528913171032176,
+          1.109550760518873
+        ],
+        "%VUS_grupo_ponderado": 18.407019546721187,
+        "%VUS_NFE_ponderado": 25.573370112385234,
+        "tamano_efectivo_grupo": 152.64383301901177,
+        "tamano_efectivo_NFE": 555.5715717050572,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 0.2368479155376247,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 0.12188228644103723,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.0003742901518456366,
+        "iteraciones": 19,
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.00022182581839757628,
+          "log(1 + homocigotos)": -5.251854464085929e-05,
+          "sin homocigotos": -0.00035285021932579893,
+          "log10 del número de alelos": -0.0011273351517496982,
+          "log10 de la AF global": -0.2450009749860884,
+          "log10 del AN del propio grupo": -59.07648131627158,
+          "log del número de envíos de la variante": 0.2733385955325715,
+          "año de evaluación": -0.10039226583800316,
+          "es missense": 0.000796899844053314
+        }
+      }
+    },
+    "por_numero_de_homocigotos__AF_fina_y_clase_exacta": {
+      "sin homocigotos": {
+        "envios_grupo": 27604,
+        "envios_NFE": 3901,
+        "OR": 1.0542558819626047,
+        "IC95_analitico": [
+          0.946754745879809,
+          1.173963446700112
+        ],
+        "IC95_por_genes": [
+          0.8461335517417147,
+          1.2529492818094545
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 21592
+      },
+      "1 o 2": {
+        "envios_grupo": 17539,
+        "envios_NFE": 12190,
+        "OR": 1.0686539221800215,
+        "IC95_analitico": [
+          0.9603084662823532,
+          1.1892233021873229
+        ],
+        "IC95_por_genes": [
+          0.9327842815205442,
+          1.2407284724970413
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 16507
+      },
+      "3 o más": {
+        "envios_grupo": 6355,
+        "envios_NFE": 42570,
+        "OR": 0.8272757177575504,
+        "IC95_analitico": [
+          0.6742642319469756,
+          1.0150102597242479
+        ],
+        "IC95_por_genes": [
+          0.5895402246174375,
+          1.0440469676031487
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 11479
+      }
+    },
+    "ponderacion_laboratorios": 52,
+    "ponderacion_%_de_envios_conservados": {
+      "grupo": 96.74356285680997,
+      "NFE": 96.50704897632157
+    }
+  },
+  "SAS": {
+    "envios_grupo": 54042,
+    "envios_NFE": 58661,
+    "DEM_antes": {
+      "log10 de la AF máxima": -0.09047063034135903,
+      "log(1 + homocigotos)": -0.690436872101863,
+      "sin homocigotos": 0.19741140741371382,
+      "log10 del número de alelos": -2.7662890841914356,
+      "log10 de la AF global": -2.7678519312537784,
+      "log10 del AN del propio grupo": -61.343318723796195,
+      "log del número de envíos de la variante": -0.6788010959716234,
+      "año de evaluación": 0.17799651173349254,
+      "es missense": -0.020717351810434975
+    },
+    "emparejamiento_exacto": {
+      "sub-banda habitual (4 tramos por década)": {
+        "OR_Mantel-Haenszel": 1.1700668801026388,
+        "IC95_analitico": [
+          1.1234958654219025,
+          1.218568350849254
+        ],
+        "IC95_por_genes": [
+          1.0939931328274701,
+          1.2432924675844803
+        ],
+        "casillas_con_los_dos_grupos": 984,
+        "soporte_comun_%_de_los_envios_del_grupo": 99.07664409163243,
+        "soporte_comun_%_de_los_envios_NFE": 97.89809242938239,
+        "tamano_efectivo_NFE": 40164.48064576705,
+        "%VUS_grupo_emparejado": 23.41295780961097,
+        "%VUS_NFE_emparejado": 22.41665215178733,
+        "OR_de_las_tasas_emparejadas": 1.0580318674884994,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9990423056006361,
+          1.1167039018233949
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": -0.005834537332742406,
+          "log(1 + homocigotos)": -0.6028873821246069,
+          "sin homocigotos": 0.1672658694771886,
+          "log10 del número de alelos": -2.6964004637240095,
+          "log10 de la AF global": -2.698159225541698,
+          "log10 del AN del propio grupo": -61.34259101298335,
+          "log del número de envíos de la variante": -0.5254382127859223,
+          "año de evaluación": 0.08732809928495022,
+          "es missense": 0.0
+        }
+      },
+      "AF máxima en 16 tramos por década": {
+        "OR_Mantel-Haenszel": 1.160296153063694,
+        "IC95_analitico": [
+          1.113264214438249,
+          1.2093150443120468
+        ],
+        "IC95_por_genes": [
+          1.0784200676943878,
+          1.2265953469598834
+        ],
+        "casillas_con_los_dos_grupos": 2278,
+        "soporte_comun_%_de_los_envios_del_grupo": 97.7221420376744,
+        "soporte_comun_%_de_los_envios_NFE": 95.56775370348272,
+        "tamano_efectivo_NFE": 39737.55054692168,
+        "%VUS_grupo_emparejado": 23.154267103444358,
+        "%VUS_NFE_emparejado": 22.271948236473715,
+        "OR_de_las_tasas_emparejadas": 1.0515522471149277,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9935776795717194,
+          1.111061756215082
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.0011082590284665751,
+          "log(1 + homocigotos)": -0.5940362170832585,
+          "sin homocigotos": 0.16295572881070905,
+          "log10 del número de alelos": -2.6906672733289585,
+          "log10 de la AF global": -2.6925080935796077,
+          "log10 del AN del propio grupo": -61.3418845390409,
+          "log del número de envíos de la variante": -0.5209327926791033,
+          "año de evaluación": 0.08661173257626917,
+          "es missense": 2.2261346440603256e-16
+        }
+      },
+      "sub-banda + homocigotos en 4 tramos (fila del informe)": {
+        "OR_Mantel-Haenszel": 1.014313354355514,
+        "IC95_analitico": [
+          0.9701784240341195,
+          1.0604560515229027
+        ],
+        "IC95_por_genes": [
+          0.9526113345798526,
+          1.0817805394427535
+        ],
+        "casillas_con_los_dos_grupos": 1493,
+        "soporte_comun_%_de_los_envios_del_grupo": 88.6680729802746,
+        "soporte_comun_%_de_los_envios_NFE": 96.08257615792435,
+        "tamano_efectivo_NFE": 13336.747628453148,
+        "%VUS_grupo_emparejado": 24.393755999833047,
+        "%VUS_NFE_emparejado": 24.963222128361103,
+        "OR_de_las_tasas_emparejadas": 0.9698276183191311,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9072631516868751,
+          1.036393000508751
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.08155769150254377,
+          "log(1 + homocigotos)": -0.19035286859867342,
+          "sin homocigotos": 9.496302398254652e-17,
+          "log10 del número de alelos": -2.590380562413228,
+          "log10 de la AF global": -2.594827936299477,
+          "log10 del AN del propio grupo": -61.2739390346769,
+          "log del número de envíos de la variante": -0.5106085672135757,
+          "año de evaluación": 0.06585729606575964,
+          "es missense": 2.2261346440603256e-16
+        }
+      },
+      "AF fina + homocigotos en 12 clases": {
+        "OR_Mantel-Haenszel": 1.0183023636127715,
+        "IC95_analitico": [
+          0.9685621799869711,
+          1.0705969375691562
+        ],
+        "IC95_por_genes": [
+          0.9464832557553594,
+          1.0853259881531625
+        ],
+        "casillas_con_los_dos_grupos": 4216,
+        "soporte_comun_%_de_los_envios_del_grupo": 68.24136782502498,
+        "soporte_comun_%_de_los_envios_NFE": 76.74434462419666,
+        "tamano_efectivo_NFE": 10801.82425622848,
+        "%VUS_grupo_emparejado": 27.845115106157976,
+        "%VUS_NFE_emparejado": 28.041679075763863,
+        "OR_de_las_tasas_emparejadas": 0.9902851933546203,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.9239550606211289,
+          1.0614328576186385
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.009469238578681845,
+          "log(1 + homocigotos)": -0.00692227829452322,
+          "sin homocigotos": -9.496302398254652e-17,
+          "log10 del número de alelos": -2.6120567947941273,
+          "log10 de la AF global": -2.616691851429605,
+          "log10 del AN del propio grupo": -61.28346627453249,
+          "log del número de envíos de la variante": -0.515889858312245,
+          "año de evaluación": 0.07046512391046653,
+          "es missense": 0.0
+        }
+      },
+      "AF fina + alelos en cuartos de década": {
+        "OR_Mantel-Haenszel": 0.7798147449565818,
+        "IC95_analitico": [
+          0.6628150047841889,
+          0.9174672149277887
+        ],
+        "IC95_por_genes": [
+          0.6074919754272748,
+          1.0163383424261454
+        ],
+        "casillas_con_los_dos_grupos": 878,
+        "soporte_comun_%_de_los_envios_del_grupo": 4.329965582324859,
+        "soporte_comun_%_de_los_envios_NFE": 68.26852593716438,
+        "tamano_efectivo_NFE": 2093.944876098653,
+        "%VUS_grupo_emparejado": 17.735042735042736,
+        "%VUS_NFE_emparejado": 20.389940375830868,
+        "OR_de_las_tasas_emparejadas": 0.8417233136719078,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.6554927410258592,
+          1.072190274757856
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.01677452931022613,
+          "log(1 + homocigotos)": 0.08004562560510764,
+          "sin homocigotos": -0.18555180316976294,
+          "log10 del número de alelos": -0.2041647812783044,
+          "log10 de la AF global": -0.26635914178765935,
+          "log10 del AN del propio grupo": -60.100421077499504,
+          "log del número de envíos de la variante": 0.012509914968791995,
+          "año de evaluación": 0.004659072465174838,
+          "es missense": -2.2261346440603256e-16
+        }
+      },
+      "AF fina + homocigotos + alelos": {
+        "OR_Mantel-Haenszel": 0.859076133305215,
+        "IC95_analitico": [
+          0.7198205748963364,
+          1.0252718921252326
+        ],
+        "IC95_por_genes": [
+          0.676322858512645,
+          1.1219252109562599
+        ],
+        "casillas_con_los_dos_grupos": 1183,
+        "soporte_comun_%_de_los_envios_del_grupo": 3.4454683394396954,
+        "soporte_comun_%_de_los_envios_NFE": 41.17727280475955,
+        "tamano_efectivo_NFE": 4126.939500978279,
+        "%VUS_grupo_emparejado": 17.454350161117077,
+        "%VUS_NFE_emparejado": 19.26378677503063,
+        "OR_de_las_tasas_emparejadas": 0.8862091030794985,
+        "IC95_por_genes_de_las_tasas_emparejadas": [
+          0.6960812113938869,
+          1.1260178421242628
+        ],
+        "DEM_despues": {
+          "log10 de la AF máxima": 0.008327273853021707,
+          "log(1 + homocigotos)": -0.00723396191256109,
+          "sin homocigotos": 2.374075599563663e-17,
+          "log10 del número de alelos": -0.19317175411084303,
+          "log10 de la AF global": -0.2228158045679905,
+          "log10 del AN del propio grupo": -60.769920763533705,
+          "log del número de envíos de la variante": -0.07120527766036266,
+          "año de evaluación": 0.008242047941042562,
+          "es missense": 0.0
+        }
+      }
+    },
+    "ponderacion_de_solapamiento": {
+      "laboratorio + consecuencia + AF máxima": {
+        "OR": 1.0923125938144258,
+        "IC95_por_genes": [
+          1.0374633890129588,
+          1.1547994098336998
+        ],
+        "%VUS_grupo_ponderado": 22.43224683713853,
+        "%VUS_NFE_ponderado": 20.933320506210332,
+        "tamano_efectivo_grupo": 49882.66137953741,
+        "tamano_efectivo_NFE": 51595.30092162062,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 99.98679519345042,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 99.89467956256912,
+        "puntuacion_mediana_grupo": 0.5407022095293885,
+        "puntuacion_mediana_NFE": 0.4743689485530672,
+        "iteraciones": 6,
+        "DEM_despues": {
+          "log10 de la AF máxima": -4.6339050947984793e-10,
+          "log(1 + homocigotos)": -0.6063087659495482,
+          "sin homocigotos": 0.15476516931634335,
+          "log10 del número de alelos": -2.6470140662336017,
+          "log10 de la AF global": -2.6487062983497895,
+          "log10 del AN del propio grupo": -61.28332712061513,
+          "log del número de envíos de la variante": -0.517623401075441,
+          "año de evaluación": 0.0778117813706025,
+          "es missense": -1.195972092065751e-07
+        }
+      },
+      "+ homocigotos observados": {
+        "OR": 1.0237297934814604,
+        "IC95_por_genes": [
+          0.9633677268583032,
+          1.0875558946435744
+        ],
+        "%VUS_grupo_ponderado": 27.467556414430632,
+        "%VUS_NFE_ponderado": 27.002789821692584,
+        "tamano_efectivo_grupo": 33756.22285389039,
+        "tamano_efectivo_NFE": 34496.23567982478,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 72.65095923487578,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 67.87375590233285,
+        "puntuacion_mediana_grupo": 0.6953085306057015,
+        "puntuacion_mediana_NFE": 0.25331358546523425,
+        "iteraciones": 8,
+        "DEM_despues": {
+          "log10 de la AF máxima": -1.9854558005406885e-08,
+          "log(1 + homocigotos)": -4.897752094507316e-08,
+          "sin homocigotos": 1.101990088582812e-07,
+          "log10 del número de alelos": -2.447274475010025,
+          "log10 de la AF global": -2.450693373731645,
+          "log10 del AN del propio grupo": -61.238655074899576,
+          "log del número de envíos de la variante": -0.5196525709816773,
+          "año de evaluación": 0.058152183316622454,
+          "es missense": -5.003531653879895e-08
+        }
+      },
+      "+ número de alelos": {
+        "OR": 0.8996673844497305,
+        "IC95_por_genes": [
+          0.6766319162234253,
+          1.131740367888934
+        ],
+        "%VUS_grupo_ponderado": 16.935295663167615,
+        "%VUS_NFE_ponderado": 18.47502232228165,
+        "tamano_efectivo_grupo": 1589.7539465283874,
+        "tamano_efectivo_NFE": 7814.944280059377,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 1.9184697515609967,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 0.9250645087679265,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.016053166791542797,
+        "iteraciones": 16,
+        "DEM_despues": {
+          "log10 de la AF máxima": -7.675144963916425e-06,
+          "log(1 + homocigotos)": 0.20376399874208115,
+          "sin homocigotos": -0.13829459359114588,
+          "log10 del número de alelos": -9.920915199647041e-05,
+          "log10 de la AF global": -0.099134822921459,
+          "log10 del AN del propio grupo": -59.269085058856966,
+          "log del número de envíos de la variante": -0.0076910994485063,
+          "año de evaluación": 0.014711261456041472,
+          "es missense": 7.757746630368794e-05
+        }
+      },
+      "+ homocigotos + número de alelos": {
+        "OR": 0.9165242034957739,
+        "IC95_por_genes": [
+          0.6856890261413415,
+          1.1603803959451697
+        ],
+        "%VUS_grupo_ponderado": 16.995833691486062,
+        "%VUS_NFE_ponderado": 18.26111707412025,
+        "tamano_efectivo_grupo": 1560.0197924249069,
+        "tamano_efectivo_NFE": 7181.516549129945,
+        "%_del_grupo_con_puntuacion_entre_0,1_y_0,9": 1.9505385674671294,
+        "%_de_NFE_con_puntuacion_entre_0,1_y_0,9": 1.3919851147115099,
+        "puntuacion_mediana_grupo": 1.0,
+        "puntuacion_mediana_NFE": 0.013046123613639665,
+        "iteraciones": 17,
+        "DEM_despues": {
+          "log10 de la AF máxima": -8.465686359366204e-06,
+          "log(1 + homocigotos)": -4.0846764905542444e-05,
+          "sin homocigotos": -1.2189517437910102e-05,
+          "log10 del número de alelos": -0.00010514295866105915,
+          "log10 de la AF global": -0.09802069830543288,
+          "log10 del AN del propio grupo": -59.288306630762605,
+          "log del número de envíos de la variante": -0.0006897173371568236,
+          "año de evaluación": 0.019888325585849825,
+          "es missense": 8.179028431299727e-05
+        }
+      }
+    },
+    "por_numero_de_homocigotos__AF_fina_y_clase_exacta": {
+      "sin homocigotos": {
+        "envios_grupo": 6712,
+        "envios_NFE": 3901,
+        "OR": 1.149506448405077,
+        "IC95_analitico": [
+          1.0122495268188918,
+          1.3053748506827094
+        ],
+        "IC95_por_genes": [
+          0.9258374170417812,
+          1.377953495282835
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 9337
+      },
+      "1 o 2": {
+        "envios_grupo": 18386,
+        "envios_NFE": 12190,
+        "OR": 1.1843985472096954,
+        "IC95_analitico": [
+          1.098676240126463,
+          1.2768091885476363
+        ],
+        "IC95_por_genes": [
+          1.0381354147123794,
+          1.355659026409162
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 26473
+      },
+      "3 o más": {
+        "envios_grupo": 28944,
+        "envios_NFE": 42570,
+        "OR": 0.8206271298299461,
+        "IC95_analitico": [
+          0.7577022237732214,
+          0.8887777613471688
+        ],
+        "IC95_por_genes": [
+          0.7286454318975258,
+          0.892930319866195
+        ],
+        "envios_en_casillas_con_los_dos_grupos": 46088
+      }
+    },
+    "ponderacion_laboratorios": 56,
+    "ponderacion_%_de_envios_conservados": {
+      "grupo": 98.09222456607823,
+      "NFE": 97.11563048703567
+    }
+  }
+}

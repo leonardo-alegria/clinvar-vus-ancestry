@@ -1,0 +1,475 @@
+{
+  "poblacion": "envíos VUS o B/LB con AF máxima entre 5 grupos en 0,1-1 % y máximo en NFE (definición anterior)",
+  "bootstrap_por_gen": 200,
+  "semilla": 2026,
+  "archivo_de_envios": "envios.parquet",
+  "envios_sin_dato": {
+    "AC": 0,
+    "AF_fin": 0,
+    "nhomalt": 0
+  },
+  "descripcion": {
+    "asj": {
+      "envios": 13271,
+      "variantes": 3035,
+      "genes": 2264,
+      "VUS_%": 11.129530555346244,
+      "mediana_AF_NFE_%": 0.338449,
+      "mediana_AF_maxima_real_%": 0.7997249999999999,
+      "mediana_razon_AF_maxima_real_entre_AF_NFE": 2.1366495885732033,
+      "AF_maxima_real_>=1%_fraccion": 0.4048677567628664,
+      "AF_maxima_real_>=5%_fraccion": 0.004445784040388818,
+      "mediana_AF_global_%": 0.306479,
+      "mediana_alelos_observados": 4445.0,
+      "mediana_homocigotos_total": 11.0,
+      "con_algun_homocigoto": 0.9857584206163816,
+      "mediana_homocigotos_NFE": 8.0,
+      "con_algun_homocigoto_NFE": 0.9533569437118529,
+      "mediana_homocigotos_en_el_grupo_de_maximo": 1.0,
+      "con_algun_homocigoto_en_el_grupo_de_maximo": 0.5903096978373898,
+      "mediana_envios_por_variante": 8.0,
+      "media_envios_por_variante": 9.572526561675835,
+      "consecuencia_%": {
+        "missense": 50.998417602290715,
+        "sinonima": 33.44133825634843,
+        "intron": 13.322281666792254,
+        "UTR": 1.5974681636651344,
+        "LoF": 0.29387386029688795,
+        "splicing": 0.21852158842589103,
+        "otra": 0.12809886218069474
+      },
+      "VUS_%_por_consecuencia": {
+        "LoF": 28.205128205128204,
+        "UTR": 17.92452830188679,
+        "intron": 5.147058823529411,
+        "missense": 17.39066193853428,
+        "otra": 11.76470588235294,
+        "sinonima": 3.3123028391167195,
+        "splicing": 37.93103448275862
+      },
+      "VUS_%_por_subbanda_AF_NFE": {
+        "-12": 23.443579766536963,
+        "-11": 13.190954773869345,
+        "-10": 6.368051807879114,
+        "-9": 2.9723991507431
+      },
+      "reparto_por_subbanda_AF_NFE": {
+        "-12": 0.23238640645015446,
+        "-11": 0.23992163363725416,
+        "-10": 0.27925551955391453,
+        "-9": 0.24843644035867682
+      },
+      "grpmax_de_gnomAD": {
+        "nfe": 0.7649762640343606,
+        "mid": 0.23502373596563936
+      },
+      "grupo_de_FAF95_maxima_de_gnomAD": {
+        "nfe": 0.8477884108205862,
+        "mid": 0.15221158917941377
+      },
+      "mediana_AF_grpmax_%": 0.37869800000000003,
+      "mediana_FAF95_maxima_%": 0.350089
+    },
+    "fin": {
+      "envios": 20710,
+      "variantes": 5274,
+      "genes": 3418,
+      "VUS_%": 8.459681313375182,
+      "mediana_AF_NFE_%": 0.340109,
+      "mediana_AF_maxima_real_%": 0.906589,
+      "mediana_razon_AF_maxima_real_entre_AF_NFE": 2.3595404791878978,
+      "AF_maxima_real_>=1%_fraccion": 0.44992757122163207,
+      "AF_maxima_real_>=5%_fraccion": 0.012940608401738291,
+      "mediana_AF_global_%": 0.320851,
+      "mediana_alelos_observados": 4629.5,
+      "mediana_homocigotos_total": 15.0,
+      "con_algun_homocigoto": 0.982810236600676,
+      "mediana_homocigotos_NFE": 9.0,
+      "con_algun_homocigoto_NFE": 0.9567358763882182,
+      "mediana_homocigotos_en_el_grupo_de_maximo": 3.0,
+      "con_algun_homocigoto_en_el_grupo_de_maximo": 0.7752776436504104,
+      "mediana_envios_por_variante": 7.0,
+      "media_envios_por_variante": 8.865089328826654,
+      "consecuencia_%": {
+        "missense": 50.55045871559633,
+        "sinonima": 32.52052148720425,
+        "intron": 13.9835828102366,
+        "UTR": 1.5837759536455818,
+        "LoF": 0.8305166586190247,
+        "otra": 0.34282955094157413,
+        "splicing": 0.1883148237566393
+      },
+      "VUS_%_por_consecuencia": {
+        "LoF": 12.209302325581394,
+        "UTR": 15.548780487804878,
+        "intron": 4.316298342541437,
+        "missense": 12.933422485433182,
+        "otra": 16.901408450704224,
+        "sinonima": 2.7765404602821087,
+        "splicing": 5.128205128205128
+      },
+      "VUS_%_por_subbanda_AF_NFE": {
+        "-12": 16.66294393567121,
+        "-11": 10.05893909626719,
+        "-10": 5.610951495690383,
+        "-9": 3.0998851894374284
+      },
+      "reparto_por_subbanda_AF_NFE": {
+        "-12": 0.21617576050217285,
+        "-11": 0.24577498792853694,
+        "-10": 0.2857073877353935,
+        "-9": 0.2523418638338967
+      },
+      "grpmax_de_gnomAD": {
+        "nfe": 0.9494929985514244,
+        "mid": 0.05050700144857557
+      },
+      "grupo_de_FAF95_maxima_de_gnomAD": {
+        "nfe": 0.9759053597295992,
+        "mid": 0.02409464027040077
+      },
+      "mediana_AF_grpmax_%": 0.346996,
+      "mediana_FAF95_maxima_%": 0.33574899999999996
+    },
+    "mid": {
+      "envios": 7373,
+      "variantes": 1642,
+      "genes": 1366,
+      "VUS_%": 12.491523124915231,
+      "mediana_AF_NFE_%": 0.352245,
+      "mediana_AF_maxima_real_%": 0.728155,
+      "mediana_razon_AF_maxima_real_entre_AF_NFE": 1.8578011144449205,
+      "AF_maxima_real_>=1%_fraccion": 0.33202224332022245,
+      "AF_maxima_real_>=5%_fraccion": 0.0006781500067815,
+      "mediana_AF_global_%": 0.311194,
+      "mediana_alelos_observados": 4500.0,
+      "mediana_homocigotos_total": 13.0,
+      "con_algun_homocigoto": 0.9822324698223247,
+      "mediana_homocigotos_NFE": 9.0,
+      "con_algun_homocigoto_NFE": 0.958904109589041,
+      "mediana_homocigotos_en_el_grupo_de_maximo": 1.0,
+      "con_algun_homocigoto_en_el_grupo_de_maximo": 0.5201410552014105,
+      "mediana_envios_por_variante": 8.0,
+      "media_envios_por_variante": 9.543062525430626,
+      "consecuencia_%": {
+        "missense": 50.75274650752747,
+        "sinonima": 32.52407432524074,
+        "intron": 14.091957140919572,
+        "UTR": 2.00732402007324,
+        "LoF": 0.29838600298386003,
+        "splicing": 0.17631900176319001,
+        "otra": 0.14919300149193002
+      },
+      "VUS_%_por_consecuencia": {
+        "LoF": 13.636363636363635,
+        "UTR": 26.351351351351347,
+        "intron": 3.849855630413859,
+        "missense": 20.309994655264564,
+        "otra": 9.090909090909092,
+        "sinonima": 3.085904920767306,
+        "splicing": 30.76923076923077
+      },
+      "VUS_%_por_subbanda_AF_NFE": {
+        "-12": 30.65739570164349,
+        "-11": 13.977204559088182,
+        "-10": 5.8031569173630455,
+        "-9": 3.9593908629441623
+      },
+      "reparto_por_subbanda_AF_NFE": {
+        "-12": 0.2145666621456666,
+        "-11": 0.2260952122609521,
+        "-10": 0.2921470229214702,
+        "-9": 0.26719110267191104
+      },
+      "grpmax_de_gnomAD": {
+        "mid": 1.0
+      },
+      "grupo_de_FAF95_maxima_de_gnomAD": {
+        "mid": 0.716533297165333,
+        "nfe": 0.283466702834667
+      },
+      "mediana_AF_grpmax_%": 0.728155,
+      "mediana_FAF95_maxima_%": 0.583951
+    },
+    "resto_nfe": {
+      "envios": 58661,
+      "variantes": 13929,
+      "genes": 6412,
+      "VUS_%": 20.961115562298634,
+      "mediana_AF_NFE_%": 0.273217,
+      "mediana_AF_maxima_real_%": 0.273217,
+      "mediana_razon_AF_maxima_real_entre_AF_NFE": 1.0,
+      "AF_maxima_real_>=1%_fraccion": 0.0,
+      "AF_maxima_real_>=5%_fraccion": 0.0,
+      "mediana_AF_global_%": 0.224873,
+      "mediana_alelos_observados": 3256.0,
+      "mediana_homocigotos_total": 6.0,
+      "con_algun_homocigoto": 0.9334992584511004,
+      "mediana_homocigotos_NFE": 5.0,
+      "con_algun_homocigoto_NFE": 0.9169465232437224,
+      "mediana_homocigotos_en_el_grupo_de_maximo": 5.0,
+      "con_algun_homocigoto_en_el_grupo_de_maximo": 0.9169465232437224,
+      "mediana_envios_por_variante": 8.0,
+      "media_envios_por_variante": 9.362660029661956,
+      "consecuencia_%": {
+        "missense": 54.0512435860282,
+        "sinonima": 31.554184210974924,
+        "intron": 12.113670070404527,
+        "UTR": 1.4830977992192427,
+        "LoF": 0.3920833262303745,
+        "splicing": 0.22672644516799917,
+        "otra": 0.1789945619747362
+      },
+      "VUS_%_por_consecuencia": {
+        "LoF": 37.826086956521735,
+        "UTR": 27.816091954022987,
+        "intron": 7.993245144947932,
+        "missense": 32.4817863563251,
+        "otra": 30.476190476190478,
+        "sinonima": 5.386277687736358,
+        "splicing": 53.383458646616546
+      },
+      "VUS_%_por_subbanda_AF_NFE": {
+        "-12": 36.72597864768684,
+        "-11": 22.643035244962597,
+        "-10": 11.255710923439015,
+        "-9": 5.418054180541806
+      },
+      "reparto_por_subbanda_AF_NFE": {
+        "-12": 0.3113653023303387,
+        "-11": 0.25296193382315335,
+        "-10": 0.2462624230749561,
+        "-9": 0.1894103407715518
+      },
+      "grpmax_de_gnomAD": {
+        "nfe": 1.0
+      },
+      "grupo_de_FAF95_maxima_de_gnomAD": {
+        "nfe": 1.0
+      },
+      "mediana_AF_grpmax_%": 0.273217,
+      "mediana_FAF95_maxima_%": 0.265038
+    },
+    "fin_asj_mid_juntas": {
+      "envios": 41354,
+      "variantes": 9951,
+      "genes": 5136,
+      "VUS_%": 10.035304928181072,
+      "mediana_AF_NFE_%": 0.342008,
+      "mediana_AF_maxima_real_%": 0.8443164999999999,
+      "mediana_razon_AF_maxima_real_entre_AF_NFE": 2.173061114681573,
+      "AF_maxima_real_>=1%_fraccion": 0.41444600280504906,
+      "AF_maxima_real_>=5%_fraccion": 0.008028243942544857,
+      "mediana_AF_global_%": 0.3150545,
+      "mediana_alelos_observados": 4549.0,
+      "mediana_homocigotos_total": 13.0,
+      "con_algun_homocigoto": 0.9836533346230111,
+      "mediana_homocigotos_NFE": 9.0,
+      "con_algun_homocigoto_NFE": 0.9560381099772695,
+      "mediana_homocigotos_en_el_grupo_de_maximo": 1.0,
+      "con_algun_homocigoto_en_el_grupo_de_maximo": 0.6704309135754704,
+      "mediana_envios_por_variante": 7.0,
+      "media_envios_por_variante": 9.212990279054022,
+      "consecuencia_%": {
+        "missense": 50.73028002127968,
+        "sinonima": 32.81665618803501,
+        "intron": 13.790685302510036,
+        "UTR": 1.6636842868888138,
+        "LoF": 0.563427963437636,
+        "otra": 0.23939643081684966,
+        "splicing": 0.19586980703196788
+      },
+      "VUS_%_por_consecuencia": {
+        "LoF": 15.021459227467812,
+        "UTR": 18.6046511627907,
+        "intron": 4.488865509381028,
+        "missense": 15.687115687115687,
+        "otra": 15.151515151515152,
+        "sinonima": 3.0064107287598554,
+        "splicing": 20.98765432098765
+      },
+      "VUS_%_por_subbanda_AF_NFE": {
+        "-12": 21.371541069670783,
+        "-11": 11.719142943365858,
+        "-10": 5.8843508533582405,
+        "-9": 3.22119508243591
+      },
+      "reparto_por_subbanda_AF_NFE": {
+        "-12": 0.22109106736954104,
+        "-11": 0.2403878705808386,
+        "-10": 0.284785026841418,
+        "-9": 0.25373603520820237
+      },
+      "grpmax_de_gnomAD": {
+        "nfe": 0.720994341538908,
+        "mid": 0.27900565846109204
+      },
+      "grupo_de_FAF95_maxima_de_gnomAD": {
+        "nfe": 0.8113362673501958,
+        "mid": 0.18866373264980413
+      },
+      "mediana_AF_grpmax_%": 0.397863,
+      "mediana_FAF95_maxima_%": 0.365856
+    }
+  },
+  "OR_frente_al_resto_de_NFE": {
+    "fin": {
+      "a_lab_x_cons_x_subbanda_AF_NFE": {
+        "OR": 0.3498610896145184,
+        "IC95": [
+          0.3125948643932737,
+          0.392083337858756
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 61665,
+        "fraccion_del_grupo_en_esos_estratos": 0.763640753259295
+      },
+      "b_lab_x_cons_x_subbanda_AF_maxima_real": {
+        "OR": 1.0219294841313424,
+        "IC95": [
+          0.855508972770172,
+          1.165167574623984
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 54068,
+        "fraccion_del_grupo_en_esos_estratos": 0.3916465475615645
+      },
+      "c_a_mas_homocigotos": {
+        "OR": 0.40809891938051623,
+        "IC95": [
+          0.3643027963530072,
+          0.4587064720692508
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 56567,
+        "fraccion_del_grupo_en_esos_estratos": 0.6848382423949783
+      },
+      "d_b_mas_homocigotos": {
+        "OR": 0.8200332528448918,
+        "IC95": [
+          0.6952563612111634,
+          0.9774319666776444
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 47494,
+        "fraccion_del_grupo_en_esos_estratos": 0.3037180106228875
+      }
+    },
+    "asj": {
+      "a_lab_x_cons_x_subbanda_AF_NFE": {
+        "OR": 0.4800072594434189,
+        "IC95": [
+          0.43808762463138584,
+          0.5390507993266048
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 54602,
+        "fraccion_del_grupo_en_esos_estratos": 0.7416170597543515
+      },
+      "b_lab_x_cons_x_subbanda_AF_maxima_real": {
+        "OR": 1.457701856100586,
+        "IC95": [
+          1.279981360791649,
+          1.7206152650008053
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 49580,
+        "fraccion_del_grupo_en_esos_estratos": 0.4119508703187401
+      },
+      "c_a_mas_homocigotos": {
+        "OR": 0.5354552145394276,
+        "IC95": [
+          0.47048937353145165,
+          0.6033316733394135
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 50071,
+        "fraccion_del_grupo_en_esos_estratos": 0.6771155150327782
+      },
+      "d_b_mas_homocigotos": {
+        "OR": 1.0916758201882104,
+        "IC95": [
+          0.917810276372743,
+          1.3075026874899873
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 42822,
+        "fraccion_del_grupo_en_esos_estratos": 0.3194182804611559
+      }
+    },
+    "mid": {
+      "a_lab_x_cons_x_subbanda_AF_NFE": {
+        "OR": 0.5813242955697245,
+        "IC95": [
+          0.48671389906642254,
+          0.6966862527165371
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 49621,
+        "fraccion_del_grupo_en_esos_estratos": 0.7307744473077444
+      },
+      "b_lab_x_cons_x_subbanda_AF_maxima_real": {
+        "OR": 1.3957760464732467,
+        "IC95": [
+          1.120967097944955,
+          1.6995675821983858
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 46938,
+        "fraccion_del_grupo_en_esos_estratos": 0.46900854469008546
+      },
+      "c_a_mas_homocigotos": {
+        "OR": 0.6452146475218188,
+        "IC95": [
+          0.5262700829618063,
+          0.7601356049249341
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 45259,
+        "fraccion_del_grupo_en_esos_estratos": 0.6732673267326733
+      },
+      "d_b_mas_homocigotos": {
+        "OR": 1.0799860124781602,
+        "IC95": [
+          0.8828595736579128,
+          1.380659035322445
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 40393,
+        "fraccion_del_grupo_en_esos_estratos": 0.38586735385867355
+      }
+    },
+    "fin_asj_mid_juntas": {
+      "a_lab_x_cons_x_subbanda_AF_NFE": {
+        "OR": 0.42965725802606075,
+        "IC95": [
+          0.39213490886554037,
+          0.46751631120594156
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 77978,
+        "fraccion_del_grupo_en_esos_estratos": 0.764907868646322
+      },
+      "b_lab_x_cons_x_subbanda_AF_maxima_real": {
+        "OR": 1.190929844885729,
+        "IC95": [
+          1.0827785830834769,
+          1.3603440097854103
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 65486,
+        "fraccion_del_grupo_en_esos_estratos": 0.4346858828650191
+      },
+      "c_a_mas_homocigotos": {
+        "OR": 0.4954129104057487,
+        "IC95": [
+          0.4521638161580324,
+          0.5413555834097532
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 72020,
+        "fraccion_del_grupo_en_esos_estratos": 0.6972965130338057
+      },
+      "d_b_mas_homocigotos": {
+        "OR": 0.9398164637002886,
+        "IC95": [
+          0.8420112923276408,
+          1.0714953161471688
+        ],
+        "envios_en_estratos_con_los_dos_grupos": 57012,
+        "fraccion_del_grupo_en_esos_estratos": 0.3418774483725879
+      }
+    }
+  },
+  "reparto_%": {
+    "resto_nfe": 58.65220216967455,
+    "fin": 20.706893965905117,
+    "asj": 13.269009648552718,
+    "mid": 7.371894215867619
+  }
+}

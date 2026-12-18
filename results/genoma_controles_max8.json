@@ -1,0 +1,590 @@
+{
+  "controles": {
+    "banda": "AF máxima 0,1-1 %",
+    "bootstrap_por_gen": 500,
+    "n_envios": 320157,
+    "fraccion_en_genes_clinicos": 0.722,
+    "fraccion_con_panel_de_expertos": 0.0217,
+    "comparaciones": {
+      "AMR_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.07,
+          "IC95": [
+            0.99,
+            1.15
+          ],
+          "estratos_informativos": 463,
+          "envios_en_estratos": 66234
+        },
+        "mas_gen": {
+          "OR": 1.36,
+          "IC95": [
+            1.16,
+            1.57
+          ],
+          "estratos_informativos": 903,
+          "envios_en_estratos": 3813
+        },
+        "mas_numero_de_envios": {
+          "OR": 0.88,
+          "IC95": [
+            0.81,
+            0.97
+          ],
+          "estratos_informativos": 730,
+          "envios_en_estratos": 58448
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.34,
+          "IC95": [
+            1.09,
+            1.62
+          ],
+          "estratos_informativos": 506,
+          "envios_en_estratos": 2154
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.1,
+          "IC95": [
+            1.0,
+            1.2
+          ],
+          "estratos_informativos": 422,
+          "envios_en_estratos": 46267
+        },
+        "resto_de_genes": {
+          "OR": 1.02,
+          "IC95": [
+            0.89,
+            1.17
+          ],
+          "estratos_informativos": 174,
+          "envios_en_estratos": 15875
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.05,
+          "IC95": [
+            0.97,
+            1.13
+          ],
+          "estratos_informativos": 439,
+          "envios_en_estratos": 64474
+        }
+      },
+      "AFR_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.47,
+          "IC95": [
+            1.4,
+            1.58
+          ],
+          "estratos_informativos": 679,
+          "envios_en_estratos": 164188
+        },
+        "mas_gen": {
+          "OR": 1.97,
+          "IC95": [
+            1.77,
+            2.25
+          ],
+          "estratos_informativos": 2243,
+          "envios_en_estratos": 11631
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.17,
+          "IC95": [
+            1.09,
+            1.28
+          ],
+          "estratos_informativos": 1076,
+          "envios_en_estratos": 146647
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.83,
+          "IC95": [
+            1.61,
+            2.17
+          ],
+          "estratos_informativos": 1282,
+          "envios_en_estratos": 6537
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.53,
+          "IC95": [
+            1.42,
+            1.65
+          ],
+          "estratos_informativos": 622,
+          "envios_en_estratos": 114324
+        },
+        "resto_de_genes": {
+          "OR": 1.22,
+          "IC95": [
+            1.1,
+            1.36
+          ],
+          "estratos_informativos": 246,
+          "envios_en_estratos": 43159
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.45,
+          "IC95": [
+            1.37,
+            1.56
+          ],
+          "estratos_informativos": 654,
+          "envios_en_estratos": 160621
+        }
+      },
+      "EAS_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.67,
+          "IC95": [
+            1.57,
+            1.78
+          ],
+          "estratos_informativos": 580,
+          "envios_en_estratos": 98634
+        },
+        "mas_gen": {
+          "OR": 2.18,
+          "IC95": [
+            1.95,
+            2.45
+          ],
+          "estratos_informativos": 1827,
+          "envios_en_estratos": 7944
+        },
+        "mas_numero_de_envios": {
+          "OR": 1.28,
+          "IC95": [
+            1.18,
+            1.38
+          ],
+          "estratos_informativos": 878,
+          "envios_en_estratos": 84506
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.73,
+          "IC95": [
+            1.44,
+            2.12
+          ],
+          "estratos_informativos": 692,
+          "envios_en_estratos": 3246
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.72,
+          "IC95": [
+            1.59,
+            1.86
+          ],
+          "estratos_informativos": 527,
+          "envios_en_estratos": 70305
+        },
+        "resto_de_genes": {
+          "OR": 1.46,
+          "IC95": [
+            1.32,
+            1.63
+          ],
+          "estratos_informativos": 212,
+          "envios_en_estratos": 22792
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.66,
+          "IC95": [
+            1.56,
+            1.76
+          ],
+          "estratos_informativos": 561,
+          "envios_en_estratos": 96303
+        }
+      },
+      "SAS_vs_NFE": {
+        "laboratorio_x_cons_x_subbanda": {
+          "OR": 1.17,
+          "IC95": [
+            1.09,
+            1.24
+          ],
+          "estratos_informativos": 583,
+          "envios_en_estratos": 93815
+        },
+        "mas_gen": {
+          "OR": 1.65,
+          "IC95": [
+            1.41,
+            1.86
+          ],
+          "estratos_informativos": 1391,
+          "envios_en_estratos": 6209
+        },
+        "mas_numero_de_envios": {
+          "OR": 0.97,
+          "IC95": [
+            0.89,
+            1.04
+          ],
+          "estratos_informativos": 906,
+          "envios_en_estratos": 82447
+        },
+        "mas_gen_y_numero_de_envios": {
+          "OR": 1.75,
+          "IC95": [
+            1.45,
+            2.11
+          ],
+          "estratos_informativos": 646,
+          "envios_en_estratos": 2923
+        },
+        "solo_genes_clinicos": {
+          "OR": 1.21,
+          "IC95": [
+            1.13,
+            1.32
+          ],
+          "estratos_informativos": 533,
+          "envios_en_estratos": 67392
+        },
+        "resto_de_genes": {
+          "OR": 1.09,
+          "IC95": [
+            0.97,
+            1.23
+          ],
+          "estratos_informativos": 211,
+          "envios_en_estratos": 21219
+        },
+        "sin_variantes_con_panel_de_expertos": {
+          "OR": 1.13,
+          "IC95": [
+            1.05,
+            1.2
+          ],
+          "estratos_informativos": 571,
+          "envios_en_estratos": 91756
+        }
+      }
+    }
+  },
+  "contrafactual": {
+    "AF_maxima_0,1-1%__lab_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 24028,
+          "cobertura_estratos_con_NFE": 0.978,
+          "envios_VUS": 6854,
+          "VUS_observadas_en_estratos_cubiertos": 6599,
+          "VUS_esperadas_con_tasa_NFE": 6501,
+          "VUS_de_mas": 98,
+          "VUS_de_mas_IC95": [
+            -91,
+            304
+          ],
+          "porcentaje_de_las_VUS_observadas": 1.5
+        },
+        "AFR": {
+          "envios": 131928,
+          "cobertura_estratos_con_NFE": 0.978,
+          "envios_VUS": 30715,
+          "VUS_observadas_en_estratos_cubiertos": 29587,
+          "VUS_esperadas_con_tasa_NFE": 25071,
+          "VUS_de_mas": 4516,
+          "VUS_de_mas_IC95": [
+            3803,
+            5232
+          ],
+          "porcentaje_de_las_VUS_observadas": 15.3
+        },
+        "EAS": {
+          "envios": 51498,
+          "cobertura_estratos_con_NFE": 0.96,
+          "envios_VUS": 15585,
+          "VUS_observadas_en_estratos_cubiertos": 14566,
+          "VUS_esperadas_con_tasa_NFE": 11978,
+          "VUS_de_mas": 2588,
+          "VUS_de_mas_IC95": [
+            2195,
+            3019
+          ],
+          "porcentaje_de_las_VUS_observadas": 17.8
+        },
+        "SAS": {
+          "envios": 54042,
+          "cobertura_estratos_con_NFE": 0.973,
+          "envios_VUS": 12809,
+          "VUS_observadas_en_estratos_cubiertos": 12101,
+          "VUS_esperadas_con_tasa_NFE": 11613,
+          "VUS_de_mas": 488,
+          "VUS_de_mas_IC95": [
+            195,
+            807
+          ],
+          "porcentaje_de_las_VUS_observadas": 4.0
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 7690,
+        "IC95": [
+          6367,
+          9073
+        ],
+        "porcentaje_de_las_VUS_observadas": 12.2
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 20368,
+        "amr": 4100,
+        "eas": 9883,
+        "nfe": 5604,
+        "sas": 8377
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 195824,
+          "cobertura_estratos_con_NFE": 0.988,
+          "envios_VUS": 116540,
+          "VUS_observadas_en_estratos_cubiertos": 114997,
+          "VUS_esperadas_con_tasa_NFE": 112221,
+          "VUS_de_mas": 2776,
+          "VUS_de_mas_IC95": [
+            1950,
+            3792
+          ],
+          "porcentaje_de_las_VUS_observadas": 2.4
+        },
+        "AFR": {
+          "envios": 329822,
+          "cobertura_estratos_con_NFE": 0.985,
+          "envios_VUS": 151805,
+          "VUS_observadas_en_estratos_cubiertos": 149324,
+          "VUS_esperadas_con_tasa_NFE": 141493,
+          "VUS_de_mas": 7831,
+          "VUS_de_mas_IC95": [
+            6616,
+            9252
+          ],
+          "porcentaje_de_las_VUS_observadas": 5.2
+        },
+        "EAS": {
+          "envios": 199802,
+          "cobertura_estratos_con_NFE": 0.974,
+          "envios_VUS": 107021,
+          "VUS_observadas_en_estratos_cubiertos": 103830,
+          "VUS_esperadas_con_tasa_NFE": 100234,
+          "VUS_de_mas": 3596,
+          "VUS_de_mas_IC95": [
+            2750,
+            4712
+          ],
+          "porcentaje_de_las_VUS_observadas": 3.5
+        },
+        "SAS": {
+          "envios": 184327,
+          "cobertura_estratos_con_NFE": 0.98,
+          "envios_VUS": 90916,
+          "VUS_observadas_en_estratos_cubiertos": 88615,
+          "VUS_esperadas_con_tasa_NFE": 87036,
+          "VUS_de_mas": 1579,
+          "VUS_de_mas_IC95": [
+            845,
+            2388
+          ],
+          "porcentaje_de_las_VUS_observadas": 1.8
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 15783,
+        "IC95": [
+          12524,
+          19666
+        ],
+        "porcentaje_de_las_VUS_observadas": 3.5
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 104718,
+        "amr": 78538,
+        "eas": 76654,
+        "nfe": 54783,
+        "sas": 64787
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_cons_x_subbanda__min20": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 20,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 195824,
+          "cobertura_estratos_con_NFE": 0.97,
+          "envios_VUS": 116540,
+          "VUS_observadas_en_estratos_cubiertos": 113035,
+          "VUS_esperadas_con_tasa_NFE": 110323,
+          "VUS_de_mas": 2712,
+          "VUS_de_mas_IC95": [
+            1988,
+            3754
+          ],
+          "porcentaje_de_las_VUS_observadas": 2.4
+        },
+        "AFR": {
+          "envios": 329822,
+          "cobertura_estratos_con_NFE": 0.96,
+          "envios_VUS": 151805,
+          "VUS_observadas_en_estratos_cubiertos": 146421,
+          "VUS_esperadas_con_tasa_NFE": 138787,
+          "VUS_de_mas": 7634,
+          "VUS_de_mas_IC95": [
+            6534,
+            9188
+          ],
+          "porcentaje_de_las_VUS_observadas": 5.2
+        },
+        "EAS": {
+          "envios": 199802,
+          "cobertura_estratos_con_NFE": 0.952,
+          "envios_VUS": 107021,
+          "VUS_observadas_en_estratos_cubiertos": 101706,
+          "VUS_esperadas_con_tasa_NFE": 98235,
+          "VUS_de_mas": 3471,
+          "VUS_de_mas_IC95": [
+            2672,
+            4558
+          ],
+          "porcentaje_de_las_VUS_observadas": 3.4
+        },
+        "SAS": {
+          "envios": 184327,
+          "cobertura_estratos_con_NFE": 0.955,
+          "envios_VUS": 90916,
+          "VUS_observadas_en_estratos_cubiertos": 86521,
+          "VUS_esperadas_con_tasa_NFE": 85013,
+          "VUS_de_mas": 1508,
+          "VUS_de_mas_IC95": [
+            799,
+            2409
+          ],
+          "porcentaje_de_las_VUS_observadas": 1.7
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 15325,
+        "IC95": [
+          12175,
+          19825
+        ],
+        "porcentaje_de_las_VUS_observadas": 3.4
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 104718,
+        "amr": 78538,
+        "eas": 76654,
+        "nfe": 54783,
+        "sas": 64787
+      }
+    },
+    "AF_maxima_0,01-1%__lab_x_gen_x_cons_x_subbanda": {
+      "conjunto": "envíos VUS o B/LB con AF máxima en [0.0001, 0.01)",
+      "estratos": [
+        "lab",
+        "gene_name",
+        "cons",
+        "sb"
+      ],
+      "minimo_de_envios_NFE_por_estrato": 5,
+      "bootstrap_por_gen": 500,
+      "por_grupo": {
+        "AMR": {
+          "envios": 195824,
+          "cobertura_estratos_con_NFE": 0.102,
+          "envios_VUS": 116540,
+          "VUS_observadas_en_estratos_cubiertos": 13841,
+          "VUS_esperadas_con_tasa_NFE": 13086,
+          "VUS_de_mas": 755,
+          "VUS_de_mas_IC95": [
+            330,
+            1299
+          ],
+          "porcentaje_de_las_VUS_observadas": 5.5
+        },
+        "AFR": {
+          "envios": 329822,
+          "cobertura_estratos_con_NFE": 0.07,
+          "envios_VUS": 151805,
+          "VUS_observadas_en_estratos_cubiertos": 14363,
+          "VUS_esperadas_con_tasa_NFE": 13343,
+          "VUS_de_mas": 1020,
+          "VUS_de_mas_IC95": [
+            339,
+            2137
+          ],
+          "porcentaje_de_las_VUS_observadas": 7.1
+        },
+        "EAS": {
+          "envios": 199802,
+          "cobertura_estratos_con_NFE": 0.093,
+          "envios_VUS": 107021,
+          "VUS_observadas_en_estratos_cubiertos": 11811,
+          "VUS_esperadas_con_tasa_NFE": 11105,
+          "VUS_de_mas": 706,
+          "VUS_de_mas_IC95": [
+            246,
+            1377
+          ],
+          "porcentaje_de_las_VUS_observadas": 6.0
+        },
+        "SAS": {
+          "envios": 184327,
+          "cobertura_estratos_con_NFE": 0.081,
+          "envios_VUS": 90916,
+          "VUS_observadas_en_estratos_cubiertos": 9258,
+          "VUS_esperadas_con_tasa_NFE": 8711,
+          "VUS_de_mas": 547,
+          "VUS_de_mas_IC95": [
+            198,
+            1039
+          ],
+          "porcentaje_de_las_VUS_observadas": 5.9
+        }
+      },
+      "total_cuatro_grupos": {
+        "VUS_de_mas": 3028,
+        "IC95": [
+          1100,
+          5813
+        ],
+        "porcentaje_de_las_VUS_observadas": 6.1
+      },
+      "variantes_distintas_con_envio_VUS": {
+        "afr": 104718,
+        "amr": 78538,
+        "eas": 76654,
+        "nfe": 54783,
+        "sas": 64787
+      }
+    }
+  }
+}

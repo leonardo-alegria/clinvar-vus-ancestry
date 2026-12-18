@@ -1,0 +1,61 @@
+# Only the files needed to reproduce the preprint are versioned (allow-list).
+# Everything else in this folder (data caches, earlier experiments, internal notes) stays out of the repository.
+
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+
+# Analysis code
+!/src/
+/src/*
+!/src/genoma_*.py
+!/src/exp2_ampliado_analisis.py
+!/src/exp2_envios_analisis.py
+!/src/exp2_envios_construir.py
+!/src/exp2_envios_frecuencia.py
+!/src/figuras_preprint.py
+
+# Independent verification scripts (v10 is not part of the preprint)
+!/verificacion/
+/verificacion/*
+!/verificacion/v1_*.py
+!/verificacion/v2_*.py
+!/verificacion/v3_*.py
+!/verificacion/v4_*.py
+!/verificacion/v5_*.py
+!/verificacion/v6_*.py
+!/verificacion/v7_*.py
+!/verificacion/v8_*.py
+!/verificacion/v9_*.py
+!/verificacion/v11_*.py
+
+# Aggregate results (small JSON, CSV and Markdown files; no Parquet)
+!/results/
+/results/*
+!/results/genoma_*.json
+!/results/genoma_*.csv
+!/results/genoma_tablas_max8.md
+!/results/verificacion_*.json
+!/results/verificacion_comparacion.md
+!/results/precision_completa/
+
+# Figures (English versions used in the manuscript)
+!/figuras/
+/figuras/*
+!/figuras/en/
+
+# Manuscript sources and build scripts (English)
+!/docs/
+/docs/*
+!/docs/en/
+/docs/en/*
+!/docs/en/*_en.md
+/docs/en/manuscript_en.md
+!/docs/en/ensamblar_manuscrito.py
+!/docs/en/generar_pdf.py
+
+__pycache__/
+*.pyc
+*.parquet

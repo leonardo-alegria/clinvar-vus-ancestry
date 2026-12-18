@@ -1,0 +1,2097 @@
+{
+  "bootstrap": 1000,
+  "semilla": 2026,
+  "bandas": {
+    "0,1-1 %": {
+      "n_envios": 393054,
+      "n_variantes": 129878,
+      "n_laboratorios": 586,
+      "frac_vus_cruda": {
+        "afr": 0.2319,
+        "amr": 0.2525,
+        "eas": 0.2984,
+        "nfe": 0.1644,
+        "sas": 0.22
+      },
+      "n_por_grupo": {
+        "afr": 136512,
+        "amr": 35019,
+        "eas": 53195,
+        "nfe": 100015,
+        "sas": 68313
+      },
+      "comparaciones": {
+        "AMR_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.21,
+            "IC95": [
+              1.14,
+              1.28
+            ],
+            "estratos_informativos": 27,
+            "envios_en_estratos": 134986
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.2,
+            "IC95": [
+              1.12,
+              1.29
+            ],
+            "estratos_informativos": 593,
+            "envios_en_estratos": 109425
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.14,
+            "IC95": [
+              1.06,
+              1.23
+            ],
+            "estratos_informativos": 697,
+            "envios_en_estratos": 85302
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.2,
+            "IC95": [
+              1.11,
+              1.29
+            ],
+            "estratos_informativos": 507,
+            "envios_en_estratos": 100911
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.18,
+            "IC95": [
+              0.98,
+              1.41
+            ],
+            "estratos_informativos": 60,
+            "envios_en_estratos": 8568
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.18,
+            "IC95": [
+              1.09,
+              1.28
+            ],
+            "estratos_informativos": 579,
+            "envios_en_estratos": 97789
+          }
+        },
+        "AFR_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.95,
+            "IC95": [
+              1.85,
+              2.05
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 236527
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.95,
+            "IC95": [
+              1.84,
+              2.07
+            ],
+            "estratos_informativos": 767,
+            "envios_en_estratos": 204986
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.77,
+            "IC95": [
+              1.67,
+              1.87
+            ],
+            "estratos_informativos": 899,
+            "envios_en_estratos": 164205
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.97,
+            "IC95": [
+              1.86,
+              2.1
+            ],
+            "estratos_informativos": 652,
+            "envios_en_estratos": 191322
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.17,
+            "IC95": [
+              1.02,
+              1.33
+            ],
+            "estratos_informativos": 83,
+            "envios_en_estratos": 22388
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.95,
+            "IC95": [
+              1.83,
+              2.1
+            ],
+            "estratos_informativos": 740,
+            "envios_en_estratos": 176937
+          }
+        },
+        "EAS_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 2.27,
+            "IC95": [
+              2.17,
+              2.38
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 153210
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 2.12,
+            "IC95": [
+              2.0,
+              2.25
+            ],
+            "estratos_informativos": 655,
+            "envios_en_estratos": 137800
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.91,
+            "IC95": [
+              1.79,
+              2.02
+            ],
+            "estratos_informativos": 748,
+            "envios_en_estratos": 107907
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 2.11,
+            "IC95": [
+              1.99,
+              2.26
+            ],
+            "estratos_informativos": 556,
+            "envios_en_estratos": 129540
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.54,
+            "IC95": [
+              1.34,
+              1.77
+            ],
+            "estratos_informativos": 80,
+            "envios_en_estratos": 13940
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 2.04,
+            "IC95": [
+              1.91,
+              2.19
+            ],
+            "estratos_informativos": 624,
+            "envios_en_estratos": 118896
+          }
+        },
+        "SAS_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.38,
+            "IC95": [
+              1.31,
+              1.45
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 168328
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.37,
+            "IC95": [
+              1.3,
+              1.46
+            ],
+            "estratos_informativos": 712,
+            "envios_en_estratos": 142162
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.24,
+            "IC95": [
+              1.16,
+              1.32
+            ],
+            "estratos_informativos": 816,
+            "envios_en_estratos": 110639
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.37,
+            "IC95": [
+              1.29,
+              1.45
+            ],
+            "estratos_informativos": 605,
+            "envios_en_estratos": 132436
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.13,
+            "IC95": [
+              0.98,
+              1.32
+            ],
+            "estratos_informativos": 81,
+            "envios_en_estratos": 13821
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.36,
+            "IC95": [
+              1.27,
+              1.45
+            ],
+            "estratos_informativos": 678,
+            "envios_en_estratos": 124297
+          }
+        }
+      },
+      "por_laboratorio": {
+        "Labcorp Genetics (formerly Invitae), Labcorp": {
+          "n_envios": 76309,
+          "frac_vus": 0.085,
+          "frac_vus_por_grupo": {
+            "afr": 0.075,
+            "amr": 0.102,
+            "eas": 0.126,
+            "nfe": 0.058,
+            "sas": 0.082
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.208,
+            "amr": 0.194,
+            "eas": 0.248,
+            "nfe": 0.133,
+            "sas": 0.213
+          },
+          "mediana_anio": 2025.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.01,
+              "IC95": [
+                0.89,
+                1.13
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 14056
+            },
+            "AFR": {
+              "OR": 1.77,
+              "IC95": [
+                1.6,
+                1.97
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 30255
+            },
+            "EAS": {
+              "OR": 2.35,
+              "IC95": [
+                2.11,
+                2.62
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 24507
+            },
+            "SAS": {
+              "OR": 1.21,
+              "IC95": [
+                1.08,
+                1.35
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 19031
+            }
+          }
+        },
+        "Ambry Genetics": {
+          "n_envios": 42740,
+          "frac_vus": 0.675,
+          "frac_vus_por_grupo": {
+            "afr": 0.702,
+            "amr": 0.686,
+            "eas": 0.682,
+            "nfe": 0.58,
+            "sas": 0.656
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.14,
+            "amr": 0.113,
+            "eas": 0.133,
+            "nfe": 0.05,
+            "sas": 0.111
+          },
+          "mediana_anio": 2024.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.24,
+              "IC95": [
+                1.1,
+                1.39
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 8620
+            },
+            "AFR": {
+              "OR": 1.88,
+              "IC95": [
+                1.72,
+                2.04
+              ],
+              "estratos_informativos": 22,
+              "envios_en_estratos": 22991
+            },
+            "EAS": {
+              "OR": 1.71,
+              "IC95": [
+                1.52,
+                1.89
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 11490
+            },
+            "SAS": {
+              "OR": 1.23,
+              "IC95": [
+                1.12,
+                1.36
+              ],
+              "estratos_informativos": 21,
+              "envios_en_estratos": 12014
+            }
+          }
+        },
+        "PreventionGenetics, part of Exact Sciences": {
+          "n_envios": 38346,
+          "frac_vus": 0.051,
+          "frac_vus_por_grupo": {
+            "afr": 0.044,
+            "amr": 0.067,
+            "eas": 0.078,
+            "nfe": 0.047,
+            "sas": 0.043
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.112,
+            "amr": 0.101,
+            "eas": 0.092,
+            "nfe": 0.082,
+            "sas": 0.094
+          },
+          "mediana_anio": 2022.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.05,
+              "IC95": [
+                0.83,
+                1.3
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 9259
+            },
+            "AFR": {
+              "OR": 1.49,
+              "IC95": [
+                1.27,
+                1.75
+              ],
+              "estratos_informativos": 23,
+              "envios_en_estratos": 19531
+            },
+            "EAS": {
+              "OR": 2.02,
+              "IC95": [
+                1.71,
+                2.4
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 12717
+            },
+            "SAS": {
+              "OR": 1.08,
+              "IC95": [
+                0.9,
+                1.29
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 11885
+            }
+          }
+        },
+        "Blueprint Genetics": {
+          "n_envios": 38179,
+          "frac_vus": 0.075,
+          "frac_vus_por_grupo": {
+            "afr": 0.068,
+            "amr": 0.083,
+            "eas": 0.113,
+            "nfe": 0.055,
+            "sas": 0.077
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.103,
+            "amr": 0.081,
+            "eas": 0.105,
+            "nfe": 0.084,
+            "sas": 0.107
+          },
+          "mediana_anio": 2024.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.29,
+              "IC95": [
+                1.08,
+                1.55
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 9513
+            },
+            "AFR": {
+              "OR": 2.59,
+              "IC95": [
+                2.25,
+                2.99
+              ],
+              "estratos_informativos": 25,
+              "envios_en_estratos": 22308
+            },
+            "EAS": {
+              "OR": 3.52,
+              "IC95": [
+                3.05,
+                4.1
+              ],
+              "estratos_informativos": 23,
+              "envios_en_estratos": 13904
+            },
+            "SAS": {
+              "OR": 1.94,
+              "IC95": [
+                1.66,
+                2.28
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 13679
+            }
+          }
+        },
+        "CeGaT Center for Human Genetics Tuebingen": {
+          "n_envios": 29763,
+          "frac_vus": 0.043,
+          "frac_vus_por_grupo": {
+            "afr": 0.046,
+            "amr": 0.048,
+            "eas": 0.086,
+            "nfe": 0.032,
+            "sas": 0.046
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.046,
+            "amr": 0.081,
+            "eas": 0.034,
+            "nfe": 0.131,
+            "sas": 0.084
+          },
+          "mediana_anio": 2025.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.04,
+              "IC95": [
+                0.83,
+                1.28
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 12455
+            },
+            "AFR": {
+              "OR": 2.75,
+              "IC95": [
+                2.27,
+                3.36
+              ],
+              "estratos_informativos": 22,
+              "envios_en_estratos": 19208
+            },
+            "EAS": {
+              "OR": 3.84,
+              "IC95": [
+                2.96,
+                4.93
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 14763
+            },
+            "SAS": {
+              "OR": 1.63,
+              "IC95": [
+                1.37,
+                1.92
+              ],
+              "estratos_informativos": 23,
+              "envios_en_estratos": 18658
+            }
+          }
+        },
+        "GeneDx": {
+          "n_envios": 25344,
+          "frac_vus": 0.23,
+          "frac_vus_por_grupo": {
+            "afr": 0.25,
+            "amr": 0.261,
+            "eas": 0.286,
+            "nfe": 0.164,
+            "sas": 0.218
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.075,
+            "amr": 0.067,
+            "eas": 0.056,
+            "nfe": 0.059,
+            "sas": 0.057
+          },
+          "mediana_anio": 2020.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.28,
+              "IC95": [
+                1.11,
+                1.48
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 8145
+            },
+            "AFR": {
+              "OR": 2.58,
+              "IC95": [
+                2.24,
+                2.97
+              ],
+              "estratos_informativos": 25,
+              "envios_en_estratos": 16095
+            },
+            "EAS": {
+              "OR": 2.39,
+              "IC95": [
+                2.01,
+                2.87
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 8772
+            },
+            "SAS": {
+              "OR": 1.45,
+              "IC95": [
+                1.25,
+                1.69
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 9645
+            }
+          }
+        },
+        "Illumina Laboratory Services, Illumina": {
+          "n_envios": 22661,
+          "frac_vus": 0.489,
+          "frac_vus_por_grupo": {
+            "afr": 0.449,
+            "amr": 0.538,
+            "eas": 0.549,
+            "nfe": 0.468,
+            "sas": 0.475
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.037,
+            "amr": 0.048,
+            "eas": 0.1,
+            "nfe": 0.063,
+            "sas": 0.062
+          },
+          "mediana_anio": 2018.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.0,
+              "IC95": [
+                0.87,
+                1.14
+              ],
+              "estratos_informativos": 18,
+              "envios_en_estratos": 7963
+            },
+            "AFR": {
+              "OR": 1.34,
+              "IC95": [
+                1.21,
+                1.49
+              ],
+              "estratos_informativos": 21,
+              "envios_en_estratos": 11365
+            },
+            "EAS": {
+              "OR": 1.54,
+              "IC95": [
+                1.4,
+                1.68
+              ],
+              "estratos_informativos": 22,
+              "envios_en_estratos": 11605
+            },
+            "SAS": {
+              "OR": 1.12,
+              "IC95": [
+                1.02,
+                1.23
+              ],
+              "estratos_informativos": 24,
+              "envios_en_estratos": 10522
+            }
+          }
+        },
+        "Breakthrough Genomics, Breakthrough Genomics": {
+          "n_envios": 15582,
+          "frac_vus": 0.076,
+          "frac_vus_por_grupo": {
+            "afr": 0.071,
+            "amr": 0.123,
+            "eas": 0.125,
+            "nfe": 0.059,
+            "sas": 0.089
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.041,
+            "amr": 0.041,
+            "eas": 0.012,
+            "nfe": 0.057,
+            "sas": 0.032
+          },
+          "mediana_anio": NaN,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.11,
+              "IC95": [
+                0.86,
+                1.41
+              ],
+              "estratos_informativos": 23,
+              "envios_en_estratos": 7126
+            },
+            "AFR": {
+              "OR": 1.54,
+              "IC95": [
+                1.27,
+                1.84
+              ],
+              "estratos_informativos": 24,
+              "envios_en_estratos": 11289
+            },
+            "EAS": {
+              "OR": 1.9,
+              "IC95": [
+                1.41,
+                2.59
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 6276
+            },
+            "SAS": {
+              "OR": 1.17,
+              "IC95": [
+                0.95,
+                1.46
+              ],
+              "estratos_informativos": 22,
+              "envios_en_estratos": 7859
+            }
+          }
+        },
+        "Women's Health and Genetics/Laboratory Corporation of America, LabCorp": {
+          "n_envios": 9039,
+          "frac_vus": 0.154,
+          "frac_vus_por_grupo": {
+            "afr": 0.143,
+            "amr": 0.182,
+            "eas": 0.215,
+            "nfe": 0.127,
+            "sas": 0.157
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.027,
+            "amr": 0.025,
+            "eas": 0.021,
+            "nfe": 0.021,
+            "sas": 0.018
+          },
+          "mediana_anio": 2024.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.21,
+              "IC95": [
+                0.94,
+                1.54
+              ],
+              "estratos_informativos": 13,
+              "envios_en_estratos": 2651
+            },
+            "AFR": {
+              "OR": 1.78,
+              "IC95": [
+                1.44,
+                2.19
+              ],
+              "estratos_informativos": 19,
+              "envios_en_estratos": 4927
+            },
+            "EAS": {
+              "OR": 2.35,
+              "IC95": [
+                1.87,
+                3.0
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 2632
+            },
+            "SAS": {
+              "OR": 1.37,
+              "IC95": [
+                1.09,
+                1.74
+              ],
+              "estratos_informativos": 15,
+              "envios_en_estratos": 2885
+            }
+          }
+        },
+        "Mayo Clinic Laboratories, Mayo Clinic": {
+          "n_envios": 8484,
+          "frac_vus": 0.227,
+          "frac_vus_por_grupo": {
+            "afr": 0.255,
+            "amr": 0.302,
+            "eas": 0.354,
+            "nfe": 0.161,
+            "sas": 0.238
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.021,
+            "amr": 0.022,
+            "eas": 0.01,
+            "nfe": 0.033,
+            "sas": 0.014
+          },
+          "mediana_anio": 2025.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.84,
+              "IC95": [
+                1.46,
+                2.3
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 3731
+            },
+            "AFR": {
+              "OR": 2.91,
+              "IC95": [
+                2.5,
+                3.44
+              ],
+              "estratos_informativos": 21,
+              "envios_en_estratos": 6208
+            },
+            "EAS": {
+              "OR": 3.27,
+              "IC95": [
+                2.61,
+                4.26
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 3088
+            },
+            "SAS": {
+              "OR": 1.7,
+              "IC95": [
+                1.39,
+                2.07
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 3856
+            }
+          }
+        },
+        "Eurofins Ntd Llc (ga)": {
+          "n_envios": 8158,
+          "frac_vus": 0.498,
+          "frac_vus_por_grupo": {
+            "afr": 0.526,
+            "amr": 0.611,
+            "eas": 0.608,
+            "nfe": 0.391,
+            "sas": 0.496
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.025,
+            "amr": 0.021,
+            "eas": 0.013,
+            "nfe": 0.023,
+            "sas": 0.015
+          },
+          "mediana_anio": 2016.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.46,
+              "IC95": [
+                1.19,
+                1.83
+              ],
+              "estratos_informativos": 15,
+              "envios_en_estratos": 3023
+            },
+            "AFR": {
+              "OR": 3.05,
+              "IC95": [
+                2.49,
+                3.81
+              ],
+              "estratos_informativos": 17,
+              "envios_en_estratos": 5696
+            },
+            "EAS": {
+              "OR": 2.87,
+              "IC95": [
+                2.24,
+                3.67
+              ],
+              "estratos_informativos": 17,
+              "envios_en_estratos": 2976
+            },
+            "SAS": {
+              "OR": 1.94,
+              "IC95": [
+                1.55,
+                2.48
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 3351
+            }
+          }
+        },
+        "ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories": {
+          "n_envios": 5671,
+          "frac_vus": 0.174,
+          "frac_vus_por_grupo": {
+            "afr": 0.17,
+            "amr": 0.252,
+            "eas": 0.226,
+            "nfe": 0.141,
+            "sas": 0.192
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.014,
+            "amr": 0.017,
+            "eas": 0.008,
+            "nfe": 0.022,
+            "sas": 0.009
+          },
+          "mediana_anio": 2024.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.63,
+              "IC95": [
+                1.23,
+                2.07
+              ],
+              "estratos_informativos": 12,
+              "envios_en_estratos": 2308
+            },
+            "AFR": {
+              "OR": 2.18,
+              "IC95": [
+                1.7,
+                2.84
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 3647
+            },
+            "EAS": {
+              "OR": 2.1,
+              "IC95": [
+                1.51,
+                3.0
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 2172
+            },
+            "SAS": {
+              "OR": 1.73,
+              "IC95": [
+                1.26,
+                2.24
+              ],
+              "estratos_informativos": 13,
+              "envios_en_estratos": 2509
+            }
+          }
+        },
+        "Fulgent Genetics, Fulgent Genetics": {
+          "n_envios": 5319,
+          "frac_vus": 0.365,
+          "frac_vus_por_grupo": {
+            "afr": 0.297,
+            "amr": 0.431,
+            "eas": 0.502,
+            "nfe": 0.34,
+            "sas": 0.347
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.013,
+            "amr": 0.015,
+            "eas": 0.018,
+            "nfe": 0.012,
+            "sas": 0.013
+          },
+          "mediana_anio": 2021.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 0.9,
+              "IC95": [
+                0.64,
+                1.24
+              ],
+              "estratos_informativos": 12,
+              "envios_en_estratos": 1341
+            },
+            "AFR": {
+              "OR": 1.21,
+              "IC95": [
+                0.93,
+                1.58
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 2303
+            },
+            "EAS": {
+              "OR": 2.26,
+              "IC95": [
+                1.76,
+                2.94
+              ],
+              "estratos_informativos": 20,
+              "envios_en_estratos": 2127
+            },
+            "SAS": {
+              "OR": 0.88,
+              "IC95": [
+                0.63,
+                1.14
+              ],
+              "estratos_informativos": 15,
+              "envios_en_estratos": 1717
+            }
+          }
+        },
+        "Clinical Genetics DNA and cytogenetics Diagnostics Lab, Erasmus MC, Erasmus Medical Center": {
+          "n_envios": 4685,
+          "frac_vus": 0.089,
+          "frac_vus_por_grupo": {
+            "afr": 0.089,
+            "amr": 0.118,
+            "eas": 0.116,
+            "nfe": 0.078,
+            "sas": 0.104
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.007,
+            "amr": 0.011,
+            "eas": 0.004,
+            "nfe": 0.025,
+            "sas": 0.011
+          },
+          "mediana_anio": 2016.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.34,
+              "IC95": [
+                0.86,
+                1.97
+              ],
+              "estratos_informativos": 9,
+              "envios_en_estratos": 2216
+            },
+            "AFR": {
+              "OR": 2.35,
+              "IC95": [
+                1.7,
+                3.51
+              ],
+              "estratos_informativos": 12,
+              "envios_en_estratos": 2518
+            },
+            "EAS": {
+              "OR": 2.01,
+              "IC95": [
+                1.05,
+                3.96
+              ],
+              "estratos_informativos": 9,
+              "envios_en_estratos": 2059
+            },
+            "SAS": {
+              "OR": 1.73,
+              "IC95": [
+                1.25,
+                2.39
+              ],
+              "estratos_informativos": 11,
+              "envios_en_estratos": 2731
+            }
+          }
+        },
+        "Genetic Services Laboratory, University of Chicago": {
+          "n_envios": 4256,
+          "frac_vus": 0.328,
+          "frac_vus_por_grupo": {
+            "afr": 0.342,
+            "amr": 0.388,
+            "eas": 0.434,
+            "nfe": 0.258,
+            "sas": 0.359
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.011,
+            "amr": 0.011,
+            "eas": 0.006,
+            "nfe": 0.014,
+            "sas": 0.009
+          },
+          "mediana_anio": 2017.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.38,
+              "IC95": [
+                1.05,
+                1.83
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 1787
+            },
+            "AFR": {
+              "OR": 2.42,
+              "IC95": [
+                1.97,
+                2.98
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 2893
+            },
+            "EAS": {
+              "OR": 3.07,
+              "IC95": [
+                2.24,
+                4.32
+              ],
+              "estratos_informativos": 16,
+              "envios_en_estratos": 1743
+            },
+            "SAS": {
+              "OR": 1.96,
+              "IC95": [
+                1.54,
+                2.5
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 1996
+            }
+          }
+        },
+        "Genome-Nilou Lab": {
+          "n_envios": 4044,
+          "frac_vus": 0.114,
+          "frac_vus_por_grupo": {
+            "afr": 0.084,
+            "amr": 0.165,
+            "eas": 0.142,
+            "nfe": 0.097,
+            "sas": 0.141
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.011,
+            "amr": 0.011,
+            "eas": 0.01,
+            "nfe": 0.008,
+            "sas": 0.012
+          },
+          "mediana_anio": 2021.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.43,
+              "IC95": [
+                0.81,
+                2.38
+              ],
+              "estratos_informativos": 8,
+              "envios_en_estratos": 889
+            },
+            "AFR": {
+              "OR": 1.21,
+              "IC95": [
+                0.72,
+                2.05
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 1590
+            },
+            "EAS": {
+              "OR": 1.79,
+              "IC95": [
+                1.16,
+                2.84
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 1083
+            },
+            "SAS": {
+              "OR": 1.69,
+              "IC95": [
+                1.09,
+                2.77
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 1243
+            }
+          }
+        },
+        "Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine": {
+          "n_envios": 3617,
+          "frac_vus": 0.186,
+          "frac_vus_por_grupo": {
+            "afr": 0.143,
+            "amr": 0.254,
+            "eas": 0.21,
+            "nfe": 0.184,
+            "sas": 0.23
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.01,
+            "amr": 0.009,
+            "eas": 0.007,
+            "nfe": 0.01,
+            "sas": 0.009
+          },
+          "mediana_anio": 2015.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.26,
+              "IC95": [
+                0.86,
+                1.75
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 933
+            },
+            "AFR": {
+              "OR": 1.0,
+              "IC95": [
+                0.75,
+                1.33
+              ],
+              "estratos_informativos": 12,
+              "envios_en_estratos": 1675
+            },
+            "EAS": {
+              "OR": 1.46,
+              "IC95": [
+                1.08,
+                2.03
+              ],
+              "estratos_informativos": 11,
+              "envios_en_estratos": 1016
+            },
+            "SAS": {
+              "OR": 1.58,
+              "IC95": [
+                0.91,
+                2.43
+              ],
+              "estratos_informativos": 9,
+              "envios_en_estratos": 1252
+            }
+          }
+        },
+        "Athena Diagnostics": {
+          "n_envios": 3543,
+          "frac_vus": 0.12,
+          "frac_vus_por_grupo": {
+            "afr": 0.127,
+            "amr": 0.144,
+            "eas": 0.148,
+            "nfe": 0.092,
+            "sas": 0.136
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.009,
+            "amr": 0.012,
+            "eas": 0.005,
+            "nfe": 0.011,
+            "sas": 0.006
+          },
+          "mediana_anio": 2019.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.36,
+              "IC95": [
+                0.91,
+                1.96
+              ],
+              "estratos_informativos": 9,
+              "envios_en_estratos": 1241
+            },
+            "AFR": {
+              "OR": 2.3,
+              "IC95": [
+                1.69,
+                3.32
+              ],
+              "estratos_informativos": 11,
+              "envios_en_estratos": 2120
+            },
+            "EAS": {
+              "OR": 2.17,
+              "IC95": [
+                1.39,
+                3.32
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 1089
+            },
+            "SAS": {
+              "OR": 2.01,
+              "IC95": [
+                1.32,
+                3.11
+              ],
+              "estratos_informativos": 11,
+              "envios_en_estratos": 1277
+            }
+          }
+        },
+        "Natera, Inc.": {
+          "n_envios": 3427,
+          "frac_vus": 0.369,
+          "frac_vus_por_grupo": {
+            "afr": 0.428,
+            "amr": 0.398,
+            "eas": 0.402,
+            "nfe": 0.259,
+            "sas": 0.322
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.009,
+            "amr": 0.009,
+            "eas": 0.012,
+            "nfe": 0.006,
+            "sas": 0.01
+          },
+          "mediana_anio": 2020.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.14,
+              "IC95": [
+                0.85,
+                1.55
+              ],
+              "estratos_informativos": 13,
+              "envios_en_estratos": 888
+            },
+            "AFR": {
+              "OR": 3.03,
+              "IC95": [
+                2.31,
+                4.11
+              ],
+              "estratos_informativos": 15,
+              "envios_en_estratos": 1770
+            },
+            "EAS": {
+              "OR": 1.91,
+              "IC95": [
+                1.41,
+                2.59
+              ],
+              "estratos_informativos": 13,
+              "envios_en_estratos": 1232
+            },
+            "SAS": {
+              "OR": 1.27,
+              "IC95": [
+                0.98,
+                1.65
+              ],
+              "estratos_informativos": 13,
+              "envios_en_estratos": 1303
+            }
+          }
+        },
+        "Department of Pathology and Laboratory Medicine, Sinai Health System": {
+          "n_envios": 2653,
+          "frac_vus": 0.488,
+          "frac_vus_por_grupo": {
+            "afr": 0.461,
+            "amr": 0.525,
+            "eas": 0.561,
+            "nfe": 0.478,
+            "sas": 0.46
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.004,
+            "amr": 0.006,
+            "eas": 0.008,
+            "nfe": 0.008,
+            "sas": 0.009
+          },
+          "mediana_anio": 2022.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 0.97,
+              "IC95": [
+                0.68,
+                1.37
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 986
+            },
+            "AFR": {
+              "OR": 1.29,
+              "IC95": [
+                0.98,
+                1.76
+              ],
+              "estratos_informativos": 18,
+              "envios_en_estratos": 1397
+            },
+            "EAS": {
+              "OR": 1.76,
+              "IC95": [
+                1.37,
+                2.3
+              ],
+              "estratos_informativos": 17,
+              "envios_en_estratos": 1252
+            },
+            "SAS": {
+              "OR": 1.0,
+              "IC95": [
+                0.75,
+                1.31
+              ],
+              "estratos_informativos": 15,
+              "envios_en_estratos": 1377
+            }
+          }
+        },
+        "Genome Diagnostics Laboratory, University Medical Center Utrecht": {
+          "n_envios": 2627,
+          "frac_vus": 0.012,
+          "frac_vus_por_grupo": {
+            "afr": 0.008,
+            "amr": 0.009,
+            "eas": 0.038,
+            "nfe": 0.011,
+            "sas": 0.012
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.003,
+            "amr": 0.006,
+            "eas": 0.002,
+            "nfe": 0.015,
+            "sas": 0.006
+          },
+          "mediana_anio": 2015.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 0.81,
+              "IC95": [
+                0.0,
+                2.45
+              ],
+              "estratos_informativos": 3,
+              "envios_en_estratos": 630
+            },
+            "AFR": {
+              "OR": 1.93,
+              "IC95": [
+                0.0,
+                6.19
+              ],
+              "estratos_informativos": 3,
+              "envios_en_estratos": 618
+            },
+            "EAS": {
+              "OR": 7.04,
+              "IC95": [
+                1.32,
+                28.91
+              ],
+              "estratos_informativos": 4,
+              "envios_en_estratos": 729
+            },
+            "SAS": {
+              "OR": 1.44,
+              "IC95": [
+                0.28,
+                3.8
+              ],
+              "estratos_informativos": 5,
+              "envios_en_estratos": 853
+            }
+          }
+        },
+        "Clinical Genetics, Academic Medical Center": {
+          "n_envios": 2511,
+          "frac_vus": 0.055,
+          "frac_vus_por_grupo": {
+            "afr": 0.056,
+            "amr": 0.101,
+            "eas": 0.058,
+            "nfe": 0.043,
+            "sas": 0.07
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.005,
+            "amr": 0.005,
+            "eas": 0.003,
+            "nfe": 0.012,
+            "sas": 0.006
+          },
+          "mediana_anio": NaN,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 1.75,
+              "IC95": [
+                0.84,
+                3.26
+              ],
+              "estratos_informativos": 5,
+              "envios_en_estratos": 616
+            },
+            "AFR": {
+              "OR": 2.15,
+              "IC95": [
+                1.32,
+                4.04
+              ],
+              "estratos_informativos": 5,
+              "envios_en_estratos": 788
+            },
+            "EAS": {
+              "OR": 1.51,
+              "IC95": [
+                0.55,
+                4.73
+              ],
+              "estratos_informativos": 5,
+              "envios_en_estratos": 589
+            },
+            "SAS": {
+              "OR": 2.04,
+              "IC95": [
+                1.04,
+                3.79
+              ],
+              "estratos_informativos": 6,
+              "envios_en_estratos": 861
+            }
+          }
+        },
+        "Revvity Omics, Revvity": {
+          "n_envios": 2085,
+          "frac_vus": 0.865,
+          "frac_vus_por_grupo": {
+            "afr": 0.857,
+            "amr": 0.859,
+            "eas": 0.906,
+            "nfe": 0.849,
+            "sas": 0.861
+          },
+          "cuota_de_envios_por_grupo": {
+            "afr": 0.005,
+            "amr": 0.006,
+            "eas": 0.006,
+            "nfe": 0.003,
+            "sas": 0.007
+          },
+          "mediana_anio": 2023.0,
+          "OR_frente_a_NFE": {
+            "AMR": {
+              "OR": 0.87,
+              "IC95": [
+                0.49,
+                1.57
+              ],
+              "estratos_informativos": 6,
+              "envios_en_estratos": 473
+            },
+            "AFR": {
+              "OR": 1.03,
+              "IC95": [
+                0.68,
+                1.6
+              ],
+              "estratos_informativos": 14,
+              "envios_en_estratos": 1018
+            },
+            "EAS": {
+              "OR": 1.73,
+              "IC95": [
+                0.99,
+                3.26
+              ],
+              "estratos_informativos": 11,
+              "envios_en_estratos": 605
+            },
+            "SAS": {
+              "OR": 0.94,
+              "IC95": [
+                0.57,
+                1.43
+              ],
+              "estratos_informativos": 10,
+              "envios_en_estratos": 773
+            }
+          }
+        }
+      },
+      "estandarizacion": {
+        "AMR": {
+          "frac_vus_observada": 0.2525,
+          "frac_vus_NFE": 0.1644,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.2234,
+          "brecha_cruda_pp": 8.8,
+          "brecha_estandarizada_pp": 5.9,
+          "porcentaje_de_brecha_explicado_por_mezcla": 33.0
+        },
+        "AFR": {
+          "frac_vus_observada": 0.2319,
+          "frac_vus_NFE": 0.1644,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.194,
+          "brecha_cruda_pp": 6.7,
+          "brecha_estandarizada_pp": 3.0,
+          "porcentaje_de_brecha_explicado_por_mezcla": 56.0
+        },
+        "EAS": {
+          "frac_vus_observada": 0.2984,
+          "frac_vus_NFE": 0.1644,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.2479,
+          "brecha_cruda_pp": 13.4,
+          "brecha_estandarizada_pp": 8.3,
+          "porcentaje_de_brecha_explicado_por_mezcla": 38.0
+        },
+        "SAS": {
+          "frac_vus_observada": 0.22,
+          "frac_vus_NFE": 0.1644,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.1978,
+          "brecha_cruda_pp": 5.6,
+          "brecha_estandarizada_pp": 3.3,
+          "porcentaje_de_brecha_explicado_por_mezcla": 40.0
+        }
+      },
+      "concordancia_entre_laboratorios": {
+        "Labcorp Genetics (formerly Invitae), Labcorp | Ambry Genetics": {
+          "variantes_en_comun": 16103,
+          "concordancia": 0.749,
+          "primero_VUS_segundo_BLB": 0.037,
+          "primero_BLB_segundo_VUS": 0.214
+        },
+        "Labcorp Genetics (formerly Invitae), Labcorp | PreventionGenetics, part of Exact Sciences": {
+          "variantes_en_comun": 28085,
+          "concordancia": 0.942,
+          "primero_VUS_segundo_BLB": 0.031,
+          "primero_BLB_segundo_VUS": 0.027
+        },
+        "Labcorp Genetics (formerly Invitae), Labcorp | Blueprint Genetics": {
+          "variantes_en_comun": 32343,
+          "concordancia": 0.931,
+          "primero_VUS_segundo_BLB": 0.022,
+          "primero_BLB_segundo_VUS": 0.048
+        },
+        "Labcorp Genetics (formerly Invitae), Labcorp | CeGaT Center for Human Genetics Tuebingen": {
+          "variantes_en_comun": 19438,
+          "concordancia": 0.946,
+          "primero_VUS_segundo_BLB": 0.016,
+          "primero_BLB_segundo_VUS": 0.039
+        },
+        "Labcorp Genetics (formerly Invitae), Labcorp | GeneDx": {
+          "variantes_en_comun": 20842,
+          "concordancia": 0.812,
+          "primero_VUS_segundo_BLB": 0.012,
+          "primero_BLB_segundo_VUS": 0.176
+        },
+        "Ambry Genetics | PreventionGenetics, part of Exact Sciences": {
+          "variantes_en_comun": 9069,
+          "concordancia": 0.722,
+          "primero_VUS_segundo_BLB": 0.255,
+          "primero_BLB_segundo_VUS": 0.023
+        },
+        "Ambry Genetics | Blueprint Genetics": {
+          "variantes_en_comun": 8232,
+          "concordancia": 0.829,
+          "primero_VUS_segundo_BLB": 0.14,
+          "primero_BLB_segundo_VUS": 0.031
+        },
+        "Ambry Genetics | CeGaT Center for Human Genetics Tuebingen": {
+          "variantes_en_comun": 5951,
+          "concordancia": 0.821,
+          "primero_VUS_segundo_BLB": 0.152,
+          "primero_BLB_segundo_VUS": 0.027
+        },
+        "Ambry Genetics | GeneDx": {
+          "variantes_en_comun": 8566,
+          "concordancia": 0.806,
+          "primero_VUS_segundo_BLB": 0.067,
+          "primero_BLB_segundo_VUS": 0.127
+        },
+        "PreventionGenetics, part of Exact Sciences | Blueprint Genetics": {
+          "variantes_en_comun": 16491,
+          "concordancia": 0.921,
+          "primero_VUS_segundo_BLB": 0.025,
+          "primero_BLB_segundo_VUS": 0.054
+        },
+        "PreventionGenetics, part of Exact Sciences | CeGaT Center for Human Genetics Tuebingen": {
+          "variantes_en_comun": 11744,
+          "concordancia": 0.941,
+          "primero_VUS_segundo_BLB": 0.015,
+          "primero_BLB_segundo_VUS": 0.045
+        },
+        "PreventionGenetics, part of Exact Sciences | GeneDx": {
+          "variantes_en_comun": 11620,
+          "concordancia": 0.793,
+          "primero_VUS_segundo_BLB": 0.013,
+          "primero_BLB_segundo_VUS": 0.195
+        },
+        "Blueprint Genetics | CeGaT Center for Human Genetics Tuebingen": {
+          "variantes_en_comun": 13388,
+          "concordancia": 0.947,
+          "primero_VUS_segundo_BLB": 0.023,
+          "primero_BLB_segundo_VUS": 0.03
+        },
+        "Blueprint Genetics | GeneDx": {
+          "variantes_en_comun": 13715,
+          "concordancia": 0.882,
+          "primero_VUS_segundo_BLB": 0.017,
+          "primero_BLB_segundo_VUS": 0.101
+        },
+        "CeGaT Center for Human Genetics Tuebingen | GeneDx": {
+          "variantes_en_comun": 9248,
+          "concordancia": 0.887,
+          "primero_VUS_segundo_BLB": 0.023,
+          "primero_BLB_segundo_VUS": 0.091
+        }
+      },
+      "variantes": {
+        "afr": {
+          "n": 48709,
+          "envios_por_variante": 2.8,
+          "un_solo_envio": 0.452,
+          "todas_VUS": 0.25,
+          "discordante_VUS_y_BLB": 0.178
+        },
+        "amr": {
+          "n": 11399,
+          "envios_por_variante": 3.07,
+          "un_solo_envio": 0.44,
+          "todas_VUS": 0.237,
+          "discordante_VUS_y_BLB": 0.208
+        },
+        "eas": {
+          "n": 21495,
+          "envios_por_variante": 2.47,
+          "un_solo_envio": 0.496,
+          "todas_VUS": 0.284,
+          "discordante_VUS_y_BLB": 0.183
+        },
+        "nfe": {
+          "n": 23880,
+          "envios_por_variante": 4.19,
+          "un_solo_envio": 0.36,
+          "todas_VUS": 0.123,
+          "discordante_VUS_y_BLB": 0.199
+        },
+        "sas": {
+          "n": 24395,
+          "envios_por_variante": 2.8,
+          "un_solo_envio": 0.448,
+          "todas_VUS": 0.218,
+          "discordante_VUS_y_BLB": 0.176
+        }
+      }
+    },
+    "0,01-0,1 %": {
+      "n_envios": 951295,
+      "n_variantes": 538221,
+      "n_laboratorios": 771,
+      "frac_vus_cruda": {
+        "afr": 0.6039,
+        "amr": 0.6107,
+        "eas": 0.6113,
+        "nfe": 0.5626,
+        "sas": 0.5861
+      },
+      "n_por_grupo": {
+        "afr": 221827,
+        "amr": 216467,
+        "eas": 160170,
+        "nfe": 191138,
+        "sas": 161693
+      },
+      "comparaciones": {
+        "AMR_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.22,
+            "IC95": [
+              1.17,
+              1.27
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 407605
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.21,
+            "IC95": [
+              1.17,
+              1.26
+            ],
+            "estratos_informativos": 905,
+            "envios_en_estratos": 398093
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.15,
+            "IC95": [
+              1.1,
+              1.2
+            ],
+            "estratos_informativos": 1183,
+            "envios_en_estratos": 377671
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.22,
+            "IC95": [
+              1.17,
+              1.26
+            ],
+            "estratos_informativos": 778,
+            "envios_en_estratos": 390203
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.03,
+            "IC95": [
+              0.97,
+              1.07
+            ],
+            "estratos_informativos": 202,
+            "envios_en_estratos": 131927
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.24,
+            "IC95": [
+              1.19,
+              1.3
+            ],
+            "estratos_informativos": 877,
+            "envios_en_estratos": 263959
+          }
+        },
+        "AFR_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.42,
+            "IC95": [
+              1.36,
+              1.49
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 412965
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.47,
+            "IC95": [
+              1.41,
+              1.54
+            ],
+            "estratos_informativos": 860,
+            "envios_en_estratos": 402762
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.35,
+            "IC95": [
+              1.29,
+              1.41
+            ],
+            "estratos_informativos": 1139,
+            "envios_en_estratos": 382988
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.47,
+            "IC95": [
+              1.41,
+              1.53
+            ],
+            "estratos_informativos": 743,
+            "envios_en_estratos": 395618
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 0.95,
+            "IC95": [
+              0.91,
+              1.0
+            ],
+            "estratos_informativos": 201,
+            "envios_en_estratos": 140036
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.62,
+            "IC95": [
+              1.55,
+              1.7
+            ],
+            "estratos_informativos": 822,
+            "envios_en_estratos": 260562
+          }
+        },
+        "EAS_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.3,
+            "IC95": [
+              1.25,
+              1.36
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 351308
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.3,
+            "IC95": [
+              1.25,
+              1.36
+            ],
+            "estratos_informativos": 850,
+            "envios_en_estratos": 341726
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.22,
+            "IC95": [
+              1.17,
+              1.28
+            ],
+            "estratos_informativos": 1095,
+            "envios_en_estratos": 325376
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.3,
+            "IC95": [
+              1.24,
+              1.35
+            ],
+            "estratos_informativos": 723,
+            "envios_en_estratos": 335266
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 0.97,
+            "IC95": [
+              0.92,
+              1.02
+            ],
+            "estratos_informativos": 189,
+            "envios_en_estratos": 120351
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.33,
+            "IC95": [
+              1.26,
+              1.4
+            ],
+            "estratos_informativos": 798,
+            "envios_en_estratos": 217868
+          }
+        },
+        "SAS_vs_NFE": {
+          "cons_x_subbanda": {
+            "OR": 1.22,
+            "IC95": [
+              1.17,
+              1.28
+            ],
+            "estratos_informativos": 28,
+            "envios_en_estratos": 352831
+          },
+          "laboratorio_x_cons_x_subbanda": {
+            "OR": 1.25,
+            "IC95": [
+              1.2,
+              1.31
+            ],
+            "estratos_informativos": 857,
+            "envios_en_estratos": 342769
+          },
+          "laboratorio_x_cons_x_subbanda_x_quinquenio": {
+            "OR": 1.14,
+            "IC95": [
+              1.08,
+              1.19
+            ],
+            "estratos_informativos": 1115,
+            "envios_en_estratos": 325360
+          },
+          "solo_pruebas_clinicas__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.25,
+            "IC95": [
+              1.2,
+              1.31
+            ],
+            "estratos_informativos": 734,
+            "envios_en_estratos": 336174
+          },
+          "variantes_con_un_solo_envio__laboratorio_x_cons_x_subbanda": {
+            "OR": 0.91,
+            "IC95": [
+              0.87,
+              0.96
+            ],
+            "estratos_informativos": 209,
+            "envios_en_estratos": 116430
+          },
+          "variantes_con_2_o_mas_envios__laboratorio_x_cons_x_subbanda": {
+            "OR": 1.3,
+            "IC95": [
+              1.23,
+              1.37
+            ],
+            "estratos_informativos": 821,
+            "envios_en_estratos": 223723
+          }
+        }
+      },
+      "por_laboratorio": {},
+      "estandarizacion": {
+        "AMR": {
+          "frac_vus_observada": 0.6107,
+          "frac_vus_NFE": 0.5626,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.5842,
+          "brecha_cruda_pp": 4.8,
+          "brecha_estandarizada_pp": 2.2,
+          "porcentaje_de_brecha_explicado_por_mezcla": 55.0
+        },
+        "AFR": {
+          "frac_vus_observada": 0.6039,
+          "frac_vus_NFE": 0.5626,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.5733,
+          "brecha_cruda_pp": 4.1,
+          "brecha_estandarizada_pp": 1.1,
+          "porcentaje_de_brecha_explicado_por_mezcla": 74.0
+        },
+        "EAS": {
+          "frac_vus_observada": 0.6113,
+          "frac_vus_NFE": 0.5626,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.5831,
+          "brecha_cruda_pp": 4.9,
+          "brecha_estandarizada_pp": 2.0,
+          "porcentaje_de_brecha_explicado_por_mezcla": 58.0
+        },
+        "SAS": {
+          "frac_vus_observada": 0.5861,
+          "frac_vus_NFE": 0.5626,
+          "frac_vus_con_mezcla_de_laboratorios_NFE": 0.5728,
+          "brecha_cruda_pp": 2.3,
+          "brecha_estandarizada_pp": 1.0,
+          "porcentaje_de_brecha_explicado_por_mezcla": 56.0
+        }
+      }
+    }
+  },
+  "af_maxima_frente_a_global": {
+    "conjunto": "AF máxima 0,01-1 %",
+    "razon_mediana_AF_global_sobre_AF_maxima": {
+      "afr": 0.034,
+      "amr": 0.091,
+      "eas": 0.042,
+      "nfe": 0.823,
+      "sas": 0.092
+    },
+    "AMR_vs_NFE": {
+      "a_igual_AF_maxima": {
+        "OR": 1.21,
+        "IC95": [
+          1.17,
+          1.26
+        ],
+        "estratos_informativos": 1498,
+        "envios_en_estratos": 507518
+      },
+      "a_igual_AF_global": {
+        "OR": 0.41,
+        "IC95": [
+          0.39,
+          0.43
+        ],
+        "estratos_informativos": 1356,
+        "envios_en_estratos": 343534
+      }
+    },
+    "AFR_vs_NFE": {
+      "a_igual_AF_maxima": {
+        "OR": 1.61,
+        "IC95": [
+          1.56,
+          1.66
+        ],
+        "estratos_informativos": 1627,
+        "envios_en_estratos": 607748
+      },
+      "a_igual_AF_global": {
+        "OR": 0.13,
+        "IC95": [
+          0.12,
+          0.14
+        ],
+        "estratos_informativos": 1201,
+        "envios_en_estratos": 382250
+      }
+    },
+    "EAS_vs_NFE": {
+      "a_igual_AF_maxima": {
+        "OR": 1.49,
+        "IC95": [
+          1.44,
+          1.54
+        ],
+        "estratos_informativos": 1505,
+        "envios_en_estratos": 479526
+      },
+      "a_igual_AF_global": {
+        "OR": 0.19,
+        "IC95": [
+          0.18,
+          0.2
+        ],
+        "estratos_informativos": 957,
+        "envios_en_estratos": 299613
+      }
+    },
+    "SAS_vs_NFE": {
+      "a_igual_AF_maxima": {
+        "OR": 1.28,
+        "IC95": [
+          1.24,
+          1.34
+        ],
+        "estratos_informativos": 1569,
+        "envios_en_estratos": 484931
+      },
+      "a_igual_AF_global": {
+        "OR": 0.28,
+        "IC95": [
+          0.26,
+          0.29
+        ],
+        "estratos_informativos": 1413,
+        "envios_en_estratos": 372404
+      }
+    }
+  }
+}
