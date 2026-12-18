@@ -13,7 +13,7 @@ The aggregate results behind every table and figure (JSON and CSV files) are ava
 
 ## Code availability
 
-The code for all analyses, figures and this manuscript is available at [TO ADD: GitHub repository URL]. The repository README explains how to obtain the data and reproduce the results. The code is released under the MIT License, and the aggregate results and figures under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
+The code for all analyses, figures and this manuscript is available at https://github.com/leonardo-alegria/clinvar-vus-ancestry. The repository README explains how to obtain the data and reproduce the results. The code is released under the MIT License, and the aggregate results and figures under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
 
 ## Ethics statement
 
@@ -33,4 +33,4 @@ Leonardo Alegría is the sole author and was responsible for all aspects of the 
 
 ## Use of artificial intelligence tools
 
-The author used a generative artificial intelligence assistant ([TO ADD: name and version of the tool]) to write and review the analysis code, to support the statistical analysis, and to draft, edit and translate the text of this manuscript. The author reviewed and verified all code, analyses, results and text, and takes full responsibility for the content of this article.
+The author used a generative artificial intelligence assistant to write and review the analysis code, to support the statistical analysis, and to draft, edit and translate the text of this manuscript. The author reviewed and verified all code, analyses, results and text, and takes full responsibility for the content of this article.
